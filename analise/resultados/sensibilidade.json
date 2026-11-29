@@ -1,0 +1,176 @@
+{
+ "referencia": 20751,
+ "variantes": [
+  {
+   "premissa": "Satélite tratado como esfera lambertiana de 160 m² (área vezes albedo)",
+   "visiveis_2040": 41038,
+   "diferenca_pct": 97.8,
+   "visiveis_2035": 4726,
+   "visiveis_2038": 13990,
+   "amanhecer_2040": 46289,
+   "mais_brilhante_2040": -0.89
+  },
+  {
+   "premissa": "Radiador 5° fora do alinhamento com o Sol",
+   "visiveis_2040": 31672,
+   "diferenca_pct": 52.6,
+   "visiveis_2035": 3220,
+   "visiveis_2038": 10740,
+   "amanhecer_2040": 31906,
+   "mais_brilhante_2040": 0.03
+  },
+  {
+   "premissa": "Radiador 3° fora do alinhamento com o Sol",
+   "visiveis_2040": 29304,
+   "diferenca_pct": 41.2,
+   "visiveis_2035": 2932,
+   "visiveis_2038": 10045,
+   "amanhecer_2040": 29590,
+   "mais_brilhante_2040": 0.05
+  },
+  {
+   "premissa": "Corpo 3 vezes mais refletivo (albedo 0,9)",
+   "visiveis_2040": 28321,
+   "diferenca_pct": 36.5,
+   "visiveis_2035": 2899,
+   "visiveis_2038": 9686,
+   "amanhecer_2040": 31127,
+   "mais_brilhante_2040": -0.2
+  },
+  {
+   "premissa": "Radiador 2° fora do alinhamento com o Sol",
+   "visiveis_2040": 27275,
+   "diferenca_pct": 31.4,
+   "visiveis_2035": 2652,
+   "visiveis_2038": 9300,
+   "amanhecer_2040": 27629,
+   "mais_brilhante_2040": 0.05
+  },
+  {
+   "premissa": "Limite do olho 0,5 magnitude mais fraco",
+   "visiveis_2040": 24623,
+   "diferenca_pct": 18.7,
+   "visiveis_2035": 2324,
+   "visiveis_2038": 8328,
+   "amanhecer_2040": 26465,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Radiador 1° fora do alinhamento com o Sol",
+   "visiveis_2040": 24297,
+   "diferenca_pct": 17.1,
+   "visiveis_2035": 2297,
+   "visiveis_2038": 8309,
+   "amanhecer_2040": 25031,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Painel com a normal 20° fora do Sol, para o nadir",
+   "visiveis_2040": 22308,
+   "diferenca_pct": 7.5,
+   "visiveis_2035": 1965,
+   "visiveis_2038": 7457,
+   "amanhecer_2040": 24918,
+   "mais_brilhante_2040": -4.94
+  },
+  {
+   "premissa": "Ar limpo",
+   "visiveis_2040": 22235,
+   "diferenca_pct": 7.2,
+   "visiveis_2035": 1911,
+   "visiveis_2038": 7390,
+   "amanhecer_2040": 24194,
+   "mais_brilhante_2040": -0.05
+  },
+  {
+   "premissa": "Albedo do painel 0,10 (2 vezes maior)",
+   "visiveis_2040": 20982,
+   "diferenca_pct": 1.1,
+   "visiveis_2035": 1823,
+   "visiveis_2038": 7072,
+   "amanhecer_2040": 22612,
+   "mais_brilhante_2040": -0.63
+  },
+  {
+   "premissa": "Albedo do painel 0,20 (4 vezes maior)",
+   "visiveis_2040": 20832,
+   "diferenca_pct": 0.4,
+   "visiveis_2035": 1851,
+   "visiveis_2038": 7085,
+   "amanhecer_2040": 22119,
+   "mais_brilhante_2040": -1.33
+  },
+  {
+   "premissa": "Albedo do verso do painel 0,001",
+   "visiveis_2040": 20751,
+   "diferenca_pct": 0.0,
+   "visiveis_2035": 1773,
+   "visiveis_2038": 6970,
+   "amanhecer_2040": 22543,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Albedo do verso do painel 0,4",
+   "visiveis_2040": 20751,
+   "diferenca_pct": 0.0,
+   "visiveis_2035": 1773,
+   "visiveis_2038": 6970,
+   "amanhecer_2040": 22543,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Dispersão do reflexo do vidro de 4°",
+   "visiveis_2040": 20744,
+   "diferenca_pct": -0.0,
+   "visiveis_2035": 1774,
+   "visiveis_2038": 6973,
+   "amanhecer_2040": 22512,
+   "mais_brilhante_2040": -0.03
+  },
+  {
+   "premissa": "Albedo do radiador 0,2",
+   "visiveis_2040": 20696,
+   "diferenca_pct": -0.3,
+   "visiveis_2035": 1766,
+   "visiveis_2038": 6949,
+   "amanhecer_2040": 22470,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Albedo do painel 0,025 (metade)",
+   "visiveis_2040": 20214,
+   "diferenca_pct": -2.6,
+   "visiveis_2035": 1699,
+   "visiveis_2038": 6810,
+   "amanhecer_2040": 22037,
+   "mais_brilhante_2040": 0.67
+  },
+  {
+   "premissa": "Limite do olho 0,5 magnitude mais brilhante",
+   "visiveis_2040": 17955,
+   "diferenca_pct": -13.5,
+   "visiveis_2035": 1417,
+   "visiveis_2038": 6081,
+   "amanhecer_2040": 18311,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Corpo como cubo de 4,5 m com uma face para o Sol",
+   "visiveis_2040": 15924,
+   "diferenca_pct": -23.3,
+   "visiveis_2035": 874,
+   "visiveis_2038": 4871,
+   "amanhecer_2040": 15832,
+   "mais_brilhante_2040": 0.06
+  },
+  {
+   "premissa": "Sem o corpo (só painel e radiador)",
+   "visiveis_2040": 15663,
+   "diferenca_pct": -24.5,
+   "visiveis_2035": 860,
+   "visiveis_2038": 4790,
+   "amanhecer_2040": 15573,
+   "mais_brilhante_2040": 0.22
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "variante": "referência (painel 0,05; corpo 0,3)",
+  "visiveis_2035": 1773,
+  "visiveis_2038": 6970,
+  "visiveis_2040": 20751,
+  "amanhecer_2040": 22543,
+  "diferenca_pct": 0.0,
+  "mais_brilhante_2040": 0.06
+ },
+ {
+  "variante": "albedos ajustados às observações do Starlink v1.5 (painel 0,0137; corpo 0,178)",
+  "visiveis_2035": 1309,
+  "visiveis_2038": 5703,
+  "visiveis_2040": 17068,
+  "amanhecer_2040": 17649,
+  "diferenca_pct": -17.7,
+  "mais_brilhante_2040": 1.3
+ },
+ {
+  "variante": "albedos das curvas de laboratório do Starlink v1.5 (painel 0,009; corpo 0,05)",
+  "visiveis_2035": 731,
+  "visiveis_2038": 3806,
+  "visiveis_2040": 12270,
+  "amanhecer_2040": 12236,
+  "diferenca_pct": -40.9,
+  "mais_brilhante_2040": 1.92
+ },
+ {
+  "variante": "todos os satélites 0,65 magnitude mais fracos",
+  "visiveis_2035": 1340,
+  "visiveis_2038": 5784,
+  "visiveis_2040": 17147,
+  "amanhecer_2040": 17526,
+  "diferenca_pct": -17.4,
+  "mais_brilhante_2040": 0.06
+ }
+]

@@ -1,0 +1,721 @@
+{
+ "lua": [
+  {
+   "sol": -28.5,
+   "lua_elevacao": 19.76,
+   "celula_elevacao": 19.18,
+   "fase": 9.32,
+   "extincao_mag": 0.253,
+   "direcoes": [
+    {
+     "elevacao": 90,
+     "angulo_da_lua": 70.2,
+     "modelo_completo_S10": 3178.01,
+     "modulo_S10": 3043.56,
+     "ks91_S10": 3333.4,
+     "modulo_sobre_completo": 0.958,
+     "modulo_sobre_ks91": 0.913,
+     "completo_sobre_ks91": 0.953
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 40.2,
+     "modelo_completo_S10": 6317.74,
+     "modulo_S10": 5728.05,
+     "ks91_S10": 6604.3,
+     "modulo_sobre_completo": 0.907,
+     "modulo_sobre_ks91": 0.867,
+     "completo_sobre_ks91": 0.957
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 73,
+     "modelo_completo_S10": 3522.19,
+     "modulo_S10": 3353.19,
+     "ks91_S10": 3628.4,
+     "modulo_sobre_completo": 0.952,
+     "modulo_sobre_ks91": 0.924,
+     "completo_sobre_ks91": 0.971
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 100.2,
+     "modelo_completo_S10": 3223.87,
+     "modulo_S10": 3155.64,
+     "ks91_S10": 3255.8,
+     "modulo_sobre_completo": 0.979,
+     "modulo_sobre_ks91": 0.969,
+     "completo_sobre_ks91": 0.99
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 73,
+     "modelo_completo_S10": 3382.2,
+     "modulo_S10": 3402.73,
+     "ks91_S10": 3628.4,
+     "modulo_sobre_completo": 1.006,
+     "modulo_sobre_ks91": 0.938,
+     "completo_sobre_ks91": 0.932
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 25.2,
+     "modelo_completo_S10": 14465.66,
+     "modulo_S10": 13758.4,
+     "ks91_S10": 11472.4,
+     "modulo_sobre_completo": 0.951,
+     "modulo_sobre_ks91": 1.199,
+     "completo_sobre_ks91": 1.261
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 76.2,
+     "modelo_completo_S10": 4021.92,
+     "modulo_S10": 3893.35,
+     "ks91_S10": 4119.5,
+     "modulo_sobre_completo": 0.968,
+     "modulo_sobre_ks91": 0.945,
+     "completo_sobre_ks91": 0.976
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 115.2,
+     "modelo_completo_S10": 3890.62,
+     "modulo_S10": 3934.67,
+     "ks91_S10": 4312.1,
+     "modulo_sobre_completo": 1.011,
+     "modulo_sobre_ks91": 0.912,
+     "completo_sobre_ks91": 0.902
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 76.2,
+     "modelo_completo_S10": 3943.48,
+     "modulo_S10": 3960.99,
+     "ks91_S10": 4119.5,
+     "modulo_sobre_completo": 1.004,
+     "modulo_sobre_ks91": 0.962,
+     "completo_sobre_ks91": 0.957
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 80.3,
+     "modelo_completo_S10": 5035.55,
+     "modulo_S10": 5023.57,
+     "ks91_S10": 5115.9,
+     "modulo_sobre_completo": 0.998,
+     "modulo_sobre_ks91": 0.982,
+     "completo_sobre_ks91": 0.984
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 130.2,
+     "modelo_completo_S10": 5710.81,
+     "modulo_S10": 5593.37,
+     "ks91_S10": 6589.9,
+     "modulo_sobre_completo": 0.979,
+     "modulo_sobre_ks91": 0.849,
+     "completo_sobre_ks91": 0.867
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 80.3,
+     "modelo_completo_S10": 5024.7,
+     "modulo_S10": 5104.31,
+     "ks91_S10": 5115.9,
+     "modulo_sobre_completo": 1.016,
+     "modulo_sobre_ks91": 0.998,
+     "completo_sobre_ks91": 0.982
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 83.4,
+     "modelo_completo_S10": 6679.5,
+     "modulo_S10": 6515.71,
+     "ks91_S10": 6317.0,
+     "modulo_sobre_completo": 0.975,
+     "modulo_sobre_ks91": 1.031,
+     "completo_sobre_ks91": 1.057
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 140.2,
+     "modelo_completo_S10": 7705.4,
+     "modulo_S10": 7688.32,
+     "ks91_S10": 9286.2,
+     "modulo_sobre_completo": 0.998,
+     "modulo_sobre_ks91": 0.828,
+     "completo_sobre_ks91": 0.83
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 83.4,
+     "modelo_completo_S10": 6586.64,
+     "modulo_S10": 6604.24,
+     "ks91_S10": 6317.0,
+     "modulo_sobre_completo": 1.003,
+     "modulo_sobre_ks91": 1.045,
+     "completo_sobre_ks91": 1.043
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 85,
+     "modelo_completo_S10": 7904.82,
+     "modulo_S10": 7733.63,
+     "ks91_S10": 7157.6,
+     "modulo_sobre_completo": 0.978,
+     "modulo_sobre_ks91": 1.08,
+     "completo_sobre_ks91": 1.104
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 145.2,
+     "modelo_completo_S10": 9444.87,
+     "modulo_S10": 9322.75,
+     "ks91_S10": 11153.9,
+     "modulo_sobre_completo": 0.987,
+     "modulo_sobre_ks91": 0.836,
+     "completo_sobre_ks91": 0.847
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 85,
+     "modelo_completo_S10": 7924.67,
+     "modulo_S10": 7826.95,
+     "ks91_S10": 7157.6,
+     "modulo_sobre_completo": 0.988,
+     "modulo_sobre_ks91": 1.094,
+     "completo_sobre_ks91": 1.107
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 86.6,
+     "modelo_completo_S10": 9415.2,
+     "modulo_S10": 9388.36,
+     "ks91_S10": 8133.5,
+     "modulo_sobre_completo": 0.997,
+     "modulo_sobre_ks91": 1.154,
+     "completo_sobre_ks91": 1.158
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 150.2,
+     "modelo_completo_S10": 11344.27,
+     "modulo_S10": 11416.93,
+     "ks91_S10": 13344.5,
+     "modulo_sobre_completo": 1.006,
+     "modulo_sobre_ks91": 0.856,
+     "completo_sobre_ks91": 0.85
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 86.6,
+     "modelo_completo_S10": 9477.46,
+     "modulo_S10": 9488.12,
+     "ks91_S10": 8133.5,
+     "modulo_sobre_completo": 1.001,
+     "modulo_sobre_ks91": 1.167,
+     "completo_sobre_ks91": 1.165
+    }
+   ]
+  },
+  {
+   "sol": -23.7,
+   "lua_elevacao": 15.16,
+   "celula_elevacao": 12.77,
+   "fase": 9.16,
+   "extincao_mag": 0.253,
+   "direcoes": [
+    {
+     "elevacao": 90,
+     "angulo_da_lua": 74.8,
+     "modelo_completo_S10": 2697.48,
+     "modulo_S10": 2357.2,
+     "ks91_S10": 2819.4,
+     "modulo_sobre_completo": 0.874,
+     "modulo_sobre_ks91": 0.836,
+     "completo_sobre_ks91": 0.957
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 44.8,
+     "modelo_completo_S10": 4821.52,
+     "modulo_S10": 3953.74,
+     "ks91_S10": 5332.2,
+     "modulo_sobre_completo": 0.82,
+     "modulo_sobre_ks91": 0.741,
+     "completo_sobre_ks91": 0.904
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 76.9,
+     "modelo_completo_S10": 2958.47,
+     "modulo_S10": 2644.14,
+     "ks91_S10": 3111.0,
+     "modulo_sobre_completo": 0.894,
+     "modulo_sobre_ks91": 0.85,
+     "completo_sobre_ks91": 0.951
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 104.8,
+     "modelo_completo_S10": 2907.01,
+     "modulo_S10": 2600.06,
+     "ks91_S10": 2992.8,
+     "modulo_sobre_completo": 0.894,
+     "modulo_sobre_ks91": 0.869,
+     "completo_sobre_ks91": 0.971
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 76.9,
+     "modelo_completo_S10": 2893.61,
+     "modulo_S10": 2637.12,
+     "ks91_S10": 3111.0,
+     "modulo_sobre_completo": 0.911,
+     "modulo_sobre_ks91": 0.848,
+     "completo_sobre_ks91": 0.93
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 29.8,
+     "modelo_completo_S10": 9790.01,
+     "modulo_S10": 7792.22,
+     "ks91_S10": 9031.3,
+     "modulo_sobre_completo": 0.796,
+     "modulo_sobre_ks91": 0.863,
+     "completo_sobre_ks91": 1.084
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 79.3,
+     "modelo_completo_S10": 3480.62,
+     "modulo_S10": 3103.72,
+     "ks91_S10": 3581.0,
+     "modulo_sobre_completo": 0.892,
+     "modulo_sobre_ks91": 0.867,
+     "completo_sobre_ks91": 0.972
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 119.8,
+     "modelo_completo_S10": 3594.15,
+     "modulo_S10": 3313.11,
+     "ks91_S10": 4058.6,
+     "modulo_sobre_completo": 0.922,
+     "modulo_sobre_ks91": 0.816,
+     "completo_sobre_ks91": 0.886
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 79.3,
+     "modelo_completo_S10": 3360.99,
+     "modulo_S10": 3093.73,
+     "ks91_S10": 3581.0,
+     "modulo_sobre_completo": 0.92,
+     "modulo_sobre_ks91": 0.864,
+     "completo_sobre_ks91": 0.939
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 82.5,
+     "modelo_completo_S10": 4487.67,
+     "modulo_S10": 4032.85,
+     "ks91_S10": 4507.3,
+     "modulo_sobre_completo": 0.899,
+     "modulo_sobre_ks91": 0.895,
+     "completo_sobre_ks91": 0.996
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 134.8,
+     "modelo_completo_S10": 5142.74,
+     "modulo_S10": 4745.94,
+     "ks91_S10": 6216.6,
+     "modulo_sobre_completo": 0.923,
+     "modulo_sobre_ks91": 0.763,
+     "completo_sobre_ks91": 0.827
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 82.5,
+     "modelo_completo_S10": 4499.64,
+     "modulo_S10": 4020.32,
+     "ks91_S10": 4507.3,
+     "modulo_sobre_completo": 0.893,
+     "modulo_sobre_ks91": 0.892,
+     "completo_sobre_ks91": 0.998
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 84.9,
+     "modelo_completo_S10": 5917.09,
+     "modulo_S10": 5225.38,
+     "ks91_S10": 5609.1,
+     "modulo_sobre_completo": 0.883,
+     "modulo_sobre_ks91": 0.932,
+     "completo_sobre_ks91": 1.055
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 144.8,
+     "modelo_completo_S10": 6942.35,
+     "modulo_S10": 6492.07,
+     "ks91_S10": 8703.5,
+     "modulo_sobre_completo": 0.935,
+     "modulo_sobre_ks91": 0.746,
+     "completo_sobre_ks91": 0.798
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 84.9,
+     "modelo_completo_S10": 5824.21,
+     "modulo_S10": 5210.93,
+     "ks91_S10": 5609.1,
+     "modulo_sobre_completo": 0.895,
+     "modulo_sobre_ks91": 0.929,
+     "completo_sobre_ks91": 1.038
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 86.1,
+     "modelo_completo_S10": 6838.85,
+     "modulo_S10": 6170.18,
+     "ks91_S10": 6376.2,
+     "modulo_sobre_completo": 0.902,
+     "modulo_sobre_ks91": 0.968,
+     "completo_sobre_ks91": 1.073
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 149.8,
+     "modelo_completo_S10": 8407.37,
+     "modulo_S10": 7804.46,
+     "ks91_S10": 10404.7,
+     "modulo_sobre_completo": 0.928,
+     "modulo_sobre_ks91": 0.75,
+     "completo_sobre_ks91": 0.808
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 86.1,
+     "modelo_completo_S10": 6698.72,
+     "modulo_S10": 6154.47,
+     "ks91_S10": 6376.2,
+     "modulo_sobre_completo": 0.919,
+     "modulo_sobre_ks91": 0.965,
+     "completo_sobre_ks91": 1.051
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 87.4,
+     "modelo_completo_S10": 8126.58,
+     "modulo_S10": 7435.19,
+     "ks91_S10": 7261.4,
+     "modulo_sobre_completo": 0.915,
+     "modulo_sobre_ks91": 1.024,
+     "completo_sobre_ks91": 1.119
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 154.8,
+     "modelo_completo_S10": 10202.25,
+     "modulo_S10": 9429.95,
+     "ks91_S10": 12381.1,
+     "modulo_sobre_completo": 0.924,
+     "modulo_sobre_ks91": 0.762,
+     "completo_sobre_ks91": 0.824
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 87.4,
+     "modelo_completo_S10": 8277.36,
+     "modulo_S10": 7417.7,
+     "ks91_S10": 7261.4,
+     "modulo_sobre_completo": 0.896,
+     "modulo_sobre_ks91": 1.022,
+     "completo_sobre_ks91": 1.14
+    }
+   ]
+  },
+  {
+   "sol": -20.3,
+   "lua_elevacao": 11.96,
+   "celula_elevacao": 12.77,
+   "fase": 9.05,
+   "extincao_mag": 0.253,
+   "direcoes": [
+    {
+     "elevacao": 90,
+     "angulo_da_lua": 78,
+     "modelo_completo_S10": 2327.74,
+     "modulo_S10": 2363.91,
+     "ks91_S10": 2473.6,
+     "modulo_sobre_completo": 1.016,
+     "modulo_sobre_ks91": 0.956,
+     "completo_sobre_ks91": 0.941
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 48,
+     "modelo_completo_S10": 3758.13,
+     "modulo_S10": 3964.5,
+     "ks91_S10": 4515.9,
+     "modulo_sobre_completo": 1.055,
+     "modulo_sobre_ks91": 0.878,
+     "completo_sobre_ks91": 0.832
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 79.7,
+     "modelo_completo_S10": 2581.06,
+     "modulo_S10": 2645.6,
+     "ks91_S10": 2749.1,
+     "modulo_sobre_completo": 1.025,
+     "modulo_sobre_ks91": 0.962,
+     "completo_sobre_ks91": 0.939
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 108,
+     "modelo_completo_S10": 2563.24,
+     "modulo_S10": 2606.98,
+     "ks91_S10": 2780.3,
+     "modulo_sobre_completo": 1.017,
+     "modulo_sobre_ks91": 0.938,
+     "completo_sobre_ks91": 0.922
+    },
+    {
+     "elevacao": 60,
+     "angulo_da_lua": 79.7,
+     "modelo_completo_S10": 2495.98,
+     "modulo_S10": 2648.61,
+     "ks91_S10": 2749.1,
+     "modulo_sobre_completo": 1.061,
+     "modulo_sobre_ks91": 0.963,
+     "completo_sobre_ks91": 0.908
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 33,
+     "modelo_completo_S10": 7366.38,
+     "modulo_S10": 7812.25,
+     "ks91_S10": 7528.6,
+     "modulo_sobre_completo": 1.061,
+     "modulo_sobre_ks91": 1.038,
+     "completo_sobre_ks91": 0.978
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 81.6,
+     "modelo_completo_S10": 2999.38,
+     "modulo_S10": 3104.65,
+     "ks91_S10": 3188.6,
+     "modulo_sobre_completo": 1.035,
+     "modulo_sobre_ks91": 0.974,
+     "completo_sobre_ks91": 0.941
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 123,
+     "modelo_completo_S10": 3320.88,
+     "modulo_S10": 3322.03,
+     "ks91_S10": 3817.1,
+     "modulo_sobre_completo": 1.0,
+     "modulo_sobre_ks91": 0.87,
+     "completo_sobre_ks91": 0.87
+    },
+    {
+     "elevacao": 45,
+     "angulo_da_lua": 81.6,
+     "modelo_completo_S10": 2950.34,
+     "modulo_S10": 3108.84,
+     "ks91_S10": 3188.6,
+     "modulo_sobre_completo": 1.054,
+     "modulo_sobre_ks91": 0.975,
+     "completo_sobre_ks91": 0.925
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 18,
+     "modelo_completo_S10": 26854.55,
+     "modulo_S10": 30571.69,
+     "ks91_S10": 15015.0,
+     "modulo_sobre_completo": 1.138,
+     "modulo_sobre_ks91": 2.036,
+     "completo_sobre_ks91": 1.789
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 84.1,
+     "modelo_completo_S10": 3880.92,
+     "modulo_S10": 4035.62,
+     "ks91_S10": 4047.4,
+     "modulo_sobre_completo": 1.04,
+     "modulo_sobre_ks91": 0.997,
+     "completo_sobre_ks91": 0.959
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 138,
+     "modelo_completo_S10": 4579.31,
+     "modulo_S10": 4759.43,
+     "ks91_S10": 5838.1,
+     "modulo_sobre_completo": 1.039,
+     "modulo_sobre_ks91": 0.815,
+     "completo_sobre_ks91": 0.784
+    },
+    {
+     "elevacao": 30,
+     "angulo_da_lua": 84.1,
+     "modelo_completo_S10": 3837.01,
+     "modulo_S10": 4040.95,
+     "ks91_S10": 4047.4,
+     "modulo_sobre_completo": 1.053,
+     "modulo_sobre_ks91": 0.998,
+     "completo_sobre_ks91": 0.948
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 85.9,
+     "modelo_completo_S10": 4957.45,
+     "modulo_S10": 5227.49,
+     "ks91_S10": 5062.5,
+     "modulo_sobre_completo": 1.054,
+     "modulo_sobre_ks91": 1.033,
+     "completo_sobre_ks91": 0.979
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 148,
+     "modelo_completo_S10": 6232.29,
+     "modulo_S10": 6509.56,
+     "ks91_S10": 8127.3,
+     "modulo_sobre_completo": 1.044,
+     "modulo_sobre_ks91": 0.801,
+     "completo_sobre_ks91": 0.767
+    },
+    {
+     "elevacao": 20,
+     "angulo_da_lua": 85.9,
+     "modelo_completo_S10": 5006.85,
+     "modulo_S10": 5233.61,
+     "ks91_S10": 5062.5,
+     "modulo_sobre_completo": 1.045,
+     "modulo_sobre_ks91": 1.034,
+     "completo_sobre_ks91": 0.989
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 86.9,
+     "modelo_completo_S10": 5925.49,
+     "modulo_S10": 6178,
+     "ks91_S10": 5763.7,
+     "modulo_sobre_completo": 1.043,
+     "modulo_sobre_ks91": 1.072,
+     "completo_sobre_ks91": 1.028
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 153,
+     "modelo_completo_S10": 7542.28,
+     "modulo_S10": 7827.63,
+     "ks91_S10": 9680.2,
+     "modulo_sobre_completo": 1.038,
+     "modulo_sobre_ks91": 0.809,
+     "completo_sobre_ks91": 0.779
+    },
+    {
+     "elevacao": 15,
+     "angulo_da_lua": 86.9,
+     "modelo_completo_S10": 5892.82,
+     "modulo_S10": 6184.71,
+     "ks91_S10": 5763.7,
+     "modulo_sobre_completo": 1.05,
+     "modulo_sobre_ks91": 1.073,
+     "completo_sobre_ks91": 1.022
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 87.9,
+     "modelo_completo_S10": 7020.23,
+     "modulo_S10": 7444.62,
+     "ks91_S10": 6574.5,
+     "modulo_sobre_completo": 1.06,
+     "modulo_sobre_ks91": 1.132,
+     "completo_sobre_ks91": 1.068
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 158,
+     "modelo_completo_S10": 8942.29,
+     "modulo_S10": 9455.3,
+     "ks91_S10": 11472.7,
+     "modulo_sobre_completo": 1.057,
+     "modulo_sobre_ks91": 0.824,
+     "completo_sobre_ks91": 0.779
+    },
+    {
+     "elevacao": 10,
+     "angulo_da_lua": 87.9,
+     "modelo_completo_S10": 7057.68,
+     "modulo_S10": 7452.08,
+     "ks91_S10": 6574.5,
+     "modulo_sobre_completo": 1.056,
+     "modulo_sobre_ks91": 1.133,
+     "completo_sobre_ks91": 1.073
+    }
+   ]
+  }
+ ],
+ "resumo": {
+  "todas as direções": {
+   "mediana": 0.997,
+   "minimo": 0.796,
+   "maximo": 1.138,
+   "direcoes": 64
+  },
+  "direções a 20° ou mais": {
+   "mediana": 0.998,
+   "minimo": 0.796,
+   "maximo": 1.138,
+   "direcoes": 46
+  },
+  "direções a 15°": {
+   "mediana": 0.987,
+   "minimo": 0.902,
+   "maximo": 1.05,
+   "direcoes": 9
+  },
+  "direções a 10°": {
+   "mediana": 1.001,
+   "minimo": 0.896,
+   "maximo": 1.06,
+   "direcoes": 9
+  },
+  "Lua a 20° (célula a 19.2°)": {
+   "mediana": 0.988,
+   "minimo": 0.907,
+   "maximo": 1.016,
+   "direcoes": 21
+  },
+  "Lua a 15° (célula a 12.8°)": {
+   "mediana": 0.899,
+   "minimo": 0.796,
+   "maximo": 0.935,
+   "direcoes": 21
+  },
+  "Lua a 12° (célula a 12.8°)": {
+   "mediana": 1.05,
+   "minimo": 1.0,
+   "maximo": 1.138,
+   "direcoes": 22
+  },
+  "direções a 10° ou 15°, a 60° ou mais da Lua": {
+   "mediana": 0.997,
+   "minimo": 0.896,
+   "maximo": 1.06,
+   "direcoes": 18
+  }
+ }
+}

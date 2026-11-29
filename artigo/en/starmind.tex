@@ -1,0 +1,93 @@
+% One million satellites in the night sky -- English version, Open Journal of Astrophysics style.
+% Working copy derived from the consolidated Portuguese version (../pt/), shortened and translated.
+% Compile: pdflatex starmind && bibtex starmind && pdflatex starmind && pdflatex starmind
+\documentclass[twocolumn,iop,numberedappendix,appendixfloats]{openjournal}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\graphicspath{{./figuras/}}
+
+% Words that TeX hyphenates badly or should not hyphenate.
+\hyphenation{WebGL Vea-dei-ros Kris-ciu-nas un-re-solved Star-link Star-mind earth-shine air-glow Pa-ra-nal}
+
+% Ragged-right paragraph cells for the narrow table columns: write >{\RaggedR}p{...} in the column
+% specification (justified p columns give rivers and hyphenated cells). The lines after the first are
+% indented, so that a wrapped cell is not mistaken for a new row.
+\newcommand{\RaggedR}{\raggedright\arraybackslash\hangindent=0.8em\hangafter=1\relax}
+
+% Appendix tables are set where they are declared, not as floats, so that each one stays under its
+% heading (in the one-column appendix the class leaves table* floats stuck until the end of the document).
+% \table@hook is the font size that the class gives to the table floats.
+\makeatletter
+\newenvironment{apptable}
+  {\par\addvspace{\medskipamount}\noindent\begin{minipage}{\textwidth}\def\@captype{table}\centering\table@hook}
+  {\end{minipage}\par\addvspace{\medskipamount}}
+\makeatother
+
+% The class pulls the author block up by 2.63 lines after the title, which with current revtex4-2
+% makes a two-line title overlap the author (the sources of published OJAp papers show the same).
+\makeatletter
+\def\frontmatter@title@below{\vspace*{-1.4\baselineskip}}
+\makeatother
+
+\newcommand{\dg}{\ensuremath{^\circ}}
+\newcommand{\masq}{mag\,arcsec$^{-2}$}
+\newcommand{\sten}{S$_{10}$}
+\newcommand{\msq}{m$^{2}$}
+
+\begin{document}
+\journalinfo{The Open Journal of Astrophysics}
+\submitted{Draft version of 29 November 2026; not yet submitted}
+
+\shorttitle{Naked-eye visibility of the Starmind constellation}
+\shortauthors{Pallotta}
+\title{One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation}
+\author{Pedro Pallotta$^{\star}$}
+\affiliation{Space Orbit, Brazil}
+\thanks{$^\star$ E-mail: \nolinkurl{pallottapedro@gmail.com}}
+
+\begin{abstract}
+This work estimates how many of the up to 1,000,000 satellites of the Starmind constellation would be visible to the naked eye from a dark tropical site, with no brightness mitigation. A simulation computes, for each satellite, its position, the brightness of its surfaces (published dimensions and assumed reflectances), the Earth's shadow, and the sky background, which sets the limiting magnitude in each direction. The constellation is divided in proportion to the per-shell maxima filed by SpaceX, in three scenarios for the unpublished local time of the Sun-synchronous planes. At the zenith, the simulated sky is within 0.3 mag of twilight measurements; applied to 1,173 observations of Starlink satellites, the reflection law predicts magnitudes 0.65 mag too bright on average. At Chapada dos Veadeiros (Brazil), 56 minutes after sunset, 13 to 35 thousand satellites are visible with 1,000,000 in orbit, depending on the configuration of the planes (21 thousand in the reference scenario, which assumes perfect pointing), and 1.0 to 2.2 thousand with 100,000. Adding pessimistic and optimistic combinations of the other assumptions, the count goes from 6 to 75 thousand; the light transmitted through the solar array, the radiator orientation, the brightness of the bus and the position of the orbital planes matter most. Satellites are visible for 2 h 20 min at each end of the night. In the reference scenario they outnumber the stars visible by the same criterion 24 to 1, and the light they scatter in the atmosphere hides 14 to 25 per cent of those stars. The full constellation would place thousands to tens of thousands of naked-eye satellites in the sky.
+\end{abstract}
+
+\keywords{light pollution -- atmospheric effects -- methods: numerical -- space vehicles -- site testing}
+\maketitle
+
+\input{sec1_intro}
+\input{sec2_methods}
+\input{sec3_validation}
+\input{sec4_results}
+\input{sec5_discussion}
+\input{sec6_conclusions}
+
+\section*{Acknowledgements}
+The simulation code, the calculations, the figures and the text of this paper were produced with generative artificial-intelligence models from Anthropic (Claude Opus 5.5 and Claude Fable 5.2, through Claude Code), under the direction and review of the author, who takes full responsibility for the content. The English text is a translation and condensation, made with the same models, of an original written in Portuguese. Such models can make errors of calculation, programming and interpretation. The results passed the checks described in Section~\ref{sec:validation}, but have not been independently reviewed, and should be read as estimates conditional on the assumptions of Appendix~\ref{app:assumptions}.
+
+The author thanks the institutions that maintain the public data used in the simulation. The night-lights map from which the light pollution is computed (Section~\ref{sec:atmosphere}) is the night-side Earth texture of Solar System Scope (CC BY 4.0), built from NASA's Black Marble mosaic. The terrain is from NASA's Shuttle Radar Topography Mission. The star catalogue is the Yale Bright Star Catalogue \citep{hoffleit1991}.
+
+This work received no funding. The author declares no conflict of interest.
+
+\section*{Data Availability}
+The simulation is a single self-contained WebGL2 HTML file. It is part of a repository that is not public; the code, the analysis scripts and their outputs are available from the author on request. The results in this paper correspond to revision \texttt{41945ca} of that repository (29 November 2026). The Starlink photometry used in Section~\ref{sec:val-sat} accompanies \citet{fankhauser2023}.
+
+\bibliographystyle{mnras}
+\bibliography{refs}
+
+% The appendix starts on a new page unless the current one still has room for the heading and
+% Table A1 (three quarters of the text height); otherwise the heading would be stranded at the foot
+% of the page. To force the break in every case, replace the \ifdim line by \clearpage.
+\onecolumngrid\par
+\ifdim\dimexpr\pagegoal-\pagetotal\relax<\dimexpr3\textheight/4\relax \clearpage \fi
+\raggedbottom
+\appendix
+% Appendix tables are numbered A1, B1, ...; without this their hyperlink anchors (table.1, ...) would
+% collide with those of Tables 1 to 4. There are no figures in the appendices, so \theHfigure needs no change.
+\renewcommand{\theHtable}{\thesection.\arabic{table}}
+\input{app_assumptions}
+\input{app_tables}
+
+\end{document}

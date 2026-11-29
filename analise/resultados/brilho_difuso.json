@@ -1,0 +1,1352 @@
+{
+ "AI1 (modelo de referência)": [
+  {
+   "min": 20,
+   "sol": -5.5,
+   "zenite_sem": 1112474,
+   "zenite_com": 1112795,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 78636,
+     "iluminados": 78396,
+     "visiveis": 0,
+     "iluminancia_lux": 1.1967415731499194e-07,
+     "direta_S10": 1555,
+     "natural_sem_S10": 2378171,
+     "natural_com_S10": 2378831
+    },
+    {
+     "acima_de": 20,
+     "satelites": 32738,
+     "iluminados": 32738,
+     "visiveis": 0,
+     "iluminancia_lux": 9.119463521728516e-08,
+     "direta_S10": 1801,
+     "natural_sem_S10": 1857985,
+     "natural_com_S10": 1858542
+    }
+   ]
+  },
+  {
+   "min": 30,
+   "sol": -7.8,
+   "zenite_sem": 62437,
+   "zenite_com": 62743,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 78292,
+     "iluminados": 76905,
+     "visiveis": 3728,
+     "iluminancia_lux": 1.0307347798236013e-07,
+     "direta_S10": 1339,
+     "natural_sem_S10": 161635,
+     "natural_com_S10": 162197
+    },
+    {
+     "acima_de": 20,
+     "satelites": 30912,
+     "iluminados": 30912,
+     "visiveis": 3628,
+     "iluminancia_lux": 7.934081973876954e-08,
+     "direta_S10": 1567,
+     "natural_sem_S10": 105900,
+     "natural_com_S10": 106378
+    }
+   ]
+  },
+  {
+   "min": 40,
+   "sol": -10.2,
+   "zenite_sem": 5439,
+   "zenite_com": 5702,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 76787,
+     "iluminados": 73556,
+     "visiveis": 15027,
+     "iluminancia_lux": 8.652805351061821e-08,
+     "direta_S10": 1124,
+     "natural_sem_S10": 11156,
+     "natural_com_S10": 11626
+    },
+    {
+     "acima_de": 20,
+     "satelites": 28182,
+     "iluminados": 28182,
+     "visiveis": 10377,
+     "iluminancia_lux": 6.734029094848633e-08,
+     "direta_S10": 1330,
+     "natural_sem_S10": 7880,
+     "natural_com_S10": 8281
+    }
+   ]
+  },
+  {
+   "min": 50,
+   "sol": -12.5,
+   "zenite_sem": 1124,
+   "zenite_com": 1343,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 75233,
+     "iluminados": 70147,
+     "visiveis": 20484,
+     "iluminancia_lux": 7.223614175466299e-08,
+     "direta_S10": 939,
+     "natural_sem_S10": 1586,
+     "natural_com_S10": 1977
+    },
+    {
+     "acima_de": 20,
+     "satelites": 25825,
+     "iluminados": 25825,
+     "visiveis": 12888,
+     "iluminancia_lux": 5.8966885034179686e-08,
+     "direta_S10": 1164,
+     "natural_sem_S10": 1498,
+     "natural_com_S10": 1836
+    }
+   ]
+  },
+  {
+   "min": 56,
+   "sol": -14,
+   "zenite_sem": 568,
+   "zenite_com": 745,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 73877,
+     "iluminados": 67298,
+     "visiveis": 20858,
+     "iluminancia_lux": 6.394588321273327e-08,
+     "direta_S10": 831,
+     "natural_sem_S10": 706,
+     "natural_com_S10": 1050
+    },
+    {
+     "acima_de": 20,
+     "satelites": 23569,
+     "iluminados": 23567,
+     "visiveis": 13395,
+     "iluminancia_lux": 5.375831791687012e-08,
+     "direta_S10": 1061,
+     "natural_sem_S10": 711,
+     "natural_com_S10": 1012
+    }
+   ]
+  },
+  {
+   "min": 60,
+   "sol": -14.9,
+   "zenite_sem": 498,
+   "zenite_com": 669,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 72164,
+     "iluminados": 64741,
+     "visiveis": 19722,
+     "iluminancia_lux": 6.067105725854039e-08,
+     "direta_S10": 788,
+     "natural_sem_S10": 576,
+     "natural_com_S10": 900
+    },
+    {
+     "acima_de": 20,
+     "satelites": 22853,
+     "iluminados": 22777,
+     "visiveis": 13122,
+     "iluminancia_lux": 5.2299540880334376e-08,
+     "direta_S10": 1033,
+     "natural_sem_S10": 603,
+     "natural_com_S10": 890
+    }
+   ]
+  },
+  {
+   "min": 70,
+   "sol": -17.3,
+   "zenite_sem": 426,
+   "zenite_com": 593,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 67801,
+     "iluminados": 58037,
+     "visiveis": 16542,
+     "iluminancia_lux": 5.233891447135806e-08,
+     "direta_S10": 680,
+     "natural_sem_S10": 460,
+     "natural_com_S10": 733
+    },
+    {
+     "acima_de": 20,
+     "satelites": 20282,
+     "iluminados": 19563,
+     "visiveis": 11484,
+     "iluminancia_lux": 4.6722901229256395e-08,
+     "direta_S10": 923,
+     "natural_sem_S10": 495,
+     "natural_com_S10": 744
+    }
+   ]
+  },
+  {
+   "min": 80,
+   "sol": -19.6,
+   "zenite_sem": 426,
+   "zenite_com": 581,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 62684,
+     "iluminados": 50538,
+     "visiveis": 12923,
+     "iluminancia_lux": 4.133827196428776e-08,
+     "direta_S10": 537,
+     "natural_sem_S10": 447,
+     "natural_com_S10": 658
+    },
+    {
+     "acima_de": 20,
+     "satelites": 17371,
+     "iluminados": 15681,
+     "visiveis": 9316,
+     "iluminancia_lux": 3.774332243065238e-08,
+     "direta_S10": 745,
+     "natural_sem_S10": 484,
+     "natural_com_S10": 682
+    }
+   ]
+  },
+  {
+   "min": 90,
+   "sol": -22,
+   "zenite_sem": 432,
+   "zenite_com": 559,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 58453,
+     "iluminados": 43987,
+     "visiveis": 10100,
+     "iluminancia_lux": 2.9329304633414747e-08,
+     "direta_S10": 381,
+     "natural_sem_S10": 443,
+     "natural_com_S10": 591
+    },
+    {
+     "acima_de": 20,
+     "satelites": 15426,
+     "iluminados": 12459,
+     "visiveis": 7614,
+     "iluminancia_lux": 2.708373889040351e-08,
+     "direta_S10": 535,
+     "natural_sem_S10": 482,
+     "natural_com_S10": 622
+    }
+   ]
+  },
+  {
+   "min": 100,
+   "sol": -24.4,
+   "zenite_sem": 439,
+   "zenite_com": 527,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 54452,
+     "iluminados": 37397,
+     "visiveis": 7938,
+     "iluminancia_lux": 1.7253385670155288e-08,
+     "direta_S10": 224,
+     "natural_sem_S10": 441,
+     "natural_com_S10": 527
+    },
+    {
+     "acima_de": 20,
+     "satelites": 14063,
+     "iluminados": 9701,
+     "visiveis": 6277,
+     "iluminancia_lux": 1.589149691067934e-08,
+     "direta_S10": 314,
+     "natural_sem_S10": 480,
+     "natural_com_S10": 562
+    }
+   ]
+  },
+  {
+   "min": 110,
+   "sol": -26.8,
+   "zenite_sem": 446,
+   "zenite_com": 488,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 50940,
+     "iluminados": 31510,
+     "visiveis": 6028,
+     "iluminancia_lux": 8.642133778077365e-09,
+     "direta_S10": 112,
+     "natural_sem_S10": 439,
+     "natural_com_S10": 483
+    },
+    {
+     "acima_de": 20,
+     "satelites": 13335,
+     "iluminados": 7608,
+     "visiveis": 5032,
+     "iluminancia_lux": 7.80231362386346e-09,
+     "direta_S10": 154,
+     "natural_sem_S10": 479,
+     "natural_com_S10": 520
+    }
+   ]
+  },
+  {
+   "min": 120,
+   "sol": -29.1,
+   "zenite_sem": 455,
+   "zenite_com": 476,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 47725,
+     "iluminados": 25523,
+     "visiveis": 4012,
+     "iluminancia_lux": 4.142915788066388e-09,
+     "direta_S10": 54,
+     "natural_sem_S10": 437,
+     "natural_com_S10": 458
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12756,
+     "iluminados": 5549,
+     "visiveis": 3488,
+     "iluminancia_lux": 3.5760490178883076e-09,
+     "direta_S10": 71,
+     "natural_sem_S10": 478,
+     "natural_com_S10": 497
+    }
+   ]
+  },
+  {
+   "min": 140,
+   "sol": -33.9,
+   "zenite_sem": 487,
+   "zenite_com": 488,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 43217,
+     "iluminados": 16061,
+     "visiveis": 1144,
+     "iluminancia_lux": 6.609645055234433e-10,
+     "direta_S10": 9,
+     "natural_sem_S10": 434,
+     "natural_com_S10": 438
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12834,
+     "iluminados": 2941,
+     "visiveis": 1144,
+     "iluminancia_lux": 4.0271644377708436e-10,
+     "direta_S10": 8,
+     "natural_sem_S10": 476,
+     "natural_com_S10": 479
+    }
+   ]
+  },
+  {
+   "min": 160,
+   "sol": -38.7,
+   "zenite_sem": 569,
+   "zenite_com": 569,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 41484,
+     "iluminados": 9010,
+     "visiveis": 137,
+     "iluminancia_lux": 2.0716258294582369e-10,
+     "direta_S10": 3,
+     "natural_sem_S10": 432,
+     "natural_com_S10": 433
+    },
+    {
+     "acima_de": 20,
+     "satelites": 13094,
+     "iluminados": 1021,
+     "visiveis": 137,
+     "iluminancia_lux": 7.664708236455917e-11,
+     "direta_S10": 2,
+     "natural_sem_S10": 475,
+     "natural_com_S10": 476
+    }
+   ]
+  },
+  {
+   "min": 180,
+   "sol": -43.5,
+   "zenite_sem": 947,
+   "zenite_com": 947,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 40806,
+     "iluminados": 4545,
+     "visiveis": 0,
+     "iluminancia_lux": 6.186918699145317e-11,
+     "direta_S10": 1,
+     "natural_sem_S10": 430,
+     "natural_com_S10": 431
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12881,
+     "iluminados": 178,
+     "visiveis": 0,
+     "iluminancia_lux": 4.100384712219239e-12,
+     "direta_S10": 0,
+     "natural_sem_S10": 473,
+     "natural_com_S10": 474
+    }
+   ]
+  },
+  {
+   "min": 240,
+   "sol": -57.9,
+   "zenite_sem": 593,
+   "zenite_com": 593,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 40878,
+     "iluminados": 0,
+     "visiveis": 0,
+     "iluminancia_lux": 0,
+     "direta_S10": 0,
+     "natural_sem_S10": 427,
+     "natural_com_S10": 427
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12792,
+     "iluminados": 0,
+     "visiveis": 0,
+     "iluminancia_lux": 0,
+     "direta_S10": 0,
+     "natural_sem_S10": 471,
+     "natural_com_S10": 471
+    }
+   ]
+  }
+ ],
+ "esfera lambertiana de 160 m²": [
+  {
+   "min": 20,
+   "sol": -5.5,
+   "zenite_sem": 1109892,
+   "zenite_com": 1111113,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 78608,
+     "iluminados": 78373,
+     "visiveis": 0,
+     "iluminancia_lux": 3.8062380314920544e-07,
+     "direta_S10": 4945,
+     "natural_sem_S10": 2378987,
+     "natural_com_S10": 2381035
+    },
+    {
+     "acima_de": 20,
+     "satelites": 32738,
+     "iluminados": 32738,
+     "visiveis": 0,
+     "iluminancia_lux": 3.117111025390625e-07,
+     "direta_S10": 6155,
+     "natural_sem_S10": 1857847,
+     "natural_com_S10": 1859637
+    }
+   ]
+  },
+  {
+   "min": 30,
+   "sol": -7.8,
+   "zenite_sem": 62209,
+   "zenite_com": 63392,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 78269,
+     "iluminados": 76878,
+     "visiveis": 11278,
+     "iluminancia_lux": 3.4858681167737844e-07,
+     "direta_S10": 4529,
+     "natural_sem_S10": 161748,
+     "natural_com_S10": 163612
+    },
+    {
+     "acima_de": 20,
+     "satelites": 30912,
+     "iluminados": 30912,
+     "visiveis": 10958,
+     "iluminancia_lux": 2.8531126025390625e-07,
+     "direta_S10": 5634,
+     "natural_sem_S10": 105897,
+     "natural_com_S10": 107531
+    }
+   ]
+  },
+  {
+   "min": 40,
+   "sol": -10.2,
+   "zenite_sem": 5428,
+   "zenite_com": 6444,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 76786,
+     "iluminados": 73551,
+     "visiveis": 33120,
+     "iluminancia_lux": 3.0341916236447693e-07,
+     "direta_S10": 3942,
+     "natural_sem_S10": 11166,
+     "natural_com_S10": 12793
+    },
+    {
+     "acima_de": 20,
+     "satelites": 28182,
+     "iluminados": 28182,
+     "visiveis": 22097,
+     "iluminancia_lux": 2.4711068798828125e-07,
+     "direta_S10": 4879,
+     "natural_sem_S10": 7880,
+     "natural_com_S10": 9299
+    }
+   ]
+  },
+  {
+   "min": 50,
+   "sol": -12.5,
+   "zenite_sem": 1123,
+   "zenite_com": 1979,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 75207,
+     "iluminados": 70119,
+     "visiveis": 40712,
+     "iluminancia_lux": 2.609015317983806e-07,
+     "direta_S10": 3390,
+     "natural_sem_S10": 1586,
+     "natural_com_S10": 2990
+    },
+    {
+     "acima_de": 20,
+     "satelites": 25825,
+     "iluminados": 25825,
+     "visiveis": 23824,
+     "iluminancia_lux": 2.146588201171875e-07,
+     "direta_S10": 4239,
+     "natural_sem_S10": 1498,
+     "natural_com_S10": 2722
+    }
+   ]
+  },
+  {
+   "min": 56,
+   "sol": -14,
+   "zenite_sem": 569,
+   "zenite_com": 1252,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 73878,
+     "iluminados": 67288,
+     "visiveis": 40998,
+     "iluminancia_lux": 2.324736697848916e-07,
+     "direta_S10": 3020,
+     "natural_sem_S10": 706,
+     "natural_com_S10": 1957
+    },
+    {
+     "acima_de": 20,
+     "satelites": 23569,
+     "iluminados": 23567,
+     "visiveis": 22917,
+     "iluminancia_lux": 1.9312022954101562e-07,
+     "direta_S10": 3813,
+     "natural_sem_S10": 711,
+     "natural_com_S10": 1804
+    }
+   ]
+  },
+  {
+   "min": 60,
+   "sol": -14.9,
+   "zenite_sem": 498,
+   "zenite_com": 1133,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 72138,
+     "iluminados": 64708,
+     "visiveis": 39900,
+     "iluminancia_lux": 2.1866295880692603e-07,
+     "direta_S10": 2841,
+     "natural_sem_S10": 576,
+     "natural_com_S10": 1751
+    },
+    {
+     "acima_de": 20,
+     "satelites": 22853,
+     "iluminados": 22777,
+     "visiveis": 22200,
+     "iluminancia_lux": 1.838078636759162e-07,
+     "direta_S10": 3629,
+     "natural_sem_S10": 603,
+     "natural_com_S10": 1635
+    }
+   ]
+  },
+  {
+   "min": 70,
+   "sol": -17.3,
+   "zenite_sem": 427,
+   "zenite_com": 1007,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 67810,
+     "iluminados": 58035,
+     "visiveis": 35760,
+     "iluminancia_lux": 1.861344012028754e-07,
+     "direta_S10": 2418,
+     "natural_sem_S10": 459,
+     "natural_com_S10": 1450
+    },
+    {
+     "acima_de": 20,
+     "satelites": 20282,
+     "iluminados": 19563,
+     "visiveis": 19077,
+     "iluminancia_lux": 1.585615394497335e-07,
+     "direta_S10": 3131,
+     "natural_sem_S10": 495,
+     "natural_com_S10": 1376
+    }
+   ]
+  },
+  {
+   "min": 80,
+   "sol": -19.6,
+   "zenite_sem": 426,
+   "zenite_com": 953,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 62689,
+     "iluminados": 50537,
+     "visiveis": 31126,
+     "iluminancia_lux": 1.5144723922924996e-07,
+     "direta_S10": 1968,
+     "natural_sem_S10": 447,
+     "natural_com_S10": 1245
+    },
+    {
+     "acima_de": 20,
+     "satelites": 17371,
+     "iluminados": 15681,
+     "visiveis": 15506,
+     "iluminancia_lux": 1.2977902701375484e-07,
+     "direta_S10": 2563,
+     "natural_sem_S10": 484,
+     "natural_com_S10": 1201
+    }
+   ]
+  },
+  {
+   "min": 90,
+   "sol": -22,
+   "zenite_sem": 432,
+   "zenite_com": 878,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 58439,
+     "iluminados": 43968,
+     "visiveis": 26659,
+     "iluminancia_lux": 1.1782834481554032e-07,
+     "direta_S10": 1531,
+     "natural_sem_S10": 443,
+     "natural_com_S10": 1062
+    },
+    {
+     "acima_de": 20,
+     "satelites": 15426,
+     "iluminados": 12459,
+     "visiveis": 12318,
+     "iluminancia_lux": 1.0067810013718605e-07,
+     "direta_S10": 1988,
+     "natural_sem_S10": 482,
+     "natural_com_S10": 1039
+    }
+   ]
+  },
+  {
+   "min": 100,
+   "sol": -24.4,
+   "zenite_sem": 439,
+   "zenite_com": 769,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 54438,
+     "iluminados": 37395,
+     "visiveis": 22527,
+     "iluminancia_lux": 8.309742234195471e-08,
+     "direta_S10": 1080,
+     "natural_sem_S10": 441,
+     "natural_com_S10": 880
+    },
+    {
+     "acima_de": 20,
+     "satelites": 14063,
+     "iluminados": 9701,
+     "visiveis": 9561,
+     "iluminancia_lux": 6.974995248527527e-08,
+     "direta_S10": 1377,
+     "natural_sem_S10": 480,
+     "natural_com_S10": 872
+    }
+   ]
+  },
+  {
+   "min": 110,
+   "sol": -26.8,
+   "zenite_sem": 447,
+   "zenite_com": 630,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 50904,
+     "iluminados": 31472,
+     "visiveis": 19035,
+     "iluminancia_lux": 5.436972674946785e-08,
+     "direta_S10": 706,
+     "natural_sem_S10": 439,
+     "natural_com_S10": 732
+    },
+    {
+     "acima_de": 20,
+     "satelites": 13335,
+     "iluminados": 7608,
+     "visiveis": 7445,
+     "iluminancia_lux": 4.3910215100574495e-08,
+     "direta_S10": 867,
+     "natural_sem_S10": 479,
+     "natural_com_S10": 735
+    }
+   ]
+  },
+  {
+   "min": 120,
+   "sol": -29.1,
+   "zenite_sem": 455,
+   "zenite_com": 560,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 47726,
+     "iluminados": 25521,
+     "visiveis": 15757,
+     "iluminancia_lux": 3.2842145832759146e-08,
+     "direta_S10": 427,
+     "natural_sem_S10": 437,
+     "natural_com_S10": 620
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12756,
+     "iluminados": 5549,
+     "visiveis": 5369,
+     "iluminancia_lux": 2.4849340561550858e-08,
+     "direta_S10": 491,
+     "natural_sem_S10": 478,
+     "natural_com_S10": 632
+    }
+   ]
+  },
+  {
+   "min": 140,
+   "sol": -33.9,
+   "zenite_sem": 487,
+   "zenite_com": 509,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 43203,
+     "iluminados": 16055,
+     "visiveis": 10360,
+     "iluminancia_lux": 1.1458551550161838e-08,
+     "direta_S10": 149,
+     "natural_sem_S10": 434,
+     "natural_com_S10": 503
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12834,
+     "iluminados": 2941,
+     "visiveis": 2738,
+     "iluminancia_lux": 6.890314158529044e-09,
+     "direta_S10": 136,
+     "natural_sem_S10": 476,
+     "natural_com_S10": 529
+    }
+   ]
+  },
+  {
+   "min": 160,
+   "sol": -38.7,
+   "zenite_sem": 569,
+   "zenite_com": 576,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 41496,
+     "iluminados": 9011,
+     "visiveis": 5938,
+     "iluminancia_lux": 3.682621294850111e-09,
+     "direta_S10": 48,
+     "natural_sem_S10": 432,
+     "natural_com_S10": 457
+    },
+    {
+     "acima_de": 20,
+     "satelites": 13094,
+     "iluminados": 1021,
+     "visiveis": 892,
+     "iluminancia_lux": 1.3626119161307812e-09,
+     "direta_S10": 27,
+     "natural_sem_S10": 474,
+     "natural_com_S10": 491
+    }
+   ]
+  },
+  {
+   "min": 180,
+   "sol": -43.5,
+   "zenite_sem": 941,
+   "zenite_com": 943,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 40808,
+     "iluminados": 4552,
+     "visiveis": 2833,
+     "iluminancia_lux": 1.1000533921778203e-09,
+     "direta_S10": 14,
+     "natural_sem_S10": 430,
+     "natural_com_S10": 439
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12881,
+     "iluminados": 178,
+     "visiveis": 94,
+     "iluminancia_lux": 7.28977897465229e-11,
+     "direta_S10": 1,
+     "natural_sem_S10": 473,
+     "natural_com_S10": 479
+    }
+   ]
+  },
+  {
+   "min": 240,
+   "sol": -57.9,
+   "zenite_sem": 595,
+   "zenite_com": 595,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 40861,
+     "iluminados": 0,
+     "visiveis": 0,
+     "iluminancia_lux": 0,
+     "direta_S10": 0,
+     "natural_sem_S10": 427,
+     "natural_com_S10": 427
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12792,
+     "iluminados": 0,
+     "visiveis": 0,
+     "iluminancia_lux": 0,
+     "direta_S10": 0,
+     "natural_sem_S10": 471,
+     "natural_com_S10": 471
+    }
+   ]
+  }
+ ],
+ "painel de 1.680 m² a 20° do Sol e radiador 5° desalinhado": [
+  {
+   "min": 20,
+   "sol": -5.5,
+   "zenite_sem": 1109892,
+   "zenite_com": 1111381,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 78608,
+     "iluminados": 78373,
+     "visiveis": 177,
+     "iluminancia_lux": 5.096374424999834e-07,
+     "direta_S10": 6621,
+     "natural_sem_S10": 2378987,
+     "natural_com_S10": 2381635
+    },
+    {
+     "acima_de": 20,
+     "satelites": 32738,
+     "iluminados": 32738,
+     "visiveis": 177,
+     "iluminancia_lux": 4.569954229492188e-07,
+     "direta_S10": 9024,
+     "natural_sem_S10": 1857847,
+     "natural_com_S10": 1860312
+    }
+   ]
+  },
+  {
+   "min": 30,
+   "sol": -7.8,
+   "zenite_sem": 62209,
+   "zenite_com": 63478,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 78269,
+     "iluminados": 76878,
+     "visiveis": 9447,
+     "iluminancia_lux": 3.893403619676411e-07,
+     "direta_S10": 5058,
+     "natural_sem_S10": 161748,
+     "natural_com_S10": 163765
+    },
+    {
+     "acima_de": 20,
+     "satelites": 30912,
+     "iluminados": 30912,
+     "visiveis": 9357,
+     "iluminancia_lux": 3.4151514476928715e-07,
+     "direta_S10": 6743,
+     "natural_sem_S10": 105897,
+     "natural_com_S10": 107752
+    }
+   ]
+  },
+  {
+   "min": 40,
+   "sol": -10.2,
+   "zenite_sem": 5428,
+   "zenite_com": 6443,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 76786,
+     "iluminados": 73551,
+     "visiveis": 25707,
+     "iluminancia_lux": 3.0270386271650793e-07,
+     "direta_S10": 3933,
+     "natural_sem_S10": 11166,
+     "natural_com_S10": 12745
+    },
+    {
+     "acima_de": 20,
+     "satelites": 28182,
+     "iluminados": 28182,
+     "visiveis": 16836,
+     "iluminancia_lux": 2.6050464498291016e-07,
+     "direta_S10": 5144,
+     "natural_sem_S10": 7880,
+     "natural_com_S10": 9311
+    }
+   ]
+  },
+  {
+   "min": 50,
+   "sol": -12.5,
+   "zenite_sem": 1123,
+   "zenite_com": 2094,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 75207,
+     "iluminados": 70119,
+     "visiveis": 30507,
+     "iluminancia_lux": 2.9543576229014995e-07,
+     "direta_S10": 3838,
+     "natural_sem_S10": 1586,
+     "natural_com_S10": 3111
+    },
+    {
+     "acima_de": 20,
+     "satelites": 25825,
+     "iluminados": 25825,
+     "visiveis": 18197,
+     "iluminancia_lux": 2.612394807861328e-07,
+     "direta_S10": 5158,
+     "natural_sem_S10": 1498,
+     "natural_com_S10": 2901
+    }
+   ]
+  },
+  {
+   "min": 56,
+   "sol": -14,
+   "zenite_sem": 569,
+   "zenite_com": 1331,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 73878,
+     "iluminados": 67288,
+     "visiveis": 30806,
+     "iluminancia_lux": 2.422942622187257e-07,
+     "direta_S10": 3148,
+     "natural_sem_S10": 706,
+     "natural_com_S10": 1991
+    },
+    {
+     "acima_de": 20,
+     "satelites": 23569,
+     "iluminados": 23567,
+     "visiveis": 17746,
+     "iluminancia_lux": 2.136286050292969e-07,
+     "direta_S10": 4218,
+     "natural_sem_S10": 711,
+     "natural_com_S10": 1890
+    }
+   ]
+  },
+  {
+   "min": 60,
+   "sol": -14.9,
+   "zenite_sem": 498,
+   "zenite_com": 1234,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 72138,
+     "iluminados": 64708,
+     "visiveis": 29782,
+     "iluminancia_lux": 2.3952583097594383e-07,
+     "direta_S10": 3112,
+     "natural_sem_S10": 576,
+     "natural_com_S10": 1810
+    },
+    {
+     "acima_de": 20,
+     "satelites": 22853,
+     "iluminados": 22777,
+     "visiveis": 17200,
+     "iluminancia_lux": 2.1452857952889204e-07,
+     "direta_S10": 4236,
+     "natural_sem_S10": 603,
+     "natural_com_S10": 1743
+    }
+   ]
+  },
+  {
+   "min": 70,
+   "sol": -17.3,
+   "zenite_sem": 427,
+   "zenite_com": 1075,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 67810,
+     "iluminados": 58035,
+     "visiveis": 26631,
+     "iluminancia_lux": 1.8944694133251905e-07,
+     "direta_S10": 2461,
+     "natural_sem_S10": 459,
+     "natural_com_S10": 1441
+    },
+    {
+     "acima_de": 20,
+     "satelites": 20282,
+     "iluminados": 19563,
+     "visiveis": 15001,
+     "iluminancia_lux": 1.7052342770102025e-07,
+     "direta_S10": 3367,
+     "natural_sem_S10": 495,
+     "natural_com_S10": 1408
+    }
+   ]
+  },
+  {
+   "min": 80,
+   "sol": -19.6,
+   "zenite_sem": 426,
+   "zenite_com": 1163,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 62689,
+     "iluminados": 50537,
+     "visiveis": 21996,
+     "iluminancia_lux": 1.9812477688533664e-07,
+     "direta_S10": 2574,
+     "natural_sem_S10": 447,
+     "natural_com_S10": 1439
+    },
+    {
+     "acima_de": 20,
+     "satelites": 17371,
+     "iluminados": 15681,
+     "visiveis": 12187,
+     "iluminancia_lux": 1.8399031537454725e-07,
+     "direta_S10": 3633,
+     "natural_sem_S10": 484,
+     "natural_com_S10": 1436
+    }
+   ]
+  },
+  {
+   "min": 90,
+   "sol": -22,
+   "zenite_sem": 432,
+   "zenite_com": 1073,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 58439,
+     "iluminados": 43968,
+     "visiveis": 18672,
+     "iluminancia_lux": 1.4977820574046374e-07,
+     "direta_S10": 1946,
+     "natural_sem_S10": 443,
+     "natural_com_S10": 1190
+    },
+    {
+     "acima_de": 20,
+     "satelites": 15426,
+     "iluminados": 12459,
+     "visiveis": 10021,
+     "iluminancia_lux": 1.3934704901614188e-07,
+     "direta_S10": 2751,
+     "natural_sem_S10": 482,
+     "natural_com_S10": 1200
+    }
+   ]
+  },
+  {
+   "min": 100,
+   "sol": -24.4,
+   "zenite_sem": 439,
+   "zenite_com": 789,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 54438,
+     "iluminados": 37395,
+     "visiveis": 15898,
+     "iluminancia_lux": 7.613983845661879e-08,
+     "direta_S10": 989,
+     "natural_sem_S10": 441,
+     "natural_com_S10": 825
+    },
+    {
+     "acima_de": 20,
+     "satelites": 14063,
+     "iluminados": 9701,
+     "visiveis": 8102,
+     "iluminancia_lux": 6.86444909333706e-08,
+     "direta_S10": 1355,
+     "natural_sem_S10": 480,
+     "natural_com_S10": 841
+    }
+   ]
+  },
+  {
+   "min": 110,
+   "sol": -26.8,
+   "zenite_sem": 447,
+   "zenite_com": 600,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 50904,
+     "iluminados": 31472,
+     "visiveis": 13607,
+     "iluminancia_lux": 3.8393591448926924e-08,
+     "direta_S10": 499,
+     "natural_sem_S10": 439,
+     "natural_com_S10": 639
+    },
+    {
+     "acima_de": 20,
+     "satelites": 13335,
+     "iluminados": 7608,
+     "visiveis": 6424,
+     "iluminancia_lux": 3.3100330740737914e-08,
+     "direta_S10": 654,
+     "natural_sem_S10": 479,
+     "natural_com_S10": 660
+    }
+   ]
+  },
+  {
+   "min": 120,
+   "sol": -29.1,
+   "zenite_sem": 455,
+   "zenite_com": 536,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 47726,
+     "iluminados": 25521,
+     "visiveis": 10331,
+     "iluminancia_lux": 2.0423622490614652e-08,
+     "direta_S10": 265,
+     "natural_sem_S10": 437,
+     "natural_com_S10": 546
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12756,
+     "iluminados": 5549,
+     "visiveis": 4515,
+     "iluminancia_lux": 1.6659763535666467e-08,
+     "direta_S10": 329,
+     "natural_sem_S10": 478,
+     "natural_com_S10": 574
+    }
+   ]
+  },
+  {
+   "min": 140,
+   "sol": -33.9,
+   "zenite_sem": 487,
+   "zenite_com": 497,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 43203,
+     "iluminados": 16055,
+     "visiveis": 5348,
+     "iluminancia_lux": 5.07492065769434e-09,
+     "direta_S10": 66,
+     "natural_sem_S10": 434,
+     "natural_com_S10": 464
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12834,
+     "iluminados": 2941,
+     "visiveis": 2035,
+     "iluminancia_lux": 3.3553455986857414e-09,
+     "direta_S10": 66,
+     "natural_sem_S10": 476,
+     "natural_com_S10": 500
+    }
+   ]
+  },
+  {
+   "min": 160,
+   "sol": -38.7,
+   "zenite_sem": 569,
+   "zenite_com": 571,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 41496,
+     "iluminados": 9011,
+     "visiveis": 2309,
+     "iluminancia_lux": 9.654687205076218e-10,
+     "direta_S10": 13,
+     "natural_sem_S10": 432,
+     "natural_com_S10": 439
+    },
+    {
+     "acima_de": 20,
+     "satelites": 13094,
+     "iluminados": 1021,
+     "visiveis": 573,
+     "iluminancia_lux": 3.0222168996334075e-10,
+     "direta_S10": 6,
+     "natural_sem_S10": 474,
+     "natural_com_S10": 479
+    }
+   ]
+  },
+  {
+   "min": 180,
+   "sol": -43.5,
+   "zenite_sem": 941,
+   "zenite_com": 942,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 40808,
+     "iluminados": 4552,
+     "visiveis": 568,
+     "iluminancia_lux": 2.297668652057648e-10,
+     "direta_S10": 3,
+     "natural_sem_S10": 430,
+     "natural_com_S10": 432
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12881,
+     "iluminados": 178,
+     "visiveis": 15,
+     "iluminancia_lux": 7.68351154923439e-12,
+     "direta_S10": 0,
+     "natural_sem_S10": 473,
+     "natural_com_S10": 475
+    }
+   ]
+  },
+  {
+   "min": 240,
+   "sol": -57.9,
+   "zenite_sem": 595,
+   "zenite_com": 595,
+   "cortes": [
+    {
+     "acima_de": 0,
+     "satelites": 40861,
+     "iluminados": 0,
+     "visiveis": 0,
+     "iluminancia_lux": 0,
+     "direta_S10": 0,
+     "natural_sem_S10": 427,
+     "natural_com_S10": 427
+    },
+    {
+     "acima_de": 20,
+     "satelites": 12792,
+     "iluminados": 0,
+     "visiveis": 0,
+     "iluminancia_lux": 0,
+     "direta_S10": 0,
+     "natural_sem_S10": 471,
+     "natural_com_S10": 471
+    }
+   ]
+  }
+ ]
+}

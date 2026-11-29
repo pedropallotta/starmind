@@ -1,0 +1,171 @@
+\begin{thebibliography}{}
+\makeatletter
+\relax
+\def\mn@urlcharsother{\let\do\@makeother \do\$\do\&\do\#\do\^\do\_\do\%\do\~}
+\def\mn@doi{\begingroup\mn@urlcharsother \@ifnextchar [ {\mn@doi@}
+  {\mn@doi@[]}}
+\def\mn@doi@[#1]#2{\def\@tempa{#1}\ifx\@tempa\@empty \href
+  {http://dx.doi.org/#2} {doi:#2}\else \href {http://dx.doi.org/#2} {#1}\fi
+  \endgroup}
+\def\mn@eprint#1#2{\mn@eprint@#1:#2::\@nil}
+\def\mn@eprint@arXiv#1{\href {http://arxiv.org/abs/#1} {{\tt arXiv:#1}}}
+\def\mn@eprint@dblp#1{\href {http://dblp.uni-trier.de/rec/bibtex/#1.xml}
+  {dblp:#1}}
+\def\mn@eprint@#1:#2:#3:#4\@nil{\def\@tempa {#1}\def\@tempb {#2}\def\@tempc
+  {#3}\ifx \@tempc \@empty \let \@tempc \@tempb \let \@tempb \@tempa \fi \ifx
+  \@tempb \@empty \def\@tempb {arXiv}\fi \@ifundefined
+  {mn@eprint@\@tempb}{\@tempb:\@tempc}{\expandafter \expandafter \csname
+  mn@eprint@\@tempb\endcsname \expandafter{\@tempc}}}
+
+\bibitem[\protect\citeauthoryear{Barentine, Venkatesan, Heim, Lowenthal,
+  Kocifaj  \& Bar{\'a}}{Barentine et~al.}{2023}]{barentine2023}
+Barentine J.~C.,  Venkatesan A.,  Heim J.,  Lowenthal J.,  Kocifaj M.,
+  Bar{\'a} S.,  2023, \mn@doi [Nat. Astron.] {10.1038/s41550-023-01904-2}, 7,
+  252
+
+\bibitem[\protect\citeauthoryear{Bassa, Hainaut  \&
+  Galad{\'\i}-Enr{\'\i}quez}{Bassa et~al.}{2022}]{bassa2022}
+Bassa C.~G.,  Hainaut O.~R.,   Galad{\'\i}-Enr{\'\i}quez D.,  2022, \mn@doi
+  [A\&A] {10.1051/0004-6361/202142101}, 657, A75
+
+\bibitem[\protect\citeauthoryear{Benn \& Ellison}{Benn \&
+  Ellison}{1998}]{benn1998}
+Benn C.~R.,  Ellison S.~L.,  1998, \mn@doi [New Astron. Rev.]
+  {10.1016/S1387-6473(98)00062-1}, 42, 503
+
+\bibitem[\protect\citeauthoryear{Bodhaine, Wood, Dutton  \& Slusser}{Bodhaine
+  et~al.}{1999}]{bodhaine1999}
+Bodhaine B.~A.,  Wood N.~B.,  Dutton E.~G.,   Slusser J.~R.,  1999, \mn@doi [J.
+  Atmos. Ocean. Technol.] {10.1175/1520-0426(1999)016<1854:ORODC>2.0.CO;2}, 16,
+  1854
+
+\bibitem[\protect\citeauthoryear{Boley, Lawler  \& Rein}{Boley
+  et~al.}{2026}]{boley2026}
+Boley A.~C.,  Lawler S.~M.,   Rein H.,  2026, Rings in the sky: orbital data
+  centres and potential impacts to astronomy and the sky, AJ, in press
+  (\mn@eprint {arXiv} {2608.02757})
+
+\bibitem[\protect\citeauthoryear{Bruneton}{Bruneton}{2017}]{bruneton2017}
+Bruneton E.,  2017, \mn@doi [IEEE Trans. Vis. Comput. Graphics]
+  {10.1109/TVCG.2016.2622272}, 23, 2641
+
+\bibitem[\protect\citeauthoryear{Bruneton \& Neyret}{Bruneton \&
+  Neyret}{2008}]{bruneton2008}
+Bruneton E.,  Neyret F.,  2008, \mn@doi [Comput. Graph. Forum]
+  {10.1111/j.1467-8659.2008.01245.x}, 27, 1079
+
+\bibitem[\protect\citeauthoryear{Crumey}{Crumey}{2014}]{crumey2014}
+Crumey A.,  2014, \mn@doi [MNRAS] {10.1093/mnras/stu992}, 442, 2600
+
+\bibitem[\protect\citeauthoryear{Edl{\'e}n}{Edl{\'e}n}{1966}]{edlen1966}
+Edl{\'e}n B.,  1966, \mn@doi [Metrologia] {10.1088/0026-1394/2/2/002}, 2, 71
+
+\bibitem[\protect\citeauthoryear{{FCC}}{{FCC}}{2026}]{fcc2026}
+{FCC} 2026, Memorandum opinion and order and authorization {DA} 26-1273: in the
+  matter of {S}pace {E}xploration {H}oldings {LLC}, application for launch and
+  operating authority for the {S}pace{X} orbital data center system, Federal
+  Communications Commission, Washington, DC, accessed 27 November 2026, \url
+  {https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt}
+
+\bibitem[\protect\citeauthoryear{Fankhauser, Tyson  \& Askari}{Fankhauser
+  et~al.}{2023}]{fankhauser2023}
+Fankhauser F.,  Tyson J.~A.,   Askari J.,  2023, \mn@doi [AJ]
+  {10.3847/1538-3881/ace047}, 166, 59
+
+\bibitem[\protect\citeauthoryear{Hainaut}{Hainaut}{2026}]{hainaut2026}
+Hainaut O.~R.,  2026, Large or bright satellite constellations: effects on
+  observations, including on the background sky brightness, preprint
+  (\mn@eprint {arXiv} {2604.09427})
+
+\bibitem[\protect\citeauthoryear{Hainaut \& Williams}{Hainaut \&
+  Williams}{2020}]{hainaut2020}
+Hainaut O.~R.,  Williams A.~P.,  2020, \mn@doi [A\&A]
+  {10.1051/0004-6361/202037501}, 636, A121
+
+\bibitem[\protect\citeauthoryear{Hillaire}{Hillaire}{2020}]{hillaire2020}
+Hillaire S.,  2020, \mn@doi [Comput. Graph. Forum] {10.1111/cgf.14050}, 39, 13
+
+\bibitem[\protect\citeauthoryear{Hoffleit \& Warren}{Hoffleit \&
+  Warren}{1991}]{hoffleit1991}
+Hoffleit D.,  Warren W.~H.,  1991, The {B}right {S}tar {C}atalogue, 5th revised
+  edition (preliminary version), VizieR On-line Data Catalog V/50, \url
+  {https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html}
+
+\bibitem[\protect\citeauthoryear{Jangid, Rawls, Yoachim, Walker  \&
+  Eggl}{Jangid et~al.}{2026}]{jangid2026}
+Jangid N.,  Rawls M.~L.,  Yoachim P.,  Walker C.,   Eggl S.,  2026, The impact
+  of orbital data centers on the {NSF}-{DOE} {V}era {C}. {R}ubin {O}bservatory,
+  preprint (\mn@eprint {arXiv} {2610.31772})
+
+\bibitem[\protect\citeauthoryear{Kasten \& Young}{Kasten \&
+  Young}{1989}]{kasten1989}
+Kasten F.,  Young A.~T.,  1989, \mn@doi [Appl. Opt.] {10.1364/AO.28.004735},
+  28, 4735
+
+\bibitem[\protect\citeauthoryear{Kocifaj, Kundracik, Barentine  \&
+  Bar{\'a}}{Kocifaj et~al.}{2021}]{kocifaj2021}
+Kocifaj M.,  Kundracik F.,  Barentine J.~C.,   Bar{\'a} S.,  2021, \mn@doi
+  [MNRAS] {10.1093/mnrasl/slab030}, 504, L40
+
+\bibitem[\protect\citeauthoryear{Koomen, Lock, Packer, Scolnik, Tousey  \&
+  Hulburt}{Koomen et~al.}{1952}]{koomen1952}
+Koomen M.~J.,  Lock C.,  Packer D.~M.,  Scolnik R.,  Tousey R.,   Hulburt
+  E.~O.,  1952, \mn@doi [J. Opt. Soc. Am.] {10.1364/JOSA.42.000353}, 42, 353
+
+\bibitem[\protect\citeauthoryear{Krisciunas}{Krisciunas}{1997}]{krisciunas1997}
+Krisciunas K.,  1997, \mn@doi [PASP] {10.1086/133993}, 109, 1181
+
+\bibitem[\protect\citeauthoryear{Krisciunas \& Schaefer}{Krisciunas \&
+  Schaefer}{1991}]{krisciunas1991}
+Krisciunas K.,  Schaefer B.~E.,  1991, \mn@doi [PASP] {10.1086/132921}, 103,
+  1033
+
+\bibitem[\protect\citeauthoryear{Krisciunas, Semler, Richards, Schwarz,
+  Suntzeff, Vera  \& Sanhueza}{Krisciunas et~al.}{2007}]{krisciunas2007}
+Krisciunas K.,  Semler D.~R.,  Richards J.,  Schwarz H.~E.,  Suntzeff N.~B.,
+  Vera S.,   Sanhueza P.,  2007, \mn@doi [PASP] {10.1086/519564}, 119, 687
+
+\bibitem[\protect\citeauthoryear{Lawler, Boley  \& Rein}{Lawler
+  et~al.}{2022}]{lawler2022}
+Lawler S.~M.,  Boley A.~C.,   Rein H.,  2022, \mn@doi [AJ]
+  {10.3847/1538-3881/ac341b}, 163, 21
+
+\bibitem[\protect\citeauthoryear{Levasseur-Regourd \& Dumont}{Levasseur-Regourd
+  \& Dumont}{1980}]{levasseur1980}
+Levasseur-Regourd A.~C.,  Dumont R.,  1980, A\&A, \href
+  {https://ui.adsabs.harvard.edu/abs/1980A&A....84..277L} {84, 277}
+
+\bibitem[\protect\citeauthoryear{McDowell}{McDowell}{2020}]{mcdowell2020}
+McDowell J.~C.,  2020, \mn@doi [ApJ] {10.3847/2041-8213/ab8016}, 892, L36
+
+\bibitem[\protect\citeauthoryear{{NOAA, NASA \& USAF}}{{NOAA, NASA \&
+  USAF}}{1976}]{ussa1976}
+{NOAA, NASA \& USAF} 1976, U.S. Standard Atmosphere, 1976.
+U.S. Government Printing Office, Washington, DC
+
+\bibitem[\protect\citeauthoryear{Patat}{Patat}{2003}]{patat2003}
+Patat F.,  2003, \mn@doi [A\&A] {10.1051/0004-6361:20030030}, 400, 1183
+
+\bibitem[\protect\citeauthoryear{Patat}{Patat}{2008}]{patat2008}
+Patat F.,  2008, \mn@doi [A\&A] {10.1051/0004-6361:20079279}, 481, 575
+
+\bibitem[\protect\citeauthoryear{Patat, Ugolnikov  \& Postylyakov}{Patat
+  et~al.}{2006}]{patat2006}
+Patat F.,  Ugolnikov O.~S.,   Postylyakov O.~V.,  2006, \mn@doi [A\&A]
+  {10.1051/0004-6361:20064992}, 455, 385
+
+\bibitem[\protect\citeauthoryear{Schaefer}{Schaefer}{1990}]{schaefer1990}
+Schaefer B.~E.,  1990, \mn@doi [PASP] {10.1086/132629}, 102, 212
+
+\bibitem[\protect\citeauthoryear{{SpaceX}}{{SpaceX}}{2026}]{spacex2026}
+{SpaceX} 2026, Starmind: {AI1} satellite, specifications and images, web page,
+  accessed 27 November 2026, \url {https://www.spacex.com/spacexsi/starmind}
+
+\bibitem[\protect\citeauthoryear{Tenge-Rietberg}{Tenge-Rietberg}{2026}]{tenge2026}
+Tenge-Rietberg C.,  2026, Letter to {M}arlene {H}. {D}ortch, {F}ederal
+  {C}ommunications {C}ommission, 29 {M}ay 2026, ICFS file
+  SAT-LOA-20260108-00016, accessed 27 November 2026, \url
+  {https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/52755717cf894b1068ecb8a42f851ce9}
+
+\makeatother
+\end{thebibliography}

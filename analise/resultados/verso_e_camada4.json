@@ -1,0 +1,735 @@
+{
+ "referencia": {
+  "2035": 1773,
+  "2038": 6970,
+  "2040": 20751,
+  "2040, amanhecer": 22543
+ },
+ "painel_translucido": [
+  {
+   "transmitancia": 0.001,
+   "visiveis": {
+    "2035": 2304,
+    "2038": 8151,
+    "2040": 23184,
+    "2040, amanhecer": 24589
+   },
+   "mais_brilhante": {
+    "2035": 0.05,
+    "2038": 0.03,
+    "2040": 0.06,
+    "2040, amanhecer": 0.09
+   },
+   "diferenca_pct": {
+    "2035": 29.9,
+    "2038": 16.9,
+    "2040": 11.7,
+    "2040, amanhecer": 9.1
+   }
+  },
+  {
+   "transmitancia": 0.002,
+   "visiveis": {
+    "2035": 2707,
+    "2038": 9054,
+    "2040": 25483,
+    "2040, amanhecer": 27552
+   },
+   "mais_brilhante": {
+    "2035": 0.05,
+    "2038": 0.03,
+    "2040": 0.06,
+    "2040, amanhecer": 0.09
+   },
+   "diferenca_pct": {
+    "2035": 52.7,
+    "2038": 29.9,
+    "2040": 22.8,
+    "2040, amanhecer": 22.2
+   }
+  },
+  {
+   "transmitancia": 0.005,
+   "visiveis": {
+    "2035": 3516,
+    "2038": 10951,
+    "2040": 31363,
+    "2040, amanhecer": 34084
+   },
+   "mais_brilhante": {
+    "2035": 0.05,
+    "2038": 0.03,
+    "2040": 0.06,
+    "2040, amanhecer": 0.09
+   },
+   "diferenca_pct": {
+    "2035": 98.3,
+    "2038": 57.1,
+    "2040": 51.1,
+    "2040, amanhecer": 51.2
+   }
+  },
+  {
+   "transmitancia": 0.01,
+   "visiveis": {
+    "2035": 4278,
+    "2038": 12956,
+    "2040": 38165,
+    "2040, amanhecer": 40567
+   },
+   "mais_brilhante": {
+    "2035": 0.05,
+    "2038": 0.03,
+    "2040": 0.06,
+    "2040, amanhecer": 0.09
+   },
+   "diferenca_pct": {
+    "2035": 141.3,
+    "2038": 85.9,
+    "2040": 83.9,
+    "2040, amanhecer": 80.0
+   }
+  },
+  {
+   "transmitancia": 0.02,
+   "visiveis": {
+    "2035": 5063,
+    "2038": 15043,
+    "2040": 45385,
+    "2040, amanhecer": 47123
+   },
+   "mais_brilhante": {
+    "2035": 0.05,
+    "2038": 0.03,
+    "2040": 0.06,
+    "2040, amanhecer": 0.09
+   },
+   "diferenca_pct": {
+    "2035": 185.6,
+    "2038": 115.8,
+    "2040": 118.7,
+    "2040, amanhecer": 109.0
+   }
+  }
+ ],
+ "favoravel_com_1pct": [
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 derivando",
+   "visiveis": {
+    "2035": 6025,
+    "2038": 18188,
+    "2040": 61124,
+    "2040, amanhecer": 62596
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 derivando",
+   "visiveis": {
+    "2035": 6055,
+    "2038": 18291,
+    "2040": 58385,
+    "2040, amanhecer": 59979
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 derivando",
+   "visiveis": {
+    "2035": 5329,
+    "2038": 17624,
+    "2040": 56700,
+    "2040, amanhecer": 57002
+   }
+  },
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 heliossíncrona",
+   "visiveis": {
+    "2035": 6025,
+    "2038": 34235,
+    "2040": 75282,
+    "2040, amanhecer": 79034
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 heliossíncrona",
+   "visiveis": {
+    "2035": 6055,
+    "2038": 33598,
+    "2040": 71651,
+    "2040, amanhecer": 73592
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 heliossíncrona",
+   "visiveis": {
+    "2035": 5329,
+    "2038": 30256,
+    "2040": 67590,
+    "2040, amanhecer": 68990
+   }
+  }
+ ],
+ "por_camada": {
+  "camada 4 derivando por satélite (referência)": {
+   "2035": {
+    "camadas 1, 3 e 5": 976,
+    "camada 2": 797,
+    "camada 4": 0,
+    "camada 6": 0,
+    "total": 1773
+   },
+   "2038": {
+    "camadas 1, 3 e 5": 5700,
+    "camada 2": 1270,
+    "camada 4": 0,
+    "camada 6": 0,
+    "total": 6970
+   },
+   "2038, amanhecer": {
+    "camadas 1, 3 e 5": 5786,
+    "camada 2": 645,
+    "camada 4": 2211,
+    "camada 6": 0,
+    "total": 8642
+   },
+   "2040": {
+    "camadas 1, 3 e 5": 13373,
+    "camada 2": 1447,
+    "camada 4": 2485,
+    "camada 6": 3446,
+    "total": 20751
+   },
+   "2040, amanhecer": {
+    "camadas 1, 3 e 5": 13220,
+    "camada 2": 1050,
+    "camada 4": 2337,
+    "camada 6": 5936,
+    "total": 22543
+   }
+  },
+  "camada 4 heliossíncrona": {
+   "2035": {
+    "camadas 1, 3 e 5": 976,
+    "camada 2": 797,
+    "camada 4": 0,
+    "camada 6": 0,
+    "total": 1773
+   },
+   "2038": {
+    "camadas 1, 3 e 5": 5690,
+    "camada 2": 1255,
+    "camada 4": 1441,
+    "camada 6": 0,
+    "total": 8386
+   },
+   "2038, amanhecer": {
+    "camadas 1, 3 e 5": 5823,
+    "camada 2": 658,
+    "camada 4": 1097,
+    "camada 6": 0,
+    "total": 7578
+   },
+   "2040": {
+    "camadas 1, 3 e 5": 13430,
+    "camada 2": 1454,
+    "camada 4": 1879,
+    "camada 6": 3476,
+    "total": 20239
+   },
+   "2040, amanhecer": {
+    "camadas 1, 3 e 5": 13223,
+    "camada 2": 1045,
+    "camada 4": 4160,
+    "camada 6": 5888,
+    "total": 24316
+   }
+  }
+ },
+ "camada4_planos_inteiros": [
+  {
+   "deslocamento_h": 0,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5692,
+     "camada 2": 1255,
+     "camada 4": 1388,
+     "camada 6": 0,
+     "total": 8335
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5823,
+     "camada 2": 659,
+     "camada 4": 1045,
+     "camada 6": 0,
+     "total": 7527
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13433,
+     "camada 2": 1455,
+     "camada 4": 1796,
+     "camada 6": 3477,
+     "total": 20161
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13226,
+     "camada 2": 1045,
+     "camada 4": 3768,
+     "camada 6": 5899,
+     "total": 23938
+    }
+   }
+  },
+  {
+   "deslocamento_h": 1,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5382,
+     "camada 2": 1122,
+     "camada 4": 14916,
+     "camada 6": 0,
+     "total": 21420
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 12782,
+     "camada 2": 1283,
+     "camada 4": 17387,
+     "camada 6": 3084,
+     "total": 34536
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13294,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6075,
+     "total": 20427
+    }
+   }
+  },
+  {
+   "deslocamento_h": 2,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5653,
+     "camada 2": 1237,
+     "camada 4": 2808,
+     "camada 6": 0,
+     "total": 9698
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13341,
+     "camada 2": 1449,
+     "camada 4": 3209,
+     "camada 6": 3456,
+     "total": 21455
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 3,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 4,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 5,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 6,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 7,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 8,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 9,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5833,
+     "camada 2": 663,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6496
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13295,
+     "camada 2": 1058,
+     "camada 4": 0,
+     "camada 6": 6079,
+     "total": 20432
+    }
+   }
+  },
+  {
+   "deslocamento_h": 10,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1270,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6970
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5777,
+     "camada 2": 648,
+     "camada 4": 3364,
+     "camada 6": 0,
+     "total": 9789
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13463,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18435
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 13258,
+     "camada 2": 1055,
+     "camada 4": 1873,
+     "camada 6": 6028,
+     "total": 22214
+    }
+   }
+  },
+  {
+   "deslocamento_h": 11,
+   "cenas": {
+    "2035": {
+     "camadas 1, 3 e 5": 976,
+     "camada 2": 797,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 1773
+    },
+    "2038": {
+     "camadas 1, 3 e 5": 5700,
+     "camada 2": 1269,
+     "camada 4": 0,
+     "camada 6": 0,
+     "total": 6969
+    },
+    "2038, amanhecer": {
+     "camadas 1, 3 e 5": 5559,
+     "camada 2": 612,
+     "camada 4": 13772,
+     "camada 6": 0,
+     "total": 19943
+    },
+    "2040": {
+     "camadas 1, 3 e 5": 13462,
+     "camada 2": 1467,
+     "camada 4": 0,
+     "camada 6": 3505,
+     "total": 18434
+    },
+    "2040, amanhecer": {
+     "camadas 1, 3 e 5": 12627,
+     "camada 2": 959,
+     "camada 4": 16938,
+     "camada 6": 5083,
+     "total": 35607
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+[
+ {
+  "caso": "referência",
+  "visiveis_2035": 1773,
+  "visiveis_2038": 6970,
+  "visiveis_2040": 20751,
+  "amanhecer_2040": 22543,
+  "diferenca_pct": 0.0,
+  "mais_brilhante_2040": 0.06,
+  "fundo_do_ceu_S10": {
+   "com": [
+    738,
+    1248,
+    1263
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  }
+ },
+ {
+  "caso": "painel com a curva medida em laboratório (5° de incidência)",
+  "visiveis_2035": 1602,
+  "visiveis_2038": 6404,
+  "visiveis_2040": 18674,
+  "amanhecer_2040": 20536,
+  "diferenca_pct": -10.0,
+  "mais_brilhante_2040": 0.02,
+  "fundo_do_ceu_S10": {
+   "com": [
+    636,
+    1134,
+    1170
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  }
+ },
+ {
+  "caso": "painel com o ajuste binomial da curva de laboratório",
+  "visiveis_2035": 1627,
+  "visiveis_2038": 6502,
+  "visiveis_2040": 19012,
+  "amanhecer_2040": 20826,
+  "diferenca_pct": -8.4,
+  "mais_brilhante_2040": 0.61
+ },
+ {
+  "caso": "painel com a curva medida e corpo com albedo 0,05",
+  "visiveis_2035": 680,
+  "visiveis_2038": 3455,
+  "visiveis_2040": 11066,
+  "amanhecer_2040": 11145,
+  "diferenca_pct": -46.7,
+  "mais_brilhante_2040": 0.05
+ },
+ {
+  "caso": "erro de apontamento com desvio padrão de 0,5°",
+  "visiveis_2035": 2020,
+  "visiveis_2038": 7556,
+  "visiveis_2040": 22015,
+  "amanhecer_2040": 23746,
+  "diferenca_pct": 6.1,
+  "mais_brilhante_2040": 0.05
+ },
+ {
+  "caso": "erro de apontamento com desvio padrão de 1°",
+  "visiveis_2035": 2188,
+  "visiveis_2038": 7940,
+  "visiveis_2040": 23089,
+  "amanhecer_2040": 25000,
+  "diferenca_pct": 11.3,
+  "mais_brilhante_2040": 0.05,
+  "fundo_do_ceu_S10": {
+   "com": [
+    744,
+    1261,
+    1283
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  }
+ },
+ {
+  "caso": "erro de apontamento com desvio padrão de 2°",
+  "visiveis_2035": 2449,
+  "visiveis_2038": 8536,
+  "visiveis_2040": 24745,
+  "amanhecer_2040": 27049,
+  "diferenca_pct": 19.2,
+  "mais_brilhante_2040": -2.53
+ },
+ {
+  "caso": "erro de apontamento com desvio padrão de 3°",
+  "visiveis_2035": 2610,
+  "visiveis_2038": 8943,
+  "visiveis_2040": 25830,
+  "amanhecer_2040": 28471,
+  "diferenca_pct": 24.5,
+  "mais_brilhante_2040": -3.44,
+  "fundo_do_ceu_S10": {
+   "com": [
+    765,
+    1480,
+    1547
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  }
+ },
+ {
+  "caso": "erro de apontamento com desvio padrão de 5°",
+  "visiveis_2035": 2818,
+  "visiveis_2038": 9471,
+  "visiveis_2040": 27459,
+  "amanhecer_2040": 30337,
+  "diferenca_pct": 32.3,
+  "mais_brilhante_2040": -3.16
+ },
+ {
+  "caso": "erro de apontamento com desvio padrão de 3°, só no painel (radiador alinhado)",
+  "visiveis_2035": 1767,
+  "visiveis_2038": 6954,
+  "visiveis_2040": 20609,
+  "amanhecer_2040": 22425,
+  "diferenca_pct": -0.7,
+  "mais_brilhante_2040": -3.44
+ }
+]

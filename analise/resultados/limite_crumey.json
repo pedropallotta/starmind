@@ -1,0 +1,302 @@
+{
+ "curvas": [
+  {
+   "fundo": 17,
+   "schaefer": 3.1,
+   "crumey": {
+    "1.4": 5.5,
+    "2.0": 5.11,
+    "2.4": 4.91
+   }
+  },
+  {
+   "fundo": 18,
+   "schaefer": 3.97,
+   "crumey": {
+    "1.4": 5.61,
+    "2.0": 5.23,
+    "2.4": 5.03
+   }
+  },
+  {
+   "fundo": 19,
+   "schaefer": 4.77,
+   "crumey": {
+    "1.4": 5.84,
+    "2.0": 5.46,
+    "2.4": 5.26
+   }
+  },
+  {
+   "fundo": 19.5,
+   "schaefer": 5.14,
+   "crumey": {
+    "1.4": 5.99,
+    "2.0": 5.6,
+    "2.4": 5.4
+   }
+  },
+  {
+   "fundo": 20,
+   "schaefer": 5.49,
+   "crumey": {
+    "1.4": 6.15,
+    "2.0": 5.76,
+    "2.4": 5.56
+   }
+  },
+  {
+   "fundo": 20.5,
+   "schaefer": 5.82,
+   "crumey": {
+    "1.4": 6.32,
+    "2.0": 5.93,
+    "2.4": 5.74
+   }
+  },
+  {
+   "fundo": 21,
+   "schaefer": 6.12,
+   "crumey": {
+    "1.4": 6.5,
+    "2.0": 6.12,
+    "2.4": 5.92
+   }
+  },
+  {
+   "fundo": 21.3,
+   "schaefer": 6.28,
+   "crumey": {
+    "1.4": 6.62,
+    "2.0": 6.23,
+    "2.4": 6.03
+   }
+  },
+  {
+   "fundo": 21.83,
+   "schaefer": 6.55,
+   "crumey": {
+    "1.4": 6.83,
+    "2.0": 6.44,
+    "2.4": 6.24
+   }
+  },
+  {
+   "fundo": 22,
+   "schaefer": 6.62,
+   "crumey": {
+    "1.4": 6.9,
+    "2.0": 6.51,
+    "2.4": 6.31
+   }
+  }
+ ],
+ "cenas": [
+  {
+   "caso": "Schaefer (1990), Equação 6",
+   "visiveis": {
+    "2035": 1773,
+    "2038": 6970,
+    "2040": 20751,
+    "2040, amanhecer": 22543
+   },
+   "diferenca_pct": {
+    "2035": 0.0,
+    "2038": 0.0,
+    "2040": 0.0,
+    "2040, amanhecer": 0.0
+   }
+  },
+  {
+   "caso": "Crumey (2014), F = 1.4",
+   "visiveis": {
+    "2035": 2333,
+    "2038": 8446,
+    "2040": 25422,
+    "2040, amanhecer": 27396
+   },
+   "diferenca_pct": {
+    "2035": 31.6,
+    "2038": 21.2,
+    "2040": 22.5,
+    "2040, amanhecer": 21.5
+   }
+  },
+  {
+   "caso": "Crumey (2014), F = 2.0",
+   "visiveis": {
+    "2035": 1913,
+    "2038": 7349,
+    "2040": 21972,
+    "2040, amanhecer": 24153
+   },
+   "diferenca_pct": {
+    "2035": 7.9,
+    "2038": 5.4,
+    "2040": 5.9,
+    "2040, amanhecer": 7.1
+   }
+  },
+  {
+   "caso": "Crumey (2014), F = 2.4",
+   "visiveis": {
+    "2035": 1690,
+    "2038": 6857,
+    "2040": 20748,
+    "2040, amanhecer": 22655
+   },
+   "diferenca_pct": {
+    "2035": -4.7,
+    "2038": -1.6,
+    "2040": -0.0,
+    "2040, amanhecer": 0.5
+   }
+  }
+ ],
+ "estrelas": [
+  {
+   "caso": "Schaefer (1990), Equação 6",
+   "nome": "18:59 (Sol a -14)",
+   "sol": -14,
+   "satelites": 20751,
+   "estrelasCom": 848,
+   "estrelasSem": 1136,
+   "estrelasV6": 1227,
+   "catalogoAcima": 4474,
+   "razao": 24.5,
+   "escondidas_pct": 25.4
+  },
+  {
+   "caso": "Schaefer (1990), Equação 6",
+   "nome": "meia-noite",
+   "sol": -88.2,
+   "satelites": 0,
+   "estrelasCom": 1443,
+   "estrelasSem": 1443,
+   "estrelasV6": 1156,
+   "catalogoAcima": 4423,
+   "razao": 0.0,
+   "escondidas_pct": 0.0
+  },
+  {
+   "caso": "Schaefer (1990), Equação 6",
+   "nome": "05:32 (Sol a -14)",
+   "sol": -14,
+   "satelites": 22557,
+   "estrelasCom": 862,
+   "estrelasSem": 1158,
+   "estrelasV6": 1224,
+   "catalogoAcima": 4661,
+   "razao": 26.2,
+   "escondidas_pct": 25.6
+  },
+  {
+   "caso": "Crumey (2014), F = 1.4",
+   "nome": "18:59 (Sol a -14)",
+   "sol": -14,
+   "satelites": 25422,
+   "estrelasCom": 1617,
+   "estrelasSem": 1895,
+   "estrelasV6": 1227,
+   "catalogoAcima": 4474,
+   "razao": 15.7,
+   "escondidas_pct": 14.7
+  },
+  {
+   "caso": "Crumey (2014), F = 1.4",
+   "nome": "meia-noite",
+   "sol": -88.2,
+   "satelites": 0,
+   "estrelasCom": 2177,
+   "estrelasSem": 2177,
+   "estrelasV6": 1156,
+   "catalogoAcima": 4423,
+   "razao": 0.0,
+   "escondidas_pct": 0.0
+  },
+  {
+   "caso": "Crumey (2014), F = 1.4",
+   "nome": "05:32 (Sol a -14)",
+   "sol": -14,
+   "satelites": 27401,
+   "estrelasCom": 1604,
+   "estrelasSem": 1900,
+   "estrelasV6": 1224,
+   "catalogoAcima": 4661,
+   "razao": 17.1,
+   "escondidas_pct": 15.6
+  },
+  {
+   "caso": "Crumey (2014), F = 2.0",
+   "nome": "18:59 (Sol a -14)",
+   "sol": -14,
+   "satelites": 21972,
+   "estrelasCom": 1050,
+   "estrelasSem": 1224,
+   "estrelasV6": 1227,
+   "catalogoAcima": 4474,
+   "razao": 20.9,
+   "escondidas_pct": 14.2
+  },
+  {
+   "caso": "Crumey (2014), F = 2.0",
+   "nome": "meia-noite",
+   "sol": -88.2,
+   "satelites": 0,
+   "estrelasCom": 1404,
+   "estrelasSem": 1404,
+   "estrelasV6": 1156,
+   "catalogoAcima": 4423,
+   "razao": 0.0,
+   "escondidas_pct": 0.0
+  },
+  {
+   "caso": "Crumey (2014), F = 2.0",
+   "nome": "05:32 (Sol a -14)",
+   "sol": -14,
+   "satelites": 24157,
+   "estrelasCom": 1040,
+   "estrelasSem": 1239,
+   "estrelasV6": 1224,
+   "catalogoAcima": 4661,
+   "razao": 23.2,
+   "escondidas_pct": 16.1
+  },
+  {
+   "caso": "Crumey (2014), F = 2.4",
+   "nome": "18:59 (Sol a -14)",
+   "sol": -14,
+   "satelites": 20748,
+   "estrelasCom": 843,
+   "estrelasSem": 976,
+   "estrelasV6": 1227,
+   "catalogoAcima": 4474,
+   "razao": 24.6,
+   "escondidas_pct": 13.6
+  },
+  {
+   "caso": "Crumey (2014), F = 2.4",
+   "nome": "meia-noite",
+   "sol": -88.2,
+   "satelites": 0,
+   "estrelasCom": 1128,
+   "estrelasSem": 1128,
+   "estrelasV6": 1156,
+   "catalogoAcima": 4423,
+   "razao": 0.0,
+   "escondidas_pct": 0.0
+  },
+  {
+   "caso": "Crumey (2014), F = 2.4",
+   "nome": "05:32 (Sol a -14)",
+   "sol": -14,
+   "satelites": 22660,
+   "estrelasCom": 822,
+   "estrelasSem": 981,
+   "estrelasV6": 1224,
+   "catalogoAcima": 4661,
+   "razao": 27.6,
+   "escondidas_pct": 16.2
+  }
+ ]
+}

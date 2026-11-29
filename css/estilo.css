@@ -1,0 +1,158 @@
+/* estilo.css — interface discreta, escura; some por completo em ?ui=0 / tecla H */
+:root {
+  --fundo: #030508;
+  --vidro: rgba(12, 16, 24, 0.82);
+  --borda: rgba(150, 170, 200, 0.16);
+  --texto: #dfe6f1;
+  --suave: #8e9bb0;
+  --acento: #7ee59a;
+  --fonte: "Inter", "Segoe UI", "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--fundo); color: var(--texto); font: 13px/1.45 var(--fonte); overflow: hidden; }
+
+/* palco: os dois canvases sobrepostos, ajustados à janela (a resolução real é a do render) */
+#palco { position: fixed; inset: 0; background:
+  repeating-conic-gradient(#0b0e13 0 25%, #080a0e 0 50%) 0 0 / 24px 24px; }
+/* o quadro do vídeo (16:9) cabe inteiro na janela; no modo livre o canvas tem o formato da janela */
+#palco canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: contain; }
+#gl { cursor: grab; touch-action: none; }
+#gl:active { cursor: grabbing; }
+#textos { pointer-events: none; }
+
+/* modo limpo: nada além da animação */
+body.limpo #ui { display: none; }
+body.limpo #palco { background: var(--fundo); }
+
+button, select, input { font: inherit; color: var(--texto); }
+button { background: rgba(255,255,255,0.05); border: 1px solid var(--borda); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+button:hover:not(:disabled) { background: rgba(255,255,255,0.11); }
+button:disabled { opacity: 0.4; cursor: default; }
+select, input[type=number] { background: rgba(0,0,0,0.35); border: 1px solid var(--borda); border-radius: 5px; padding: 3px 6px; }
+input[type=number] { width: 70px; }
+input[type=checkbox] { accent-color: var(--acento); }
+
+.icone { position: fixed; top: 14px; right: 14px; z-index: 5; width: 36px; height: 36px; padding: 0; background: var(--vidro); }
+
+#painel { position: fixed; top: 0; right: 0; bottom: 92px; width: 330px; overflow-y: auto; padding: 18px 18px 18px;
+  background: var(--vidro); backdrop-filter: blur(10px); border-left: 1px solid var(--borda);
+  transform: translateX(100%); transition: transform 0.25s ease; z-index: 4; }
+body.painel-aberto #painel { transform: none; }
+#painel h1 { font-size: 15px; font-weight: 500; margin: 2px 40px 14px 0; }
+#painel h1 small { display: block; color: var(--suave); font-weight: 300; }
+#painel h2 { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--suave); font-weight: 500; margin: 0 0 8px; }
+#painel section { padding: 12px 0; border-top: 1px solid var(--borda); }
+.campo select { max-width: 200px; min-width: 0; }
+.campo { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.grade { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; }
+.linha-cena { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px; margin-bottom: 4px; color: var(--texto); }
+.linha-cena span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.linha-cena input { width: 58px; }
+#aplicarDuracoes { margin-top: 6px; }
+#vidCmd { width: 100%; margin: 10px 0 8px; resize: vertical; font: 11.5px/1.45 ui-monospace, Consolas, monospace; color: var(--texto);
+  background: rgba(0,0,0,0.4); border: 1px solid var(--borda); border-radius: 6px; padding: 8px; word-break: break-all; }
+.seq { margin: 10px 0 8px; }
+.seq input { width: 64px; }
+.trecho { display: grid; gap: 6px; margin: 4px 0 6px; }
+.trecho label { display: flex; align-items: center; gap: 6px; justify-content: flex-start; }
+.trecho span { color: var(--suave); }
+.trecho input { width: 76px; }
+.quadro-png { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0 4px; padding-top: 12px; border-top: 1px dashed var(--borda); }
+.botoes { display: flex; gap: 8px; }
+.botoes.gravar { margin: 10px 0 8px; }
+button.primario { background: rgba(96,165,250,0.18); border-color: rgba(96,165,250,0.55); font-weight: 500; }
+button.primario:hover:not(:disabled) { background: rgba(96,165,250,0.3); }
+.rec-bar { height: 6px; margin-top: 4px; background: rgba(255,255,255,0.12); border-radius: 3px; overflow: hidden; }
+#vidBarra { height: 100%; width: 0; background: #60a5fa; border-radius: 3px; transition: width 0.2s linear; }
+#vidPct { font-variant-numeric: tabular-nums; color: var(--texto); font-size: 12px; margin-top: 4px; }
+body.gravando #transporte, body.gravando #painel section:not(:has(#btnVideo)) { pointer-events: none; opacity: 0.45; }
+#vidStatus.erro { color: #ff8a80; }
+#vidStatus.ok { color: var(--acento); }
+details summary { cursor: pointer; color: var(--suave); margin: 10px 0 6px; }
+.nota { color: var(--suave); font-size: 12px; }
+
+#transporte { position: fixed; left: 0; right: 0; bottom: 0; padding: 8px 16px 12px; background: linear-gradient(transparent, rgba(3,5,8,0.92) 35%); z-index: 3; }
+#cenaAtual { color: var(--suave); font-size: 12px; margin: 0 0 6px 2px; letter-spacing: 0.02em; }
+.barra { display: flex; align-items: center; gap: 8px; }
+.barra > button { min-width: 38px; }
+#btnPlay { min-width: 46px; }
+.trilho { position: relative; flex: 1; height: 34px; }
+#marcas { position: absolute; left: 0; right: 0; top: 0; height: 14px; }
+.marca { position: absolute; top: 0; height: 14px; padding: 0; border-radius: 0; border: none; border-left: 1px solid rgba(160,180,210,0.35);
+  background: rgba(255,255,255,0.03); color: var(--suave); font-size: 10px; line-height: 14px; }
+.marca.ativa { background: rgba(126,229,154,0.14); color: var(--texto); }
+#scrub { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; accent-color: var(--acento); margin: 0; }
+#tempo { font-variant-numeric: tabular-nums; color: var(--texto); min-width: 210px; text-align: right; }
+.mini { color: var(--suave); }
+.mini input { width: 72px; }
+
+/* ---- Starmind: simulação livre (órbita e solo) + sequência do vídeo ---- */
+#hud { position: fixed; top: 14px; left: 14px; z-index: 3; background: var(--vidro); backdrop-filter: blur(8px); padding: 8px 10px; border-radius: 6px;
+  display: grid; grid-template-columns: auto auto; column-gap: 14px; row-gap: 1px; min-width: 250px; font: 12px/1.35 ui-monospace, Consolas, Menlo, monospace; }
+#hud .k { color: var(--suave); }
+#hud .v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#credit { position: fixed; left: 14px; bottom: 8px; color: #6b737c; font-size: 10px; z-index: 2; }
+#err { position: fixed; inset: 0; display: none; place-items: center; color: #ff8a80; white-space: pre-wrap; padding: 40px; z-index: 9; background: rgba(3,5,8,0.9); }
+#aviso { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 6; background: var(--vidro); border: 1px solid var(--borda);
+  border-radius: 8px; padding: 12px 18px; color: var(--texto); font-size: 14px; pointer-events: none; }
+.campo > span { display: flex; align-items: center; gap: 6px; }
+.campo input[type=range] { width: 140px; accent-color: var(--acento); margin: 0; }
+.campo output { min-width: 46px; text-align: right; font-variant-numeric: tabular-nums; color: var(--suave); }
+#ctl .campo { margin-bottom: 7px; }
+#ctl[data-mode="orbit"] .gnd, #ctl[data-mode="ground"] .orb, #ctl[data-mode="video"] .sim { display: none; }
+/* a linha do tempo, as durações e a prévia só aparecem na sequência do vídeo */
+#transporte, .so-video { display: none; }
+body.modo-video #transporte { display: block; }
+body.modo-video .so-video { display: block; }
+body.modo-video #hud, body.modo-video #credit { display: none; }
+body.modo-video #gl { cursor: default; }
+body:not(.modo-video) #painel { bottom: 0; }
+body.sem-cursor #gl { cursor: none; }
+body.gravando #ctl { pointer-events: none; opacity: 0.45; }
+/* na sequência do vídeo o quadro inteiro fica visível, ao lado do painel e acima da linha do tempo */
+body.modo-video:not(.limpo) #palco { bottom: 88px; }
+body.modo-video.painel-aberto:not(.limpo) #palco { right: 330px; }
+
+/* Starmind: data e hora da simulação livre */
+.quando-box { display: flex; align-items: center; gap: 4px; position: relative; }
+#quando { width: 132px; background: rgba(255,255,255,0.05); border: 1px solid var(--borda); border-radius: 6px; padding: 4px 6px; font-variant-numeric: tabular-nums; }
+#quando:focus { outline: none; border-color: var(--acento); }
+#quando.invalido { border-color: #f87171; }
+#quandoCal { padding: 3px 6px; line-height: 1; }
+#quandoPick { position: absolute; right: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; border: 0; padding: 0; color-scheme: dark; }
+#ctl .nota { margin: -3px 0 8px; }
+.tempo-botoes { flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.tempo-botoes button { padding: 4px 8px; }
+#aposPor { width: 110px; }
+#aposPorO { min-width: 62px; white-space: nowrap; }
+
+/* Starmind: linha dos marcos da constelação */
+.marcos { margin: 2px 18px 0 14px; }
+.marcos-trilho { position: relative; height: 4px; background: rgba(255,255,255,0.10); border-radius: 2px; margin-top: 8px; }
+.marcos-preench { position: absolute; left: 0; top: 0; bottom: 0; background: rgba(126,229,154,0.35); border-radius: 2px; }
+.marcos-cursor { position: absolute; top: -5px; width: 2px; height: 14px; background: var(--acento); transform: translateX(-1px); border-radius: 1px; }
+.marcos-pontos { position: relative; height: 38px; }
+.marco { position: absolute; top: -8px; transform: translateX(-50%); background: none; border: 0; padding: 0 1px; display: flex; flex-direction: column; align-items: center; line-height: 1.15; color: var(--suave); cursor: pointer; }
+.marco:hover:not(:disabled) { background: none; color: var(--texto); }
+.marco i { width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--suave); background: var(--fundo); margin-bottom: 3px; }
+.marco.passou i { background: var(--acento); border-color: var(--acento); }
+.marco span { font-size: 11px; }
+.marco small { font-size: 10px; opacity: 0.85; white-space: nowrap; }
+#marcosNota { margin-top: 0; }
+
+/* Starmind: bússola (pontos cardeais no horizonte e rosa dos ventos) */
+#bussola { position: fixed; inset: 0; pointer-events: none; z-index: 2; }
+#cardeais span { position: absolute; left: 0; top: 0; font-size: 15px; font-weight: 600; color: rgba(255,255,255,0.82); text-shadow: 0 0 4px #000, 0 0 2px #000; letter-spacing: 0.5px; }
+#cardeais span.inter { font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.6); }
+#rosa { position: absolute; left: 14px; bottom: 30px; display: flex; align-items: center; gap: 10px; }
+#rosa svg { width: 92px; height: 92px; background: var(--vidro); border-radius: 50%; backdrop-filter: blur(6px); }
+#rosa .aro { fill: none; stroke: rgba(255,255,255,0.18); stroke-width: 1; }
+#rosa .tiques line { stroke: rgba(255,255,255,0.45); stroke-width: 1; }
+#rosa .agulha-n { fill: #f87171; }
+#rosa .agulha-s { fill: rgba(255,255,255,0.55); }
+#rosa .letra { fill: var(--texto); font: 600 10px var(--fonte); text-anchor: middle; dominant-baseline: middle; }
+#rosa .letra.n { fill: #f87171; }
+#rosa .marca { fill: var(--acento); }
+#rosaTxt { font-size: 12px; color: var(--texto); background: var(--vidro); padding: 4px 8px; border-radius: 6px; backdrop-filter: blur(6px); white-space: nowrap; }
+body.modo-video #bussola { display: none; }
+.linha-cena.fora span { opacity: 0.45; text-decoration: line-through; }

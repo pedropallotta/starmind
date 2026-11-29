@@ -1,0 +1,530 @@
+{
+ "referencia": {
+  "cenas": {
+   "2026": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2027": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2035": {
+    "acima": 9078,
+    "iluminados": 8204,
+    "acima30": 852,
+    "visiveis": 1773,
+    "maisBrilhante": 0.05
+   },
+   "2038": {
+    "acima": 29234,
+    "iluminados": 25036,
+    "acima30": 2896,
+    "visiveis": 6970,
+    "maisBrilhante": 0.03
+   },
+   "2040": {
+    "acima": 93075,
+    "iluminados": 82589,
+    "acima30": 11768,
+    "visiveis": 20751,
+    "maisBrilhante": 0.06
+   },
+   "2040, céu inteiro": {
+    "acima": 93066,
+    "iluminados": 82587,
+    "acima30": 11767,
+    "visiveis": 20749,
+    "maisBrilhante": 0.05
+   },
+   "2040, noite acelerada": {
+    "acima": 84841,
+    "iluminados": 68480,
+    "acima30": 7195,
+    "visiveis": 12600,
+    "maisBrilhante": -0.03
+   },
+   "2040, a faixa": {
+    "acima": 73087,
+    "iluminados": 50169,
+    "acima30": 3973,
+    "visiveis": 6613,
+    "maisBrilhante": 1.02
+   },
+   "2040, meia-noite": {
+    "acima": 51261,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2026, amanhecer": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2040, amanhecer": {
+    "acima": 93615,
+    "iluminados": 83826,
+    "acima30": 14897,
+    "visiveis": 22543,
+    "maisBrilhante": 0.09
+   },
+   "2040, a noite inteira": {
+    "acima": 51220,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   }
+  },
+  "fundo_do_ceu_S10": {
+   "com": [
+    738,
+    1248,
+    1263
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  },
+  "boley_30S_junho": {
+   "330": [
+    -5.4,
+    85400,
+    83682,
+    16918,
+    0,
+    -1.05,
+    12.47
+   ],
+   "360": [
+    -11.4,
+    87469,
+    81414,
+    19099,
+    25176,
+    0.13,
+    19.09
+   ],
+   "390": [
+    -17.5,
+    86691,
+    75288,
+    16950,
+    24576,
+    -0.02,
+    20.67
+   ],
+   "420": [
+    -23.8,
+    82632,
+    65379,
+    11235,
+    15775,
+    0.53,
+    20.97
+   ]
+  },
+  "boley_30S_junho_por_magnitude": {
+   "330": [
+    -5.4,
+    16623,
+    27372,
+    37520,
+    47093,
+    -1.05,
+    12.47
+   ],
+   "360": [
+    -11.4,
+    16048,
+    22417,
+    28953,
+    36572,
+    0.13,
+    19.09
+   ],
+   "390": [
+    -17.5,
+    9907,
+    14020,
+    19416,
+    25853,
+    -0.02,
+    20.67
+   ],
+   "420": [
+    -23.8,
+    3470,
+    5738,
+    9521,
+    15360,
+    0.53,
+    20.97
+   ]
+  }
+ },
+ "esfera160": {
+  "cenas": {
+   "2026": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2027": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2035": {
+    "acima": 9078,
+    "iluminados": 8204,
+    "acima30": 852,
+    "visiveis": 4726,
+    "maisBrilhante": -0.94
+   },
+   "2038": {
+    "acima": 29234,
+    "iluminados": 25036,
+    "acima30": 2896,
+    "visiveis": 13990,
+    "maisBrilhante": -0.94
+   },
+   "2040": {
+    "acima": 93075,
+    "iluminados": 82589,
+    "acima30": 11768,
+    "visiveis": 41038,
+    "maisBrilhante": -0.89
+   },
+   "2040, céu inteiro": {
+    "acima": 93066,
+    "iluminados": 82587,
+    "acima30": 11767,
+    "visiveis": 41039,
+    "maisBrilhante": -0.91
+   },
+   "2040, noite acelerada": {
+    "acima": 84841,
+    "iluminados": 68480,
+    "acima30": 7195,
+    "visiveis": 30666,
+    "maisBrilhante": -1
+   },
+   "2040, a faixa": {
+    "acima": 73087,
+    "iluminados": 50169,
+    "acima30": 3973,
+    "visiveis": 19886,
+    "maisBrilhante": -0.14
+   },
+   "2040, meia-noite": {
+    "acima": 51261,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2026, amanhecer": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2040, amanhecer": {
+    "acima": 93615,
+    "iluminados": 83826,
+    "acima30": 14897,
+    "visiveis": 46289,
+    "maisBrilhante": -0.91
+   },
+   "2040, a noite inteira": {
+    "acima": 51220,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   }
+  },
+  "fundo_do_ceu_S10": {
+   "com": [
+    1246,
+    2189,
+    2367
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  },
+  "boley_30S_junho": {
+   "330": [
+    -5.4,
+    85400,
+    83682,
+    16918,
+    0,
+    -0.77,
+    12.47
+   ],
+   "360": [
+    -11.4,
+    87469,
+    81414,
+    19099,
+    42756,
+    -0.89,
+    18.76
+   ],
+   "390": [
+    -17.5,
+    86691,
+    75288,
+    16950,
+    41802,
+    -0.94,
+    19.75
+   ],
+   "420": [
+    -23.8,
+    82632,
+    65379,
+    11235,
+    32016,
+    -0.5,
+    20.15
+   ]
+  },
+  "boley_30S_junho_por_magnitude": {
+   "330": [
+    -5.4,
+    35757,
+    47769,
+    56770,
+    63257,
+    -0.77,
+    12.47
+   ],
+   "360": [
+    -11.4,
+    31296,
+    42984,
+    53138,
+    60802,
+    -0.89,
+    18.76
+   ],
+   "390": [
+    -17.5,
+    22934,
+    31794,
+    41987,
+    51915,
+    -0.94,
+    19.75
+   ],
+   "420": [
+    -23.8,
+    13463,
+    21481,
+    29624,
+    37600,
+    -0.5,
+    20.15
+   ]
+  }
+ },
+ "painel_fora20": {
+  "cenas": {
+   "2026": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2027": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2035": {
+    "acima": 9078,
+    "iluminados": 8204,
+    "acima30": 852,
+    "visiveis": 1965,
+    "maisBrilhante": -2.94
+   },
+   "2038": {
+    "acima": 29234,
+    "iluminados": 25036,
+    "acima30": 2896,
+    "visiveis": 7457,
+    "maisBrilhante": -5.03
+   },
+   "2040": {
+    "acima": 93075,
+    "iluminados": 82589,
+    "acima30": 11768,
+    "visiveis": 22308,
+    "maisBrilhante": -4.94
+   },
+   "2040, céu inteiro": {
+    "acima": 93066,
+    "iluminados": 82587,
+    "acima30": 11767,
+    "visiveis": 22337,
+    "maisBrilhante": -4.84
+   },
+   "2040, noite acelerada": {
+    "acima": 84841,
+    "iluminados": 68480,
+    "acima30": 7195,
+    "visiveis": 14218,
+    "maisBrilhante": -5
+   },
+   "2040, a faixa": {
+    "acima": 73087,
+    "iluminados": 50169,
+    "acima30": 3973,
+    "visiveis": 7991,
+    "maisBrilhante": -3.66
+   },
+   "2040, meia-noite": {
+    "acima": 51261,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2026, amanhecer": {
+    "acima": 0,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   },
+   "2040, amanhecer": {
+    "acima": 93615,
+    "iluminados": 83826,
+    "acima30": 14897,
+    "visiveis": 24918,
+    "maisBrilhante": -4.94
+   },
+   "2040, a noite inteira": {
+    "acima": 51220,
+    "iluminados": 0,
+    "acima30": 0,
+    "visiveis": 0,
+    "maisBrilhante": 99
+   }
+  },
+  "fundo_do_ceu_S10": {
+   "com": [
+    954,
+    1652,
+    1639
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  },
+  "boley_30S_junho": {
+   "330": [
+    -5.4,
+    85400,
+    83682,
+    16918,
+    96,
+    -4.59,
+    12.47
+   ],
+   "360": [
+    -11.4,
+    87469,
+    81414,
+    19099,
+    27188,
+    -4.84,
+    18.9
+   ],
+   "390": [
+    -17.5,
+    86691,
+    75288,
+    16950,
+    25039,
+    -5.5,
+    20.19
+   ],
+   "420": [
+    -23.8,
+    82632,
+    65379,
+    11235,
+    16677,
+    -0.97,
+    20.68
+   ]
+  },
+  "boley_30S_junho_por_magnitude": {
+   "330": [
+    -5.4,
+    19948,
+    31660,
+    41078,
+    49580,
+    -4.59,
+    12.47
+   ],
+   "360": [
+    -11.4,
+    18916,
+    25964,
+    32240,
+    39780,
+    -4.84,
+    18.9
+   ],
+   "390": [
+    -17.5,
+    12953,
+    18128,
+    22711,
+    27897,
+    -5.5,
+    20.19
+   ],
+   "420": [
+    -23.8,
+    6058,
+    9374,
+    13042,
+    17088,
+    -0.97,
+    20.68
+   ]
+  }
+ }
+}

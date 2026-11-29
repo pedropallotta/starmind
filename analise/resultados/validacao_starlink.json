@@ -1,0 +1,237 @@
+{
+ "observacoes": 1173,
+ "iluminadas_no_modelo": 1172,
+ "faixas": {
+  "altura_do_satelite_km": [
+   448.0281465,
+   583.6919287
+  ],
+  "elevacao_graus": [
+   20.01295619,
+   89.36821394
+  ],
+  "distancia_km": [
+   471.77524957020614,
+   1317.2420159073308
+  ],
+  "fase_graus": [
+   10.897605133339141,
+   145.41726631865316
+  ],
+  "altura_do_sol_graus": [
+   -31.38900624625657,
+   -10.067692400115765
+  ],
+  "magnitude_observada": [
+   0.720663293,
+   13.12071311
+  ]
+ },
+ "frente_do_painel_visivel": 333,
+ "modelos": {
+  "esfera ajustada, ponto zero dos autores": {
+   "rho_area_m2": 0.647,
+   "n": 1173,
+   "vies": 0.0,
+   "mediana": -0.241,
+   "desvio": 1.173,
+   "rms": 1.173,
+   "r": 0.47,
+   "qui2": 0.27
+  },
+  "esfera ajustada": {
+   "rho_area_m2": 0.866,
+   "n": 1173,
+   "vies": -0.0,
+   "mediana": -0.241,
+   "desvio": 1.173,
+   "rms": 1.173,
+   "r": 0.47,
+   "qui2": 0.27
+  },
+  "curvas de laboratório (modelo dos autores), ponto zero dos autores": {
+   "n": 1173,
+   "vies": 0.522,
+   "mediana": 0.563,
+   "desvio": 0.812,
+   "rms": 0.965,
+   "r": 0.69,
+   "qui2": 0.21
+  },
+  "curvas de laboratório (modelo dos autores)": {
+   "n": 1173,
+   "vies": 0.838,
+   "mediana": 0.879,
+   "desvio": 0.812,
+   "rms": 1.167,
+   "r": 0.69,
+   "qui2": 0.29
+  },
+  "Phong ajustado pelos autores (6 parâmetros), ponto zero dos autores": {
+   "n": 1173,
+   "vies": -0.006,
+   "mediana": -0.058,
+   "desvio": 0.752,
+   "rms": 0.752,
+   "r": 0.69,
+   "qui2": 0.13
+  },
+  "lei do Starmind, parâmetros do AI1, sem ajuste": {
+   "n": 1173,
+   "vies": -0.652,
+   "mediana": -0.818,
+   "desvio": 0.924,
+   "rms": 1.131,
+   "r": 0.6,
+   "qui2": 0.24
+  },
+  "lei do Starmind, parâmetros do AI1, sem luz da Terra": {
+   "n": 1173,
+   "vies": -0.651,
+   "mediana": -0.818,
+   "desvio": 0.926,
+   "rms": 1.132,
+   "r": 0.6,
+   "qui2": 0.24
+  },
+  "lei do Starmind, albedo do painel ajustado": {
+   "rho_painel": 0.0048,
+   "n": 1173,
+   "vies": -0.428,
+   "mediana": -0.549,
+   "desvio": 0.923,
+   "rms": 1.018,
+   "r": 0.52,
+   "qui2": 0.2
+  },
+  "lei do Starmind, albedos do painel e do chassi ajustados": {
+   "rho_painel": 0.0137,
+   "rho_chassi": 0.178,
+   "n": 1173,
+   "vies": 0.025,
+   "mediana": -0.092,
+   "desvio": 0.899,
+   "rms": 0.899,
+   "r": 0.58,
+   "qui2": 0.18
+  }
+ },
+ "parcelas_medias_do_modelo_sem_ajuste": {
+  "frente": 0.153,
+  "espelho": 0.0,
+  "verso": 0.0,
+  "chassi": 0.847
+ },
+ "residuo_por_fase": [
+  {
+   "fase": "0-45°",
+   "n": 97,
+   "observada_media": 5.27,
+   "modelo_media": 4.26,
+   "vies": -1.01,
+   "desvio": 0.8
+  },
+  {
+   "fase": "45-60°",
+   "n": 115,
+   "observada_media": 5.31,
+   "modelo_media": 4.19,
+   "vies": -1.11,
+   "desvio": 0.69
+  },
+  {
+   "fase": "60-75°",
+   "n": 123,
+   "observada_media": 5.8,
+   "modelo_media": 4.64,
+   "vies": -1.16,
+   "desvio": 0.52
+  },
+  {
+   "fase": "75-90°",
+   "n": 150,
+   "observada_media": 6.32,
+   "modelo_media": 5.2,
+   "vies": -1.12,
+   "desvio": 0.53
+  },
+  {
+   "fase": "90-105°",
+   "n": 245,
+   "observada_media": 6.59,
+   "modelo_media": 5.72,
+   "vies": -0.87,
+   "desvio": 0.71
+  },
+  {
+   "fase": "105-120°",
+   "n": 250,
+   "observada_media": 6.47,
+   "modelo_media": 6.03,
+   "vies": -0.45,
+   "desvio": 0.76
+  },
+  {
+   "fase": "120-180°",
+   "n": 193,
+   "observada_media": 6.41,
+   "modelo_media": 6.91,
+   "vies": 0.5,
+   "desvio": 0.93
+  }
+ ],
+ "laboratorio": {
+  "solar_array_brdf.csv": [
+   {
+    "incidencia_graus": 5.0,
+    "pico_sr": 348.504,
+    "mediana_longe_do_pico_sr": 0.00244,
+    "albedo_difuso_equivalente": 0.0077
+   },
+   {
+    "incidencia_graus": 41.4,
+    "pico_sr": 12.9424,
+    "mediana_longe_do_pico_sr": 0.00292,
+    "albedo_difuso_equivalente": 0.0092
+   },
+   {
+    "incidencia_graus": 60.0,
+    "pico_sr": 13566.5,
+    "mediana_longe_do_pico_sr": 0.00293,
+    "albedo_difuso_equivalente": 0.0092
+   },
+   {
+    "incidencia_graus": 75.0,
+    "pico_sr": 53341.4,
+    "mediana_longe_do_pico_sr": 0.00279,
+    "albedo_difuso_equivalente": 0.0088
+   }
+  ],
+  "chassis_brdf.csv": [
+   {
+    "incidencia_graus": 5.0,
+    "pico_sr": 1738.62,
+    "mediana_longe_do_pico_sr": 0.01823,
+    "albedo_difuso_equivalente": 0.0573
+   },
+   {
+    "incidencia_graus": 41.4,
+    "pico_sr": 1526.96,
+    "mediana_longe_do_pico_sr": 0.01064,
+    "albedo_difuso_equivalente": 0.0334
+   },
+   {
+    "incidencia_graus": 60.0,
+    "pico_sr": 2734.38,
+    "mediana_longe_do_pico_sr": 0.01193,
+    "albedo_difuso_equivalente": 0.0375
+   },
+   {
+    "incidencia_graus": 75.0,
+    "pico_sr": 8038.03,
+    "mediana_longe_do_pico_sr": 0.0181,
+    "albedo_difuso_equivalente": 0.0569
+   }
+  ]
+ }
+}

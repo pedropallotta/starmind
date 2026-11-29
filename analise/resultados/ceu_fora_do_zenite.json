@@ -1,0 +1,4442 @@
+{
+ "simulacao": {
+  "ar típico": {
+   "elevacoes": [
+    10,
+    30,
+    50,
+    70,
+    90
+   ],
+   "azimutes": [
+    0,
+    22.5,
+    45,
+    90,
+    135,
+    180
+   ],
+   "linhas": [
+    {
+     "H": -6,
+     "solAltura": -6,
+     "solAzimute": 283.7,
+     "hora": "18:25",
+     "S10": {
+      "0": [
+       8079869,
+       2301536,
+       1105210.2,
+       727033.9,
+       608590.4
+      ],
+      "45": [
+       4532438.2,
+       1668925.2,
+       952639,
+       693071,
+       608590.4
+      ],
+      "90": [
+       1495029.6,
+       992727.2,
+       745005.7,
+       633066.8,
+       608590.4
+      ],
+      "135": [
+       892099.7,
+       764555.8,
+       675699.9,
+       605888.1,
+       608590.4
+      ],
+      "180": [
+       830467.9,
+       685258.8,
+       648033,
+       603752.7,
+       608590.4
+      ],
+      "22.5": [
+       7156374,
+       2100266.3,
+       1062406.7,
+       721500.3,
+       608590.4
+      ]
+     }
+    },
+    {
+     "H": -9,
+     "solAltura": -9,
+     "solAzimute": 283.1,
+     "hora": "18:38",
+     "S10": {
+      "0": [
+       405687.9,
+       47645.9,
+       26400.1,
+       20929.8,
+       19456.5
+      ],
+      "45": [
+       144400.4,
+       38099.4,
+       25250.3,
+       20662.5,
+       19456.5
+      ],
+      "90": [
+       50381.4,
+       32028.3,
+       23830.1,
+       20127.4,
+       19456.5
+      ],
+      "135": [
+       42051.2,
+       29721.5,
+       23236.4,
+       19939.8,
+       19456.5
+      ],
+      "180": [
+       38717.8,
+       28990.7,
+       23138.4,
+       20028.1,
+       19456.5
+      ],
+      "22.5": [
+       296915.7,
+       44716.4,
+       25760.4,
+       20893.1,
+       19456.5
+      ]
+     }
+    },
+    {
+     "H": -12,
+     "solAltura": -12,
+     "solAzimute": 282.4,
+     "hora": "18:50",
+     "S10": {
+      "0": [
+       7745.2,
+       2808.4,
+       1745.3,
+       1384.6,
+       1322.9
+      ],
+      "45": [
+       4125.8,
+       2222.6,
+       1584.3,
+       1357.8,
+       1322.9
+      ],
+      "90": [
+       2540.9,
+       1955.4,
+       1585.8,
+       1361.6,
+       1322.9
+      ],
+      "135": [
+       2099.2,
+       1884.9,
+       1574.3,
+       1475.5,
+       1322.9
+      ],
+      "180": [
+       1920.4,
+       1829.4,
+       1666.9,
+       1510.5,
+       1322.9
+      ],
+      "22.5": [
+       5493,
+       2498.6,
+       1678,
+       1379.9,
+       1322.9
+      ]
+     }
+    },
+    {
+     "H": -14,
+     "solAltura": -14,
+     "solAzimute": 282,
+     "hora": "18:59",
+     "S10": {
+      "0": [
+       2006.6,
+       988.1,
+       623.1,
+       504.9,
+       511.3
+      ],
+      "45": [
+       918.9,
+       655.3,
+       536.2,
+       496.3,
+       511.3
+      ],
+      "90": [
+       625.4,
+       619.1,
+       601.3,
+       516.6,
+       511.3
+      ],
+      "135": [
+       512.3,
+       642.9,
+       605.7,
+       702.7,
+       511.3
+      ],
+      "180": [
+       494.1,
+       616.2,
+       657.5,
+       705.9,
+       511.3
+      ],
+      "22.5": [
+       1229.9,
+       785,
+       582.6,
+       503,
+       511.3
+      ]
+     }
+    },
+    {
+     "H": -15,
+     "solAltura": -15,
+     "solAzimute": 281.8,
+     "hora": "19:03",
+     "S10": {
+      "0": [
+       1397.3,
+       803.6,
+       518.9,
+       422.2,
+       436.4
+      ],
+      "45": [
+       561.6,
+       521.5,
+       440.6,
+       416.4,
+       436.4
+      ],
+      "90": [
+       435.3,
+       495.7,
+       510.8,
+       438.5,
+       436.4
+      ],
+      "135": [
+       372,
+       520.6,
+       509.7,
+       646.7,
+       436.4
+      ],
+      "180": [
+       364.1,
+       491.2,
+       544.8,
+       654.1,
+       436.4
+      ],
+      "22.5": [
+       768.9,
+       627.7,
+       483.5,
+       420.7,
+       436.4
+      ]
+     }
+    },
+    {
+     "H": -18,
+     "solAltura": -18,
+     "solAzimute": 281.2,
+     "hora": "19:16",
+     "S10": {
+      "0": [
+       877.4,
+       589,
+       403.8,
+       336.7,
+       370.4
+      ],
+      "45": [
+       327.3,
+       375.5,
+       343.7,
+       340.7,
+       370.4
+      ],
+      "90": [
+       281.9,
+       379.8,
+       502.1,
+       374.5,
+       370.4
+      ],
+      "135": [
+       290.6,
+       410.2,
+       419.5,
+       662.9,
+       370.4
+      ],
+      "180": [
+       300.8,
+       398.2,
+       434.1,
+       768.6,
+       370.4
+      ],
+      "22.5": [
+       449.4,
+       457.1,
+       373,
+       337.7,
+       370.4
+      ]
+     }
+    }
+   ]
+  },
+  "ar limpo": {
+   "elevacoes": [
+    10,
+    30,
+    50,
+    70,
+    90
+   ],
+   "azimutes": [
+    0,
+    22.5,
+    45,
+    90,
+    135,
+    180
+   ],
+   "linhas": [
+    {
+     "H": -6,
+     "solAltura": -6,
+     "solAzimute": 283.7,
+     "hora": "18:25",
+     "S10": {
+      "0": [
+       12356656.1,
+       2533480.9,
+       1107515.5,
+       690864.5,
+       562322.8
+      ],
+      "45": [
+       6524618.8,
+       1775265.1,
+       934992.4,
+       652868.7,
+       562322.8
+      ],
+      "90": [
+       1700272,
+       968023.9,
+       700288.5,
+       587425,
+       562322.8
+      ],
+      "135": [
+       798323.1,
+       703768.6,
+       624347.9,
+       558240.1,
+       562322.8
+      ],
+      "180": [
+       723917.5,
+       614313.3,
+       597359,
+       555536.3,
+       562322.8
+      ],
+      "22.5": [
+       10638060,
+       2295005.4,
+       1059449.2,
+       683907.8,
+       562322.8
+      ]
+     }
+    },
+    {
+     "H": -9,
+     "solAltura": -9,
+     "solAzimute": 283.1,
+     "hora": "18:38",
+     "S10": {
+      "0": [
+       621387.9,
+       49961.9,
+       25111.3,
+       19312.7,
+       17792.6
+      ],
+      "45": [
+       209751.2,
+       38310.7,
+       23800.8,
+       19032.8,
+       17792.6
+      ],
+      "90": [
+       59800.5,
+       31079.2,
+       22206.8,
+       18465.4,
+       17792.6
+      ],
+      "135": [
+       46824.1,
+       28507.7,
+       21582.5,
+       18273.5,
+       17792.6
+      ],
+      "180": [
+       42419.4,
+       27730.1,
+       21493.9,
+       18355.2,
+       17792.6
+      ],
+      "22.5": [
+       456070.7,
+       46342.6,
+       24397,
+       19271.4,
+       17792.6
+      ]
+     }
+    },
+    {
+     "H": -12,
+     "solAltura": -12,
+     "solAzimute": 282.4,
+     "hora": "18:50",
+     "S10": {
+      "0": [
+       11626.8,
+       3138.9,
+       1832.2,
+       1426.5,
+       1358.9
+      ],
+      "45": [
+       5873.6,
+       2453.8,
+       1657.3,
+       1395.4,
+       1358.9
+      ],
+      "90": [
+       3505.9,
+       2146.9,
+       1662,
+       1399.7,
+       1358.9
+      ],
+      "135": [
+       2874.6,
+       2062.2,
+       1649.9,
+       1528.2,
+       1358.9
+      ],
+      "180": [
+       2628,
+       2003.5,
+       1761.7,
+       1566.8,
+       1358.9
+      ],
+      "22.5": [
+       8205.2,
+       2774,
+       1755.9,
+       1421.6,
+       1358.9
+      ]
+     }
+    },
+    {
+     "H": -14,
+     "solAltura": -14,
+     "solAzimute": 282,
+     "hora": "18:59",
+     "S10": {
+      "0": [
+       3048.8,
+       1155.5,
+       685.7,
+       545.7,
+       550.3
+      ],
+      "45": [
+       1388.8,
+       757.6,
+       587.7,
+       533.4,
+       550.3
+      ],
+      "90": [
+       936.5,
+       719.3,
+       660.4,
+       557.3,
+       550.3
+      ],
+      "135": [
+       797.6,
+       746.3,
+       665.8,
+       760.3,
+       550.3
+      ],
+      "180": [
+       759.4,
+       715.3,
+       728,
+       764.5,
+       550.3
+      ],
+      "22.5": [
+       1845.6,
+       906.5,
+       639,
+       543.9,
+       550.3
+      ]
+     }
+    },
+    {
+     "H": -15,
+     "solAltura": -15,
+     "solAzimute": 281.8,
+     "hora": "19:03",
+     "S10": {
+      "0": [
+       2193.4,
+       944.3,
+       573.5,
+       458.5,
+       471.8
+      ],
+      "45": [
+       859.4,
+       606.1,
+       485.2,
+       449.5,
+       471.8
+      ],
+      "90": [
+       680.3,
+       579.1,
+       563.5,
+       475.1,
+       471.8
+      ],
+      "135": [
+       578.1,
+       612.7,
+       562.8,
+       702.1,
+       471.8
+      ],
+      "180": [
+       561.2,
+       573.6,
+       605.8,
+       710.9,
+       471.8
+      ],
+      "22.5": [
+       1170.7,
+       728.7,
+       532.6,
+       456.9,
+       471.8
+      ]
+     }
+    },
+    {
+     "H": -18,
+     "solAltura": -18,
+     "solAzimute": 281.2,
+     "hora": "19:16",
+     "S10": {
+      "0": [
+       1371,
+       694.8,
+       445.3,
+       366.8,
+       401.7
+      ],
+      "45": [
+       496.3,
+       438.9,
+       378.3,
+       369,
+       401.7
+      ],
+      "90": [
+       446.3,
+       443.3,
+       557.4,
+       407,
+       401.7
+      ],
+      "135": [
+       455.6,
+       481.9,
+       464.8,
+       721.1,
+       401.7
+      ],
+      "180": [
+       466.3,
+       466.8,
+       482,
+       836.6,
+       401.7
+      ],
+      "22.5": [
+       690.8,
+       535.7,
+       412.9,
+       367.7,
+       401.7
+      ]
+     }
+    }
+   ]
+  },
+  "ar típico, sem Via Láctea": {
+   "elevacoes": [
+    10,
+    30,
+    50,
+    70,
+    90
+   ],
+   "azimutes": [
+    0,
+    22.5,
+    45,
+    90,
+    135,
+    180
+   ],
+   "linhas": [
+    {
+     "H": -6,
+     "solAltura": -6,
+     "solAzimute": 283.7,
+     "hora": "18:25",
+     "S10": {
+      "0": [
+       8079856.8,
+       2301513.1,
+       1105181.9,
+       726992.9,
+       608521.9
+      ],
+      "45": [
+       4532413.3,
+       1668885.7,
+       952597.5,
+       693021.7,
+       608521.9
+      ],
+      "90": [
+       1495000.7,
+       992642.5,
+       744909.2,
+       632991.8,
+       608521.9
+      ],
+      "135": [
+       892058.9,
+       764452.7,
+       675472.4,
+       605764.3,
+       608521.9
+      ],
+      "180": [
+       830447.5,
+       685178.3,
+       647414.2,
+       603610.7,
+       608521.9
+      ],
+      "22.5": [
+       7156358.8,
+       2100240.1,
+       1062375.1,
+       721457.5,
+       608521.9
+      ]
+     }
+    },
+    {
+     "H": -9,
+     "solAltura": -9,
+     "solAzimute": 283.1,
+     "hora": "18:38",
+     "S10": {
+      "0": [
+       405675.9,
+       47623.6,
+       26371.5,
+       20886.4,
+       19382.3
+      ],
+      "45": [
+       144376.9,
+       38060,
+       25207.5,
+       20610.4,
+       19382.3
+      ],
+      "90": [
+       50353.9,
+       31945.1,
+       23723.6,
+       20046.3,
+       19382.3
+      ],
+      "135": [
+       42013.3,
+       29603.8,
+       23065.2,
+       19793,
+       19382.3
+      ],
+      "180": [
+       38700.4,
+       28918.5,
+       22689.9,
+       19847.1,
+       19382.3
+      ],
+      "22.5": [
+       296901.9,
+       44690.8,
+       25727.6,
+       20847.6,
+       19382.3
+      ]
+     }
+    },
+    {
+     "H": -12,
+     "solAltura": -12,
+     "solAzimute": 282.4,
+     "hora": "18:50",
+     "S10": {
+      "0": [
+       7733.4,
+       2786.3,
+       1715.8,
+       1338.5,
+       1242.3
+      ],
+      "45": [
+       4102.3,
+       2183.9,
+       1540.2,
+       1301.7,
+       1242.3
+      ],
+      "90": [
+       2510.9,
+       1873,
+       1446,
+       1274.1,
+       1242.3
+      ],
+      "135": [
+       2064.5,
+       1763.9,
+       1413.5,
+       1269.7,
+       1242.3
+      ],
+      "180": [
+       1904.1,
+       1765,
+       1430.8,
+       1274.9,
+       1242.3
+      ],
+      "22.5": [
+       5479.5,
+       2473.2,
+       1644.2,
+       1331.4,
+       1242.3
+      ]
+     }
+    },
+    {
+     "H": -14,
+     "solAltura": -14,
+     "solAzimute": 282,
+     "hora": "18:59",
+     "S10": {
+      "0": [
+       1995,
+       966.3,
+       592.7,
+       456.5,
+       426
+      ],
+      "45": [
+       895.9,
+       616,
+       490.8,
+       437.4,
+       426
+      ],
+      "90": [
+       594.5,
+       537.1,
+       449.9,
+       424.1,
+       426
+      ],
+      "135": [
+       481.2,
+       528.4,
+       454.2,
+       427.9,
+       426
+      ],
+      "180": [
+       478.4,
+       555.8,
+       474.2,
+       436.1,
+       426
+      ],
+      "22.5": [
+       1215.9,
+       759.2,
+       547.9,
+       452.6,
+       426
+      ]
+     }
+    },
+    {
+     "H": -15,
+     "solAltura": -15,
+     "solAzimute": 281.8,
+     "hora": "19:03",
+     "S10": {
+      "0": [
+       1386.5,
+       781.8,
+       488.2,
+       372.8,
+       348.6
+      ],
+      "45": [
+       538.5,
+       482,
+       394.8,
+       356.2,
+       348.6
+      ],
+      "90": [
+       406.6,
+       413.4,
+       356,
+       343.4,
+       348.6
+      ],
+      "135": [
+       339.5,
+       401,
+       360.3,
+       346.9,
+       348.6
+      ],
+      "180": [
+       348.7,
+       432.9,
+       380.1,
+       355.1,
+       348.6
+      ],
+      "22.5": [
+       755.2,
+       601.8,
+       448.4,
+       369.2,
+       348.6
+      ]
+     }
+    },
+    {
+     "H": -18,
+     "solAltura": -18,
+     "solAzimute": 281.2,
+     "hora": "19:16",
+     "S10": {
+      "0": [
+       866.8,
+       567.2,
+       371.1,
+       283.8,
+       274.6
+      ],
+      "45": [
+       304.3,
+       335.7,
+       295.4,
+       276.4,
+       274.6
+      ],
+      "90": [
+       252.8,
+       297.4,
+       265.5,
+       266.7,
+       274.6
+      ],
+      "135": [
+       260.5,
+       308.9,
+       279,
+       273.5,
+       274.6
+      ],
+      "180": [
+       286.3,
+       344.9,
+       305.1,
+       282.8,
+       274.6
+      ],
+      "22.5": [
+       436.4,
+       430.7,
+       336.5,
+       282.1,
+       274.6
+      ]
+     }
+    }
+   ]
+  },
+  "ar limpo, sem Via Láctea": {
+   "elevacoes": [
+    10,
+    30,
+    50,
+    70,
+    90
+   ],
+   "azimutes": [
+    0,
+    22.5,
+    45,
+    90,
+    135,
+    180
+   ],
+   "linhas": [
+    {
+     "H": -6,
+     "solAltura": -6,
+     "solAzimute": 283.7,
+     "hora": "18:25",
+     "S10": {
+      "0": [
+       12356637.1,
+       2533454.2,
+       1107484.4,
+       690820.1,
+       562248.6
+      ],
+      "45": [
+       6524580.4,
+       1775218.9,
+       934946.2,
+       652815.1,
+       562248.6
+      ],
+      "90": [
+       1700227.8,
+       967925.4,
+       700181.3,
+       587343.6,
+       562248.6
+      ],
+      "135": [
+       798261.1,
+       703648.7,
+       624095,
+       558106,
+       562248.6
+      ],
+      "180": [
+       723886.8,
+       614220.2,
+       596677.4,
+       555382,
+       562248.6
+      ],
+      "22.5": [
+       10638036.9,
+       2294974.9,
+       1059414.2,
+       683861.1,
+       562248.6
+      ]
+     }
+    },
+    {
+     "H": -9,
+     "solAltura": -9,
+     "solAzimute": 283.1,
+     "hora": "18:38",
+     "S10": {
+      "0": [
+       621369.5,
+       49935.7,
+       25079.6,
+       19265.4,
+       17712.3
+      ],
+      "45": [
+       209714.7,
+       38264.8,
+       23753.4,
+       18976.2,
+       17712.3
+      ],
+      "90": [
+       59757.2,
+       30981.9,
+       22089,
+       18377.5,
+       17712.3
+      ],
+      "135": [
+       46766.5,
+       28371.3,
+       21392.4,
+       18114.4,
+       17712.3
+      ],
+      "180": [
+       42392.3,
+       27646,
+       20996.8,
+       18158.5,
+       17712.3
+      ],
+      "22.5": [
+       456049.1,
+       46312.7,
+       24360.9,
+       19222,
+       17712.3
+      ]
+     }
+    },
+    {
+     "H": -12,
+     "solAltura": -12,
+     "solAzimute": 282.4,
+     "hora": "18:50",
+     "S10": {
+      "0": [
+       11608.9,
+       3113,
+       1799.5,
+       1376.3,
+       1271.7
+      ],
+      "45": [
+       5837.7,
+       2408.4,
+       1608.5,
+       1334.6,
+       1271.7
+      ],
+      "90": [
+       3460.2,
+       2050.7,
+       1507.4,
+       1304.9,
+       1271.7
+      ],
+      "135": [
+       2821.4,
+       1921.6,
+       1472.1,
+       1304.3,
+       1271.7
+      ],
+      "180": [
+       2602.6,
+       1928.6,
+       1499.1,
+       1310.6,
+       1271.7
+      ],
+      "22.5": [
+       8184.3,
+       2744.2,
+       1718.6,
+       1368.9,
+       1271.7
+      ]
+     }
+    },
+    {
+     "H": -14,
+     "solAltura": -14,
+     "solAzimute": 282,
+     "hora": "18:59",
+     "S10": {
+      "0": [
+       3031.2,
+       1129.7,
+       652,
+       493.1,
+       458
+      ],
+      "45": [
+       1353.9,
+       711.7,
+       537.6,
+       469.7,
+       458
+      ],
+      "90": [
+       889.9,
+       623.4,
+       493,
+       456.9,
+       458
+      ],
+      "135": [
+       748.7,
+       612.9,
+       498.4,
+       461.7,
+       458
+      ],
+      "180": [
+       735,
+       644.9,
+       524.1,
+       471.1,
+       458
+      ],
+      "22.5": [
+       1824.4,
+       876.5,
+       600.7,
+       489,
+       458
+      ]
+     }
+    },
+    {
+     "H": -15,
+     "solAltura": -15,
+     "solAzimute": 281.8,
+     "hora": "19:03",
+     "S10": {
+      "0": [
+       2176.6,
+       918.6,
+       539.4,
+       404.6,
+       376.8
+      ],
+      "45": [
+       824.3,
+       560,
+       434.6,
+       384.4,
+       376.8
+      ],
+      "90": [
+       635.7,
+       482.9,
+       392.4,
+       371.9,
+       376.8
+      ],
+      "135": [
+       528.1,
+       472,
+       397.7,
+       376.4,
+       376.8
+      ],
+      "180": [
+       537.5,
+       505.6,
+       422.6,
+       385.8,
+       376.8
+      ],
+      "22.5": [
+       1150,
+       698.6,
+       493.9,
+       400.9,
+       376.8
+      ]
+     }
+    },
+    {
+     "H": -18,
+     "solAltura": -18,
+     "solAzimute": 281.2,
+     "hora": "19:16",
+     "S10": {
+      "0": [
+       1354.6,
+       669,
+       409.3,
+       309.3,
+       297.9
+      ],
+      "45": [
+       461.9,
+       392.5,
+       325.2,
+       299.4,
+       297.9
+      ],
+      "90": [
+       400.8,
+       347.6,
+       294.5,
+       290,
+       297.9
+      ],
+      "135": [
+       408.9,
+       363.2,
+       309.4,
+       297.8,
+       297.9
+      ],
+      "180": [
+       444.1,
+       404.5,
+       339,
+       308.3,
+       297.9
+      ],
+      "22.5": [
+       670.8,
+       504.9,
+       372.6,
+       307.3,
+       297.9
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "comparacao": [
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -2.81,
+   "sacramento_peak": -3.76,
+   "maryland": -2.67
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.18,
+   "sacramento_peak": -3.0,
+   "maryland": -1.91
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.98,
+   "sacramento_peak": -1.4,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.42,
+   "sacramento_peak": -1.26,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.34,
+   "sacramento_peak": -1.23,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -1.44,
+   "sacramento_peak": -2.28,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -1.1,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.53,
+   "sacramento_peak": -0.89,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.25,
+   "sacramento_peak": -0.78,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.13,
+   "sacramento_peak": -0.73,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.65,
+   "sacramento_peak": -1.09,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.49,
+   "sacramento_peak": -0.8,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.65,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.11,
+   "sacramento_peak": -0.56,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.5,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.44,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.14,
+   "sacramento_peak": -0.37,
+   "maryland": -0.04
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": 0.0,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -3.3,
+   "sacramento_peak": -4.01,
+   "maryland": -3.25
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.18,
+   "sacramento_peak": -3.25,
+   "maryland": -2.5
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.03,
+   "sacramento_peak": -1.97,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.84,
+   "sacramento_peak": -1.67,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.75,
+   "sacramento_peak": -1.51,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.97,
+   "sacramento_peak": -2.18,
+   "maryland": -1.7
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.73,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.54,
+   "sacramento_peak": -1.06,
+   "maryland": -0.89
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.46,
+   "sacramento_peak": -1.06,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.43,
+   "sacramento_peak": -0.95,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.33,
+   "sacramento_peak": -0.95,
+   "maryland": -1.06
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.28,
+   "sacramento_peak": -0.95,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.75,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.6,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.51,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.08,
+   "sacramento_peak": -0.42,
+   "maryland": -0.26
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.31,
+   "maryland": -0.07
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.31,
+   "maryland": 0.07
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.2,
+   "maryland": 0.16
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.2,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -1.92,
+   "sacramento_peak": -3.08,
+   "maryland": -2.74
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -1.23,
+   "sacramento_peak": -2.41,
+   "maryland": -1.88
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.71,
+   "sacramento_peak": -1.49,
+   "maryland": -1.16
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.5,
+   "sacramento_peak": -1.2,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.4,
+   "sacramento_peak": -1.49,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.82,
+   "sacramento_peak": -1.59,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.56,
+   "sacramento_peak": -1.05,
+   "maryland": -1.22
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.42,
+   "sacramento_peak": -0.74,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.38,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.35,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.3,
+   "sacramento_peak": -0.66,
+   "maryland": -0.71
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.2,
+   "sacramento_peak": -0.58,
+   "maryland": -0.5
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.2,
+   "sacramento_peak": -0.24,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.25,
+   "sacramento_peak": -0.18,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.05,
+   "sacramento_peak": -0.3,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.18,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.06,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.12,
+   "sacramento_peak": 0.09,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.14,
+   "sacramento_peak": 0.09,
+   "maryland": 0.09
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -1.26,
+   "sacramento_peak": -1.75,
+   "maryland": -1.8
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -0.27,
+   "sacramento_peak": -1.31,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": 0.0,
+   "sacramento_peak": -0.88,
+   "maryland": -0.61
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": 0.17,
+   "sacramento_peak": -0.99,
+   "maryland": -0.35
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": 0.2,
+   "sacramento_peak": -1.19,
+   "maryland": -0.33
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.66,
+   "sacramento_peak": -0.93,
+   "maryland": -1.1
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.75,
+   "maryland": -0.97
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.14,
+   "sacramento_peak": -0.61,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.64,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.13,
+   "sacramento_peak": -0.81,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.54,
+   "maryland": -0.48
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.01,
+   "sacramento_peak": -0.51,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.17,
+   "sacramento_peak": -0.4,
+   "maryland": -0.28
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.17,
+   "sacramento_peak": -0.37,
+   "maryland": -0.13
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.44,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": 0.04,
+   "sacramento_peak": -0.24,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": 0.05,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.01,
+   "sacramento_peak": -0.24,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.43,
+   "sacramento_peak": -0.1,
+   "maryland": -0.08
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.44,
+   "sacramento_peak": -0.15,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -3.35,
+   "sacramento_peak": -3.76,
+   "maryland": -2.67
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.66,
+   "sacramento_peak": -3.0,
+   "maryland": -1.91
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.2,
+   "sacramento_peak": -1.4,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.38,
+   "sacramento_peak": -1.26,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.27,
+   "sacramento_peak": -1.23,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -1.63,
+   "sacramento_peak": -2.28,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -1.25,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.59,
+   "sacramento_peak": -0.89,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.78,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.1,
+   "sacramento_peak": -0.73,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.74,
+   "sacramento_peak": -1.09,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.55,
+   "sacramento_peak": -0.8,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.65,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.11,
+   "sacramento_peak": -0.56,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.5,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.44,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.16,
+   "sacramento_peak": -0.37,
+   "maryland": -0.04
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.05,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -3.86,
+   "sacramento_peak": -4.01,
+   "maryland": -3.25
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.68,
+   "sacramento_peak": -3.25,
+   "maryland": -2.5
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.32,
+   "sacramento_peak": -1.97,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -1.05,
+   "sacramento_peak": -1.67,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.94,
+   "sacramento_peak": -1.51,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -1.12,
+   "sacramento_peak": -2.18,
+   "maryland": -1.7
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.83,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.61,
+   "sacramento_peak": -1.06,
+   "maryland": -0.89
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.51,
+   "sacramento_peak": -1.06,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.48,
+   "sacramento_peak": -0.95,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.37,
+   "sacramento_peak": -0.95,
+   "maryland": -1.06
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.32,
+   "sacramento_peak": -0.95,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.75,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.21,
+   "sacramento_peak": -0.6,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.21,
+   "sacramento_peak": -0.51,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.09,
+   "sacramento_peak": -0.42,
+   "maryland": -0.26
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.31,
+   "maryland": -0.07
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.31,
+   "maryland": 0.07
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.2,
+   "maryland": 0.16
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.2,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -2.33,
+   "sacramento_peak": -3.08,
+   "maryland": -2.74
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -1.59,
+   "sacramento_peak": -2.41,
+   "maryland": -1.88
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.03,
+   "sacramento_peak": -1.49,
+   "maryland": -1.16
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.81,
+   "sacramento_peak": -1.2,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.72,
+   "sacramento_peak": -1.49,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.91,
+   "sacramento_peak": -1.59,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.64,
+   "sacramento_peak": -1.05,
+   "maryland": -1.22
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.5,
+   "sacramento_peak": -0.74,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.45,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.42,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.32,
+   "sacramento_peak": -0.66,
+   "maryland": -0.71
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.58,
+   "maryland": -0.5
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.24,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.21,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.28,
+   "sacramento_peak": -0.18,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.05,
+   "sacramento_peak": -0.3,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.18,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.06,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.13,
+   "sacramento_peak": 0.09,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.15,
+   "sacramento_peak": 0.09,
+   "maryland": 0.09
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -1.67,
+   "sacramento_peak": -1.75,
+   "maryland": -1.8
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -0.65,
+   "sacramento_peak": -1.31,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.4,
+   "sacramento_peak": -0.88,
+   "maryland": -0.61
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.99,
+   "maryland": -0.35
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.19,
+   "sacramento_peak": -1.19,
+   "maryland": -0.33
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.75,
+   "sacramento_peak": -0.93,
+   "maryland": -1.1
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.27,
+   "sacramento_peak": -0.75,
+   "maryland": -0.97
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.61,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.28,
+   "sacramento_peak": -0.64,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.21,
+   "sacramento_peak": -0.81,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.21,
+   "sacramento_peak": -0.54,
+   "maryland": -0.48
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.51,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.4,
+   "maryland": -0.28
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.37,
+   "maryland": -0.13
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.27,
+   "sacramento_peak": -0.44,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": 0.03,
+   "sacramento_peak": -0.24,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": 0.05,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.01,
+   "sacramento_peak": -0.24,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.43,
+   "sacramento_peak": -0.1,
+   "maryland": -0.08
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.45,
+   "sacramento_peak": -0.15,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -2.81,
+   "sacramento_peak": -3.76,
+   "maryland": -2.67
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.18,
+   "sacramento_peak": -3.0,
+   "maryland": -1.91
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.98,
+   "sacramento_peak": -1.4,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.42,
+   "sacramento_peak": -1.26,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.34,
+   "sacramento_peak": -1.23,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -1.44,
+   "sacramento_peak": -2.28,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -1.1,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.53,
+   "sacramento_peak": -0.89,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.25,
+   "sacramento_peak": -0.78,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.13,
+   "sacramento_peak": -0.73,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.65,
+   "sacramento_peak": -1.09,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.49,
+   "sacramento_peak": -0.8,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.65,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.11,
+   "sacramento_peak": -0.56,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.5,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.44,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.14,
+   "sacramento_peak": -0.37,
+   "maryland": -0.04
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": 0.0,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -3.3,
+   "sacramento_peak": -4.01,
+   "maryland": -3.25
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.18,
+   "sacramento_peak": -3.25,
+   "maryland": -2.5
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.04,
+   "sacramento_peak": -1.97,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.84,
+   "sacramento_peak": -1.67,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.75,
+   "sacramento_peak": -1.51,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.98,
+   "sacramento_peak": -2.18,
+   "maryland": -1.7
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.73,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.54,
+   "sacramento_peak": -1.06,
+   "maryland": -0.89
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.46,
+   "sacramento_peak": -1.06,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.43,
+   "sacramento_peak": -0.95,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.33,
+   "sacramento_peak": -0.95,
+   "maryland": -1.06
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.29,
+   "sacramento_peak": -0.95,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.75,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.6,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.17,
+   "sacramento_peak": -0.51,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.08,
+   "sacramento_peak": -0.42,
+   "maryland": -0.26
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.31,
+   "maryland": -0.07
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.31,
+   "maryland": 0.07
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.02,
+   "sacramento_peak": -0.2,
+   "maryland": 0.16
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.2,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -1.99,
+   "sacramento_peak": -3.08,
+   "maryland": -2.74
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -1.3,
+   "sacramento_peak": -2.41,
+   "maryland": -1.88
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.76,
+   "sacramento_peak": -1.49,
+   "maryland": -1.16
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.55,
+   "sacramento_peak": -1.2,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.46,
+   "sacramento_peak": -1.49,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.88,
+   "sacramento_peak": -1.59,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.61,
+   "sacramento_peak": -1.05,
+   "maryland": -1.22
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.45,
+   "sacramento_peak": -0.74,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.38,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.38,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.35,
+   "sacramento_peak": -0.66,
+   "maryland": -0.71
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.23,
+   "sacramento_peak": -0.58,
+   "maryland": -0.5
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.16,
+   "sacramento_peak": -0.24,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.14,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.15,
+   "sacramento_peak": -0.18,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.08,
+   "sacramento_peak": -0.3,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.05,
+   "sacramento_peak": -0.18,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.06,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.02,
+   "sacramento_peak": 0.09,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": 0.09,
+   "maryland": 0.09
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -1.5,
+   "sacramento_peak": -1.75,
+   "maryland": -1.8
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -0.47,
+   "sacramento_peak": -1.31,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.17,
+   "sacramento_peak": -0.88,
+   "maryland": -0.61
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": 0.03,
+   "sacramento_peak": -0.99,
+   "maryland": -0.35
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.0,
+   "sacramento_peak": -1.19,
+   "maryland": -0.33
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.88,
+   "sacramento_peak": -0.93,
+   "maryland": -1.1
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.35,
+   "sacramento_peak": -0.75,
+   "maryland": -0.97
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.19,
+   "sacramento_peak": -0.61,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.15,
+   "sacramento_peak": -0.64,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.81,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.37,
+   "sacramento_peak": -0.54,
+   "maryland": -0.48
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.14,
+   "sacramento_peak": -0.51,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.02,
+   "sacramento_peak": -0.4,
+   "maryland": -0.28
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.37,
+   "maryland": -0.13
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.09,
+   "sacramento_peak": -0.44,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.24,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.02,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": 0.02,
+   "sacramento_peak": -0.24,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.1,
+   "maryland": -0.08
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.02,
+   "sacramento_peak": -0.15,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -3.35,
+   "sacramento_peak": -3.76,
+   "maryland": -2.67
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.66,
+   "sacramento_peak": -3.0,
+   "maryland": -1.91
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.2,
+   "sacramento_peak": -1.4,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.38,
+   "sacramento_peak": -1.26,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.27,
+   "sacramento_peak": -1.23,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -1.63,
+   "sacramento_peak": -2.28,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -1.25,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.59,
+   "sacramento_peak": -0.89,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.78,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.1,
+   "sacramento_peak": -0.73,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.74,
+   "sacramento_peak": -1.09,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.55,
+   "sacramento_peak": -0.8,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.65,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.11,
+   "sacramento_peak": -0.56,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.06,
+   "sacramento_peak": -0.5,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.22,
+   "sacramento_peak": -0.44,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.16,
+   "sacramento_peak": -0.37,
+   "maryland": -0.04
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.05,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.14,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -3.86,
+   "sacramento_peak": -4.01,
+   "maryland": -3.25
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -2.68,
+   "sacramento_peak": -3.25,
+   "maryland": -2.5
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.32,
+   "sacramento_peak": -1.97,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -1.05,
+   "sacramento_peak": -1.67,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.95,
+   "sacramento_peak": -1.51,
+   "maryland": -0.75
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -1.13,
+   "sacramento_peak": -2.18,
+   "maryland": -1.7
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.84,
+   "sacramento_peak": -1.64,
+   "maryland": -1.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.61,
+   "sacramento_peak": -1.06,
+   "maryland": -0.89
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.51,
+   "sacramento_peak": -1.06,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.48,
+   "sacramento_peak": -0.95,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.38,
+   "sacramento_peak": -0.95,
+   "maryland": -1.06
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.32,
+   "sacramento_peak": -0.95,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.75,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.2,
+   "sacramento_peak": -0.6,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.18,
+   "sacramento_peak": -0.51,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.09,
+   "sacramento_peak": -0.42,
+   "maryland": -0.26
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.07,
+   "sacramento_peak": -0.31,
+   "maryland": -0.07
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.31,
+   "maryland": 0.07
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.02,
+   "sacramento_peak": -0.2,
+   "maryland": 0.16
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.2,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -2.4,
+   "sacramento_peak": -3.08,
+   "maryland": -2.74
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -1.65,
+   "sacramento_peak": -2.41,
+   "maryland": -1.88
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -1.09,
+   "sacramento_peak": -1.49,
+   "maryland": -1.16
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.87,
+   "sacramento_peak": -1.2,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.78,
+   "sacramento_peak": -1.49,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.97,
+   "sacramento_peak": -1.59,
+   "maryland": -1.75
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.69,
+   "sacramento_peak": -1.05,
+   "maryland": -1.22
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.52,
+   "sacramento_peak": -0.74,
+   "maryland": -0.8
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.45,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.45,
+   "sacramento_peak": -0.66,
+   "maryland": -0.55
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.38,
+   "sacramento_peak": -0.66,
+   "maryland": -0.71
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.26,
+   "sacramento_peak": -0.58,
+   "maryland": -0.5
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.18,
+   "sacramento_peak": -0.24,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.16,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.18,
+   "sacramento_peak": -0.18,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.09,
+   "sacramento_peak": -0.3,
+   "maryland": -0.31
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.05,
+   "sacramento_peak": -0.18,
+   "maryland": -0.17
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.06,
+   "maryland": 0.0
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": -0.03,
+   "sacramento_peak": 0.09,
+   "maryland": 0.2
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": 0.09,
+   "maryland": 0.09
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 0,
+   "simulacao": -1.9,
+   "sacramento_peak": -1.75,
+   "maryland": -1.8
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 45,
+   "simulacao": -0.85,
+   "sacramento_peak": -1.31,
+   "maryland": -1.19
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 90,
+   "simulacao": -0.57,
+   "sacramento_peak": -0.88,
+   "maryland": -0.61
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 135,
+   "simulacao": -0.37,
+   "sacramento_peak": -0.99,
+   "maryland": -0.35
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 10,
+   "azimute": 180,
+   "simulacao": -0.39,
+   "sacramento_peak": -1.19,
+   "maryland": -0.33
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 0,
+   "simulacao": -0.97,
+   "sacramento_peak": -0.93,
+   "maryland": -1.1
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 45,
+   "simulacao": -0.43,
+   "sacramento_peak": -0.75,
+   "maryland": -0.97
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 90,
+   "simulacao": -0.27,
+   "sacramento_peak": -0.61,
+   "maryland": -0.68
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 135,
+   "simulacao": -0.24,
+   "sacramento_peak": -0.64,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 30,
+   "azimute": 180,
+   "simulacao": -0.32,
+   "sacramento_peak": -0.81,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 0,
+   "simulacao": -0.39,
+   "sacramento_peak": -0.54,
+   "maryland": -0.48
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 45,
+   "simulacao": -0.15,
+   "sacramento_peak": -0.51,
+   "maryland": -0.44
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 90,
+   "simulacao": -0.04,
+   "sacramento_peak": -0.4,
+   "maryland": -0.28
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 135,
+   "simulacao": -0.06,
+   "sacramento_peak": -0.37,
+   "maryland": -0.13
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 50,
+   "azimute": 180,
+   "simulacao": -0.12,
+   "sacramento_peak": -0.44,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 0,
+   "simulacao": -0.08,
+   "sacramento_peak": -0.24,
+   "maryland": -0.38
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 45,
+   "simulacao": -0.02,
+   "sacramento_peak": -0.24,
+   "maryland": -0.24
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 90,
+   "simulacao": 0.01,
+   "sacramento_peak": -0.24,
+   "maryland": -0.15
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 135,
+   "simulacao": 0.0,
+   "sacramento_peak": -0.1,
+   "maryland": -0.08
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "elevacao": 70,
+   "azimute": 180,
+   "simulacao": -0.03,
+   "sacramento_peak": -0.15,
+   "maryland": 0.0
+  }
+ ],
+ "resumo": [
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.61,
+   "rms": 0.64,
+   "maior": 0.89
+  },
+  {
+   "ar": "ar típico",
+   "H": -6,
+   "local": "Maryland (30 m)",
+   "media": -0.16,
+   "rms": 0.25,
+   "maior": -0.54
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.69,
+   "rms": 0.71,
+   "maior": 0.94
+  },
+  {
+   "ar": "ar típico",
+   "H": -9,
+   "local": "Maryland (30 m)",
+   "media": 0.1,
+   "rms": 0.17,
+   "maior": 0.35
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.58,
+   "rms": 0.65,
+   "maior": 1.09
+  },
+  {
+   "ar": "ar típico",
+   "H": -12,
+   "local": "Maryland (30 m)",
+   "media": 0.32,
+   "rms": 0.33,
+   "maior": 0.45
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.84,
+   "rms": 0.91,
+   "maior": 1.39
+  },
+  {
+   "ar": "ar típico",
+   "H": -15,
+   "local": "Maryland (30 m)",
+   "media": 0.39,
+   "rms": 0.45,
+   "maior": 0.61
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.58,
+   "rms": 0.65,
+   "maior": 0.96
+  },
+  {
+   "ar": "ar limpo",
+   "H": -6,
+   "local": "Maryland (30 m)",
+   "media": -0.18,
+   "rms": 0.33,
+   "maior": -0.76
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.55,
+   "rms": 0.56,
+   "maior": 0.65
+  },
+  {
+   "ar": "ar limpo",
+   "H": -9,
+   "local": "Maryland (30 m)",
+   "media": -0.04,
+   "rms": 0.19,
+   "maior": -0.3
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.39,
+   "rms": 0.43,
+   "maior": 0.77
+  },
+  {
+   "ar": "ar limpo",
+   "H": -12,
+   "local": "Maryland (30 m)",
+   "media": 0.12,
+   "rms": 0.15,
+   "maior": 0.3
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.6,
+   "rms": 0.64,
+   "maior": 1.0
+  },
+  {
+   "ar": "ar limpo",
+   "H": -15,
+   "local": "Maryland (30 m)",
+   "media": 0.15,
+   "rms": 0.22,
+   "maior": 0.46
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.61,
+   "rms": 0.64,
+   "maior": 0.89
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -6,
+   "local": "Maryland (30 m)",
+   "media": -0.16,
+   "rms": 0.25,
+   "maior": -0.54
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.69,
+   "rms": 0.71,
+   "maior": 0.93
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -9,
+   "local": "Maryland (30 m)",
+   "media": 0.1,
+   "rms": 0.17,
+   "maior": 0.35
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.54,
+   "rms": 0.61,
+   "maior": 1.03
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -12,
+   "local": "Maryland (30 m)",
+   "media": 0.28,
+   "rms": 0.29,
+   "maior": 0.4
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.73,
+   "rms": 0.79,
+   "maior": 1.19
+  },
+  {
+   "ar": "ar típico, sem Via Láctea",
+   "H": -15,
+   "local": "Maryland (30 m)",
+   "media": 0.29,
+   "rms": 0.34,
+   "maior": 0.49
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.58,
+   "rms": 0.65,
+   "maior": 0.96
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -6,
+   "local": "Maryland (30 m)",
+   "media": -0.18,
+   "rms": 0.33,
+   "maior": -0.76
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.55,
+   "rms": 0.55,
+   "maior": 0.65
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -9,
+   "local": "Maryland (30 m)",
+   "media": -0.04,
+   "rms": 0.2,
+   "maior": -0.3
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.35,
+   "rms": 0.39,
+   "maior": 0.71
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -12,
+   "local": "Maryland (30 m)",
+   "media": 0.08,
+   "rms": 0.13,
+   "maior": 0.28
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "local": "Sacramento Peak (2.800 m)",
+   "media": 0.49,
+   "rms": 0.52,
+   "maior": 0.8
+  },
+  {
+   "ar": "ar limpo, sem Via Láctea",
+   "H": -15,
+   "local": "Maryland (30 m)",
+   "media": 0.05,
+   "rms": 0.17,
+   "maior": 0.41
+  }
+ ],
+ "efeito_na_contagem": [
+  {
+   "fundo_mais_claro_mag": 0.0,
+   "visiveis_2040": 20751,
+   "diferenca_pct": 0.0
+  },
+  {
+   "fundo_mais_claro_mag": 0.3,
+   "visiveis_2040": 19629,
+   "diferenca_pct": -5.4
+  },
+  {
+   "fundo_mais_claro_mag": 0.6,
+   "visiveis_2040": 18655,
+   "diferenca_pct": -10.1
+  },
+  {
+   "fundo_mais_claro_mag": 0.8,
+   "visiveis_2040": 17881,
+   "diferenca_pct": -13.8
+  }
+ ]
+}

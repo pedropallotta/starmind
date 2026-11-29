@@ -1,0 +1,103 @@
+{
+ "curvas": [
+  {
+   "fundo": 22,
+   "schaefer": 6.62,
+   "hecht_por_crumey": 7.1
+  },
+  {
+   "fundo": 21.3,
+   "schaefer": 6.28,
+   "hecht_por_crumey": 6.85
+  },
+  {
+   "fundo": 21,
+   "schaefer": 6.12,
+   "hecht_por_crumey": 6.73
+  },
+  {
+   "fundo": 20,
+   "schaefer": 5.49,
+   "hecht_por_crumey": 6.25
+  },
+  {
+   "fundo": 19,
+   "schaefer": 4.77,
+   "hecht_por_crumey": 5.66
+  },
+  {
+   "fundo": 18,
+   "schaefer": 3.97,
+   "hecht_por_crumey": 4.96
+  }
+ ],
+ "cenas": {
+  "2035": {
+   "schaefer": 1773,
+   "hecht_por_crumey": 2536,
+   "diferenca_pct": 43.0
+  },
+  "2038": {
+   "schaefer": 6970,
+   "hecht_por_crumey": 8962,
+   "diferenca_pct": 28.6
+  },
+  "2040": {
+   "schaefer": 20751,
+   "hecht_por_crumey": 26616,
+   "diferenca_pct": 28.3
+  },
+  "2040, amanhecer": {
+   "schaefer": 22543,
+   "hecht_por_crumey": 28689,
+   "diferenca_pct": 27.3
+  }
+ },
+ "estrelas": [
+  {
+   "nome": "18:59 (Sol a -14)",
+   "sol": -14,
+   "satelites": 26616,
+   "estrelasCom": 1903,
+   "estrelasSem": 2345,
+   "estrelasV6": 1227,
+   "catalogoAcima": 4474
+  },
+  {
+   "nome": "19:30",
+   "sol": -21.4,
+   "satelites": 14386,
+   "estrelasCom": 2462,
+   "estrelasSem": 2815,
+   "estrelasV6": 1229,
+   "catalogoAcima": 4472
+  },
+  {
+   "nome": "20:00",
+   "sol": -28.5,
+   "satelites": 6514,
+   "estrelasCom": 2790,
+   "estrelasSem": 2863,
+   "estrelasV6": 1237,
+   "catalogoAcima": 4474
+  },
+  {
+   "nome": "meia-noite",
+   "sol": -88.2,
+   "satelites": 0,
+   "estrelasCom": 2741,
+   "estrelasSem": 2741,
+   "estrelasV6": 1156,
+   "catalogoAcima": 4423
+  },
+  {
+   "nome": "05:32 (Sol a -14)",
+   "sol": -14,
+   "satelites": 28698,
+   "estrelasCom": 1890,
+   "estrelasSem": 2321,
+   "estrelasV6": 1224,
+   "catalogoAcima": 4661
+  }
+ ]
+}

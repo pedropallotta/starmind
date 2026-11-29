@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Pedro Pallotta
+
+The manuscript (artigo/), the figures and images produced by the simulation
+(artigo/en/figuras/, imagens/) and the result files (analise/resultados/) of
+this repository are licensed under the Creative Commons Attribution 4.0
+International Licence.
+
+You are free to share and adapt this material for any purpose, provided that
+you give appropriate credit, provide a link to the licence, and indicate if
+changes were made.
+
+Summary:    https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not covered: third-party material listed in README.md, including the two
+official SpaceX images reproduced in Figure 2 of the Portuguese manuscript
+(CC BY-NC).

@@ -1,0 +1,231 @@
+{
+ "combinacoes": [
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 derivando",
+   "nivel": "desfavorável",
+   "visiveis": {
+    "2035": 411,
+    "2038": 2281,
+    "2040": 6623,
+    "2040, amanhecer": 6724
+   }
+  },
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 derivando",
+   "nivel": "referência",
+   "visiveis": {
+    "2035": 977,
+    "2038": 5711,
+    "2040": 15920,
+    "2040, amanhecer": 22345
+   }
+  },
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 derivando",
+   "nivel": "favorável",
+   "visiveis": {
+    "2035": 3743,
+    "2038": 13098,
+    "2040": 44417,
+    "2040, amanhecer": 51971
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 derivando",
+   "nivel": "desfavorável",
+   "visiveis": {
+    "2035": 443,
+    "2038": 2356,
+    "2040": 7062,
+    "2040, amanhecer": 7456
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 derivando",
+   "nivel": "referência",
+   "visiveis": {
+    "2035": 1773,
+    "2038": 6970,
+    "2040": 20751,
+    "2040, amanhecer": 22543
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 derivando",
+   "nivel": "favorável",
+   "visiveis": {
+    "2035": 4562,
+    "2038": 14356,
+    "2040": 44556,
+    "2040, amanhecer": 48251
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 derivando",
+   "nivel": "desfavorável",
+   "visiveis": {
+    "2035": 834,
+    "2038": 3066,
+    "2040": 9716,
+    "2040, amanhecer": 10833
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 derivando",
+   "nivel": "referência",
+   "visiveis": {
+    "2035": 2175,
+    "2038": 7829,
+    "2040": 25237,
+    "2040, amanhecer": 27095
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 derivando",
+   "nivel": "favorável",
+   "visiveis": {
+    "2035": 4338,
+    "2038": 14540,
+    "2040": 46943,
+    "2040, amanhecer": 47270
+   }
+  },
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "desfavorável",
+   "visiveis": {
+    "2035": 411,
+    "2038": 2280,
+    "2040": 5602,
+    "2040, amanhecer": 5684
+   }
+  },
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "referência",
+   "visiveis": {
+    "2035": 977,
+    "2038": 5707,
+    "2040": 13496,
+    "2040, amanhecer": 22626
+   }
+  },
+  {
+   "planos": "nós exatos",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "favorável",
+   "visiveis": {
+    "2035": 3743,
+    "2038": 21475,
+    "2040": 51522,
+    "2040, amanhecer": 63575
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "desfavorável",
+   "visiveis": {
+    "2035": 443,
+    "2038": 2354,
+    "2040": 6094,
+    "2040, amanhecer": 6956
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "referência",
+   "visiveis": {
+    "2035": 1773,
+    "2038": 8386,
+    "2040": 20239,
+    "2040, amanhecer": 24316
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "favorável",
+   "visiveis": {
+    "2035": 4562,
+    "2038": 24970,
+    "2040": 53336,
+    "2040, amanhecer": 58589
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "desfavorável",
+   "visiveis": {
+    "2035": 834,
+    "2038": 4760,
+    "2040": 10792,
+    "2040, amanhecer": 12551
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "referência",
+   "visiveis": {
+    "2035": 2175,
+    "2038": 12484,
+    "2040": 28612,
+    "2040, amanhecer": 31623
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "camada4": "camada 4 heliossíncrona",
+   "nivel": "favorável",
+   "visiveis": {
+    "2035": 4338,
+    "2038": 24529,
+    "2040": 55292,
+    "2040, amanhecer": 57041
+   }
+  }
+ ],
+ "corpo_cubico": [
+  {
+   "planos": "nós exatos",
+   "visiveis": {
+    "2035": 762,
+    "2038": 4633,
+    "2040": 13441,
+    "2040, amanhecer": 14784
+   }
+  },
+  {
+   "planos": "nós em ±10°",
+   "visiveis": {
+    "2035": 874,
+    "2038": 4871,
+    "2040": 15924,
+    "2040, amanhecer": 15832
+   }
+  },
+  {
+   "planos": "todos às 18:00 ± 45 min",
+   "visiveis": {
+    "2035": 1527,
+    "2038": 6016,
+    "2040": 20263,
+    "2040, amanhecer": 22074
+   }
+  }
+ ]
+}

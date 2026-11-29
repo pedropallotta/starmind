@@ -1,0 +1,47 @@
+[
+ {
+  "nome": "18:59 (Sol a -14)",
+  "sol": -14,
+  "satelites": 20751,
+  "estrelasCom": 848,
+  "estrelasSem": 1136,
+  "estrelasV6": 1227,
+  "catalogoAcima": 4474
+ },
+ {
+  "nome": "19:30",
+  "sol": -21.4,
+  "satelites": 10831,
+  "estrelasCom": 1211,
+  "estrelasSem": 1483,
+  "estrelasV6": 1229,
+  "catalogoAcima": 4472
+ },
+ {
+  "nome": "20:00",
+  "sol": -28.5,
+  "satelites": 4493,
+  "estrelasCom": 1427,
+  "estrelasSem": 1485,
+  "estrelasV6": 1237,
+  "catalogoAcima": 4474
+ },
+ {
+  "nome": "meia-noite",
+  "sol": -88.2,
+  "satelites": 0,
+  "estrelasCom": 1443,
+  "estrelasSem": 1443,
+  "estrelasV6": 1156,
+  "catalogoAcima": 4423
+ },
+ {
+  "nome": "05:32 (Sol a -14)",
+  "sol": -14,
+  "satelites": 22557,
+  "estrelasCom": 862,
+  "estrelasSem": 1158,
+  "estrelasV6": 1224,
+  "catalogoAcima": 4661
+ }
+]

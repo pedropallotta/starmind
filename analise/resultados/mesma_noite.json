@@ -1,0 +1,144 @@
+{
+ "cenas do artigo (lua nova de cada ano)": {
+  "2035": {
+   "acima": 9078,
+   "iluminados": 8204,
+   "acima30": 852,
+   "visiveis": 1773,
+   "maisBrilhante": 0.05
+  },
+  "2038": {
+   "acima": 29234,
+   "iluminados": 25036,
+   "acima30": 2896,
+   "visiveis": 6970,
+   "maisBrilhante": 0.03
+  },
+  "2040": {
+   "acima": 93075,
+   "iluminados": 82589,
+   "acima30": 11768,
+   "visiveis": 20751,
+   "maisBrilhante": 0.06
+  },
+  "2040, amanhecer": {
+   "acima": 93615,
+   "iluminados": 83826,
+   "acima30": 14897,
+   "visiveis": 22543,
+   "maisBrilhante": 0.09
+  }
+ },
+ "cenas do artigo, Lua apagada": {
+  "2035": {
+   "acima": 9078,
+   "iluminados": 8204,
+   "acima30": 852,
+   "visiveis": 1773,
+   "maisBrilhante": 0.05
+  },
+  "2038": {
+   "acima": 29234,
+   "iluminados": 25036,
+   "acima30": 2896,
+   "visiveis": 6970,
+   "maisBrilhante": 0.03
+  },
+  "2040": {
+   "acima": 93075,
+   "iluminados": 82589,
+   "acima30": 11768,
+   "visiveis": 20751,
+   "maisBrilhante": 0.06
+  },
+  "2040, amanhecer": {
+   "acima": 93615,
+   "iluminados": 83826,
+   "acima30": 14897,
+   "visiveis": 22543,
+   "maisBrilhante": 0.09
+  }
+ },
+ "todas em 7 de agosto, Lua apagada": {
+  "2035": {
+   "acima": 9177,
+   "iluminados": 8268,
+   "acima30": 866,
+   "visiveis": 1963,
+   "maisBrilhante": 0.05
+  },
+  "2038": {
+   "acima": 29624,
+   "iluminados": 25239,
+   "acima30": 2887,
+   "visiveis": 7264,
+   "maisBrilhante": 0.03
+  },
+  "2040": {
+   "acima": 93075,
+   "iluminados": 82589,
+   "acima30": 11768,
+   "visiveis": 20751,
+   "maisBrilhante": 0.06
+  },
+  "2040, amanhecer": {
+   "acima": 93615,
+   "iluminados": 83826,
+   "acima30": 14897,
+   "visiveis": 22543,
+   "maisBrilhante": 0.09
+  }
+ },
+ "por camada, cenas do artigo": {
+  "2035": {
+   "camadas_1_3_5": 976,
+   "camada_2": 797,
+   "camada_4": 0,
+   "camada_6": 0
+  },
+  "2038": {
+   "camadas_1_3_5": 5700,
+   "camada_2": 1270,
+   "camada_4": 0,
+   "camada_6": 0
+  },
+  "2040": {
+   "camadas_1_3_5": 13373,
+   "camada_2": 1447,
+   "camada_4": 2485,
+   "camada_6": 3446
+  },
+  "2040, amanhecer": {
+   "camadas_1_3_5": 13220,
+   "camada_2": 1050,
+   "camada_4": 2337,
+   "camada_6": 5936
+  }
+ },
+ "por camada, todas em 7 de agosto, Lua apagada": {
+  "2035": {
+   "camadas_1_3_5": 1010,
+   "camada_2": 953,
+   "camada_4": 0,
+   "camada_6": 0
+  },
+  "2038": {
+   "camadas_1_3_5": 5735,
+   "camada_2": 1529,
+   "camada_4": 0,
+   "camada_6": 0
+  },
+  "2040": {
+   "camadas_1_3_5": 13373,
+   "camada_2": 1447,
+   "camada_4": 2485,
+   "camada_6": 3446
+  },
+  "2040, amanhecer": {
+   "camadas_1_3_5": 13220,
+   "camada_2": 1050,
+   "camada_4": 2337,
+   "camada_6": 5936
+  }
+ }
+}

@@ -1,0 +1,23 @@
+# Vídeos e quadros renderizados não pertencem ao repositório
+*.mp4
+*.mov
+*.webm
+*.mkv
+quadro_*.png
+
+# Ambiente
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivo temporário das variantes do modelo (analise/comum.py)
+_analise_tmp.html
+
+# Intermediários do LaTeX
+artigo/en/*.aux
+artigo/en/*.log
+artigo/en/*.blg
+artigo/en/*.out

@@ -1,0 +1,336 @@
+{
+ "contagens_ar_tipico": {
+  "2026": {
+   "acima": 0,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2027": {
+   "acima": 0,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2035": {
+   "acima": 9078,
+   "iluminados": 8204,
+   "acima30": 852,
+   "visiveis": 1773,
+   "maisBrilhante": 0.05
+  },
+  "2038": {
+   "acima": 29234,
+   "iluminados": 25036,
+   "acima30": 2896,
+   "visiveis": 6970,
+   "maisBrilhante": 0.03
+  },
+  "2040": {
+   "acima": 93075,
+   "iluminados": 82589,
+   "acima30": 11768,
+   "visiveis": 20751,
+   "maisBrilhante": 0.06
+  },
+  "2040, céu inteiro": {
+   "acima": 93066,
+   "iluminados": 82587,
+   "acima30": 11767,
+   "visiveis": 20749,
+   "maisBrilhante": 0.05
+  },
+  "2040, noite acelerada": {
+   "acima": 84841,
+   "iluminados": 68480,
+   "acima30": 7195,
+   "visiveis": 12600,
+   "maisBrilhante": -0.03
+  },
+  "2040, a faixa": {
+   "acima": 73087,
+   "iluminados": 50169,
+   "acima30": 3973,
+   "visiveis": 6613,
+   "maisBrilhante": 1.02
+  },
+  "2040, meia-noite": {
+   "acima": 51261,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2026, amanhecer": {
+   "acima": 0,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2040, amanhecer": {
+   "acima": 93615,
+   "iluminados": 83826,
+   "acima30": 14897,
+   "visiveis": 22543,
+   "maisBrilhante": 0.09
+  },
+  "2040, a noite inteira": {
+   "acima": 51220,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  }
+ },
+ "contagens_ar_limpo": {
+  "2026": {
+   "acima": 0,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2027": {
+   "acima": 0,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2035": {
+   "acima": 9078,
+   "iluminados": 8204,
+   "acima30": 852,
+   "visiveis": 1911,
+   "maisBrilhante": -0.05
+  },
+  "2038": {
+   "acima": 29234,
+   "iluminados": 25036,
+   "acima30": 2896,
+   "visiveis": 7390,
+   "maisBrilhante": -0.06
+  },
+  "2040": {
+   "acima": 93075,
+   "iluminados": 82589,
+   "acima30": 11768,
+   "visiveis": 22235,
+   "maisBrilhante": -0.05
+  },
+  "2040, céu inteiro": {
+   "acima": 93066,
+   "iluminados": 82587,
+   "acima30": 11767,
+   "visiveis": 22249,
+   "maisBrilhante": -0.05
+  },
+  "2040, noite acelerada": {
+   "acima": 84841,
+   "iluminados": 68480,
+   "acima30": 7195,
+   "visiveis": 13742,
+   "maisBrilhante": -0.13
+  },
+  "2040, a faixa": {
+   "acima": 73087,
+   "iluminados": 50169,
+   "acima30": 3973,
+   "visiveis": 7167,
+   "maisBrilhante": 0.94
+  },
+  "2040, meia-noite": {
+   "acima": 51261,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2026, amanhecer": {
+   "acima": 0,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  },
+  "2040, amanhecer": {
+   "acima": 93615,
+   "iluminados": 83826,
+   "acima30": 14897,
+   "visiveis": 24194,
+   "maisBrilhante": 0
+  },
+  "2040, a noite inteira": {
+   "acima": 51220,
+   "iluminados": 0,
+   "acima30": 0,
+   "visiveis": 0,
+   "maisBrilhante": 99
+  }
+ },
+ "fundo_do_ceu_S10": {
+  "direcoes": [
+   "zênite",
+   "30° a leste",
+   "15° a leste"
+  ],
+  "ar_tipico": {
+   "com": [
+    738,
+    1248,
+    1263
+   ],
+   "sem": [
+    560,
+    693,
+    688
+   ]
+  },
+  "ar_limpo": {
+   "com": [
+    705,
+    1094,
+    1278
+   ],
+   "sem": [
+    597,
+    794,
+    896
+   ]
+  }
+ },
+ "faixa_de_transicao_da_sombra": [
+  {
+   "quando": "cena de 2040",
+   "shader_iluminados": 82660,
+   "cpu_iluminados_1pct": 82663,
+   "cpu_verdeAcimaDe50pct": 81417,
+   "cpu_somaLuzVerde": 81440,
+   "cilindro": 81973,
+   "naFaixaDeTransicao": 2033
+  },
+  {
+   "quando": "2 h",
+   "shader_iluminados": 40072,
+   "cpu_iluminados_1pct": 40074,
+   "cpu_verdeAcimaDe50pct": 38701,
+   "cpu_somaLuzVerde": 38726,
+   "cilindro": 39328,
+   "naFaixaDeTransicao": 2291
+  },
+  {
+   "quando": "4,1 h",
+   "shader_iluminados": 66,
+   "cpu_iluminados_1pct": 66,
+   "cpu_verdeAcimaDe50pct": 0,
+   "cpu_somaLuzVerde": 1,
+   "cilindro": 8,
+   "naFaixaDeTransicao": 61
+  }
+ ],
+ "luz_direta_por_elevacao": [
+  {
+   "quando": "2040, anoitecer (Sol a -14°)",
+   "faixas": [
+    {
+     "elevacao": "5-10°",
+     "satelites": 18263,
+     "visiveis": 1118,
+     "ceuNatural_S10": 1342,
+     "satelitesInvisiveis_S10": 54,
+     "todosOsSatelites_S10": 136,
+     "aumentoDoFundo_mag": 0.04
+    },
+    {
+     "elevacao": "10-20°",
+     "satelites": 27187,
+     "visiveis": 6314,
+     "ceuNatural_S10": 1389,
+     "satelitesInvisiveis_S10": 58,
+     "todosOsSatelites_S10": 704,
+     "aumentoDoFundo_mag": 0.04
+    },
+    {
+     "elevacao": "20-30°",
+     "satelites": 11714,
+     "visiveis": 4708,
+     "ceuNatural_S10": 1201,
+     "satelitesInvisiveis_S10": 44,
+     "todosOsSatelites_S10": 1252,
+     "aumentoDoFundo_mag": 0.04
+    },
+    {
+     "elevacao": "30-60°",
+     "satelites": 10417,
+     "visiveis": 7239,
+     "ceuNatural_S10": 988,
+     "satelitesInvisiveis_S10": 13,
+     "todosOsSatelites_S10": 1078,
+     "aumentoDoFundo_mag": 0.01
+    },
+    {
+     "elevacao": "60-90°",
+     "satelites": 1390,
+     "visiveis": 1390,
+     "ceuNatural_S10": 820,
+     "satelitesInvisiveis_S10": 0,
+     "todosOsSatelites_S10": 797,
+     "aumentoDoFundo_mag": 0
+    }
+   ]
+  },
+  {
+   "quando": "2040, 2 h após o pôr do sol",
+   "faixas": [
+    {
+     "elevacao": "5-10°",
+     "satelites": 13946,
+     "visiveis": 22,
+     "ceuNatural_S10": 401,
+     "satelitesInvisiveis_S10": 14,
+     "todosOsSatelites_S10": 14,
+     "aumentoDoFundo_mag": 0.04
+    },
+    {
+     "elevacao": "10-20°",
+     "satelites": 16632,
+     "visiveis": 500,
+     "ceuNatural_S10": 505,
+     "satelitesInvisiveis_S10": 23,
+     "todosOsSatelites_S10": 36,
+     "aumentoDoFundo_mag": 0.05
+    },
+    {
+     "elevacao": "20-30°",
+     "satelites": 6361,
+     "visiveis": 1242,
+     "ceuNatural_S10": 496,
+     "satelitesInvisiveis_S10": 10,
+     "todosOsSatelites_S10": 47,
+     "aumentoDoFundo_mag": 0.02
+    },
+    {
+     "elevacao": "30-60°",
+     "satelites": 5501,
+     "visiveis": 1984,
+     "ceuNatural_S10": 473,
+     "satelitesInvisiveis_S10": 1,
+     "todosOsSatelites_S10": 59,
+     "aumentoDoFundo_mag": 0
+    },
+    {
+     "elevacao": "60-90°",
+     "satelites": 894,
+     "visiveis": 270,
+     "ceuNatural_S10": 565,
+     "satelitesInvisiveis_S10": 0,
+     "todosOsSatelites_S10": 130,
+     "aumentoDoFundo_mag": 0
+    }
+   ]
+  }
+ ]
+}

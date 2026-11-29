@@ -1,0 +1,111 @@
+\section{Complete tables}\label{app:tables}
+
+This appendix gives the complete tables summarised in the main text: the latitude grid of Section~\ref{sec:latitude} (Tables~\ref{tab:grid} and \ref{tab:latmax}) and the sensitivity cases of Section~\ref{sec:sensitivity} (Tables~\ref{tab:sens-const} and \ref{tab:sens-other}).
+
+\begin{apptable}
+\caption{Satellites visible to the naked eye at four latitudes and three times of the year, for an ideal dark site and 1,000,000 satellites in orbit, in the reference scenario. Times are local mean solar time. The peaks are the largest values before and after solar midnight. The last two columns count only the period with the Sun below the horizon.}
+\label{tab:grid}
+\begin{tabular}{llrrrrr}
+\hline
+Latitude & Date & Dusk peak & Dawn peak & Night length & Hours with & Hours with \\
+ & & & & (h) & visible satellites & none \\
+\hline
+0\dg & 10 Jun 2040 & 15,306 (19:00) & 14,596 (05:00) & 11.9 & 5.2 & 6.7 \\
+14\dg~S & 10 Jun 2040 & 25,236 (18:35) & 23,218 (05:25) & 12.8 & 5.0 & 7.8 \\
+30\dg~S & 10 Jun 2040 & 28,103 (18:15) & 29,806 (05:45) & 13.8 & 5.6 & 8.2 \\
+50\dg~S & 10 Jun 2040 & 22,652 (17:35) & 25,426 (06:25) & 15.9 & 7.5 & 8.4 \\
+0\dg & 6 Oct 2040 & 17,769 (18:45) & 13,573 (04:50) & 11.8 & 4.7 & 7.2 \\
+14\dg~S & 6 Oct 2040 & 19,553 (18:50) & 16,570 (04:45) & 11.7 & 4.8 & 6.8 \\
+30\dg~S & 6 Oct 2040 & 16,588 (19:05) & 13,350 (04:30) & 11.5 & 5.6 & 5.9 \\
+50\dg~S & 6 Oct 2040 & 8,283 (19:45) & 4,618 (03:50) & 11.0 & 9.8 & 1.2 \\
+0\dg & 3 Jan 2041 & 14,281 (19:05) & 16,854 (05:05) & 11.9 & 5.2 & 6.7 \\
+14\dg~S & 3 Jan 2041 & 15,685 (19:35) & 15,663 (04:30) & 11.1 & 5.9 & 5.2 \\
+30\dg~S & 3 Jan 2041 & 15,182 (20:15) & 14,920 (04:00) & 10.0 & 7.5 & 2.5 \\
+50\dg~S & 3 Jan 2041 & 4,417 (22:25) & 2,208 (02:10) & 7.8 & 6.3 & 1.4 \\
+\hline
+\end{tabular}
+\end{apptable}
+
+\begin{apptable}
+\caption{Largest number of satellites visible to the naked eye at the same time, and hours of the day with at least one visible satellite, by latitude and time of the year, for an ideal dark site and 1,000,000 satellites in orbit, in the reference scenario. The hours cover the 24 hours of the day, in steps of 5 minutes. The model does not include the aurora.}
+\label{tab:latmax}
+\begin{tabular}{lrrrrrr}
+\hline
+Latitude & \multicolumn{2}{c}{10 Jun 2040} & \multicolumn{2}{c}{6 Oct 2040} & \multicolumn{2}{c}{3 Jan 2041} \\
+ & maximum & hours & maximum & hours & maximum & hours \\
+\hline
+80\dg~N & 0 & 0.0 & 23,112 & 11.4 & 25,857 & 24.0 \\
+66.6\dg~N & 0 & 0.0 & 19,797 & 11.7 & 27,402 & 13.4 \\
+60\dg~N & 140 & 2.1 & 18,170 & 11.7 & 26,525 & 10.2 \\
+50\dg~N & 4,852 & 6.1 & 17,211 & 6.8 & 24,789 & 7.7 \\
+30\dg~N & 15,088 & 7.6 & 19,970 & 5.4 & 29,739 & 5.7 \\
+14\dg~N & 15,502 & 5.8 & 21,327 & 4.8 & 25,741 & 5.1 \\
+0\dg & 15,306 & 5.2 & 17,769 & 4.7 & 16,854 & 5.2 \\
+14\dg~S & 25,236 & 5.0 & 19,553 & 4.8 & 15,685 & 5.9 \\
+30\dg~S & 29,806 & 5.6 & 16,588 & 5.6 & 15,182 & 7.5 \\
+50\dg~S & 25,426 & 7.5 & 8,283 & 9.8 & 4,417 & 6.3 \\
+60\dg~S & 26,427 & 10.0 & 5,693 & 9.1 & 118 & 2.0 \\
+66.6\dg~S & 26,704 & 13.4 & 5,448 & 8.2 & 0 & 0.0 \\
+80\dg~S & 25,219 & 24.0 & 0 & 0.0 & 0 & 0.0 \\
+\hline
+\end{tabular}
+\end{apptable}
+
+\begin{apptable}
+\caption{Sensitivity of the number of visible satellites to the constellation, in the four reference scenes. The division of one sixth per shell exceeds the maximum of shells 1 and 2 in the SpaceX letter and is given only for comparison.}
+\label{tab:sens-const}
+\begin{tabular}{lrrrr}
+\hline
+Constellation & 2035, dusk & 2038, dusk & 2040, dusk & 2040, dawn \\
+\hline
+Reference scenario (two planes, nodes $\pm10\dg$) & 1,773 & 6,970 & 20,751 & 22,543 \\
+Two planes, exact nodes & 977 & 5,711 & 15,920 & 22,345 \\
+Two planes, nodes $\pm2.5\dg$ & 977 & 5,711 & 16,634 & 20,774 \\
+Two planes, nodes $\pm5\dg$ & 1,127 & 5,964 & 18,531 & 20,604 \\
+Two planes, nodes $\pm15\dg$ & 2,456 & 8,120 & 22,743 & 24,352 \\
+Two planes, nodes $\pm20\dg$ & 3,006 & 8,956 & 24,052 & 25,438 \\
+All at 18:00, standard deviation of 15~min & 1,382 & 6,402 & 21,055 & 26,506 \\
+All at 18:00, standard deviation of 30~min & 1,958 & 7,467 & 24,115 & 27,132 \\
+All at 18:00, standard deviation of 45~min & 2,175 & 7,829 & 25,237 & 27,095 \\
+All at 18:00, standard deviation of 60~min & 2,134 & 7,944 & 25,238 & 26,227 \\
+Reference, with Sun-synchronous shell~4 & 1,773 & 8,386 & 20,239 & 24,316 \\
+Exact nodes, with Sun-synchronous shell~4 & 977 & 5,707 & 13,496 & 22,626 \\
+All at 18:00 $\pm$ 45~min, with Sun-synchronous shell~4 & 2,175 & 12,484 & 28,612 & 31,623 \\
+Reference, with shell~4 in whole planes, nodes at 06:00 and 18:00 & 1,773 & 8,335 & 20,161 & 23,938 \\
+Reference, with shell~4 in whole planes, nodes 1~h later & 1,773 & 21,420 & 34,536 & 20,427 \\
+Reference, with shell~4 in whole planes, nodes 2~h later & 1,773 & 9,698 & 21,455 & 20,432 \\
+Reference, with shell~4 in whole planes, nodes 3 to 9~h later & 1,773 & 6,970 & 18,435 & 20,432 \\
+Reference, with shell~4 in whole planes, nodes 10~h later & 1,773 & 6,970 & 18,435 & 22,214 \\
+Reference, with shell~4 in whole planes, nodes 11~h later & 1,773 & 6,969 & 18,434 & 35,607 \\
+Reference, with one sixth of the satellites in each shell & 1,773 & 7,814 & 18,946 & 19,305 \\
+\hline
+\end{tabular}
+\end{apptable}
+
+\begin{apptable}
+\caption{Sensitivity cases for the 2040 dusk scene that are not listed in Table~\ref{tab:sens}. The reference count is 20,751.}
+\label{tab:sens-other}
+\begin{tabular}{lrr}
+\hline
+Changed assumption & Visible satellites & Difference \\
+\hline
+Array transmits 0.5 per cent of the sunlight & 31,363 & $+51\%$ \\
+Array transmits 0.2 per cent of the sunlight & 25,483 & $+23\%$ \\
+Array albedo 0.10 & 20,982 & $+1\%$ \\
+Albedo of the array rear side 0.001 or 0.4 & 20,751 & $0\%$ \\
+Spread of the glass glint of 4\dg & 20,744 & $0\%$ \\
+Radiator albedo 0.2 & 20,696 & $-0.3\%$ \\
+Radiator 3\dg{} off the Sun line & 29,304 & $+41\%$ \\
+Radiator 2\dg{} off the Sun line & 27,275 & $+31\%$ \\
+Per-satellite pointing error, $\sigma=5\dg$ & 27,459 & $+32\%$ \\
+Per-satellite pointing error, $\sigma=2\dg$ & 24,745 & $+19\%$ \\
+Per-satellite pointing error, $\sigma=0.5\dg$ & 22,015 & $+6\%$ \\
+Pointing error of 3\dg{} on the array only, radiator aligned & 20,609 & $-0.7\%$ \\
+Scattered satellite light multiplied by 0.5 & 21,499 & $+4\%$ \\
+Scattered satellite light with single scattering only & 21,310 & $+3\%$ \\
+Scattered satellite light multiplied by 1.5 & 20,103 & $-3\%$ \\
+Background 0.3~mag brighter below 30\dg{} elevation & 19,629 & $-5\%$ \\
+Background 0.8~mag brighter below 30\dg{} elevation & 17,881 & $-14\%$ \\
+\hline
+\end{tabular}
+\end{apptable}
