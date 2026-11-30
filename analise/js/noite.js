@@ -1,5 +1,5 @@
 // Contagem a cada 3 minutos na noite de lua nova de 2040 na Chapada dos Veadeiros,
-// de 1 hora antes do pôr do sol a 1 hora depois do nascer (Figura 9 do artigo).
+// de 1 hora antes do pôr do sol a 1 hora depois do nascer (Figura 8 do artigo).
 (async () => {
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const api = window.OXAPI;

@@ -1,4 +1,4 @@
-"""Grade de latitudes e épocas do ano (Tabela 5 e Figura 12) e contagens por corte de magnitude."""
+"""Grade de latitudes e épocas do ano (Tabela 5 e Figura 11) e contagens por corte de magnitude."""
 from comum import rodar, gravar, ler_html, RESULTADOS
 from variantes import por_magnitude
 
@@ -25,7 +25,7 @@ for e in base["out"]:
     com = sum(1 for r in noite if r[5] > 0) * 5 / 60
     print(f"{e['lat']:>7}  {e['data']}  {p1[5]:>6} ({hs(p1[0])})   {p2[5]:>6} ({hs(p2[0])})   {len(noite) * 5 / 60:5.1f}     {com:5.1f}            {len(noite) * 5 / 60 - com:5.1f}")
 
-# séries da Figura 12: junho e janeiro, quatro latitudes
+# séries da Figura 11: junho e janeiro, quatro latitudes
 col = {}
 for e in base["out"]:
     mes = {"06": "jun", "01": "jan"}.get(e["data"][5:7])

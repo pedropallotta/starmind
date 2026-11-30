@@ -21,3 +21,6 @@ artigo/en/*.aux
 artigo/en/*.log
 artigo/en/*.blg
 artigo/en/*.out
+
+# Página intermediária do PDF em ABNT (artigo/pt/gerar_pdf_abnt.py)
+artigo/pt/_abnt.html

@@ -39,7 +39,7 @@ def salvar(fig, nome):
 
 
 def ceu_no_zenite():
-    """Brilho do céu no zênite: simulação e medições (dados da Figura 6 da versão em português)."""
+    """Brilho do céu no zênite: simulação e medições (dados da Figura 5 da versão em português)."""
     sol = [-6, -9, -10, -12, -13, -14, -15, -16, -18]
     tip = [13.32, 17.06, 18.23, 19.94, 20.37, 20.91, 21.07, 21.19, 21.23]
     limpo = [13.41, 17.15, 18.28, 19.91, 20.32, 20.84, 20.99, 21.11, 21.15]

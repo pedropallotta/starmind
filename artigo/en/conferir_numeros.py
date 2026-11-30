@@ -10,12 +10,17 @@ sys.stdout.reconfigure(encoding="utf-8")
 AQUI = Path(__file__).resolve().parent
 pt = (AQUI.parent / "pt" / "starmind-artigo-pt.md").read_text(encoding="utf-8").replace("\u2212", "-").replace("\\", "")
 numeros_pt = set(re.findall(r"\d+(?:\.\d{3})+(?:,\d+)?|\d+,\d+|\d+", pt))
+# "93 mil" em português pode aparecer como 93,000 em inglês; "2,5 mil", como 2,500
+for inteiro, decimal in re.findall(r"\b(\d+)(?:,(\d+))? mil\b", pt):
+    numeros_pt.add(f"{inteiro}.{(decimal + '000')[:3]}")
 
 faltam = {}
 for f in sorted(AQUI.glob("*.tex")):
     s = re.sub(r"(?<!\\)%.*", "", f.read_text(encoding="utf-8"))
     s = re.sub(r"\\(label|ref|cite[a-z]*|includegraphics(\[[^\]]*\])?|input|begin|end)\{[^}]*\}", " ", s)
     s = re.sub(r"p\{[\d.]+cm\}|\d+(\.\d+)?\\textwidth|\[\d+pt\]|trim=[\d ]+", " ", s)
+    # não são números do trabalho: endereços, código da revisão do repositório e versão de licença
+    s = re.sub(r"\\(url|nolinkurl|texttt)\{[^}]*\}|CC BY(-[A-Z]+)* \d\.\d", " ", s)
     for tok in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+\.\d+|\d+", s):
         if re.fullmatch(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?", tok):
             p = tok.replace(",", "#").replace(".", ",").replace("#", ".")

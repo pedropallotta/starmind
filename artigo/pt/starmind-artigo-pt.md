@@ -6,8 +6,6 @@
 
 Space Orbit
 
-Versão provisória de 29 de novembro de 2026. Manuscrito não submetido a periódico e não revisado por pares. Elaborado com apoio de modelos de inteligência artificial (Seção 2.9). O trabalho não teve financiamento, e o autor declara não haver conflito de interesses.
-
 \* Graduado em Gestão de Tecnologia da Informação e MBA em Gestão Empresarial pela Universidade Cruzeiro do Sul. Cursou as graduações em Geofísica e em Meteorologia na Universidade de São Paulo, sem concluí-las; vem desses estudos a base de física e matemática usada neste artigo. Vínculo: Space Orbit. E-mail: pallottapedro@gmail.com.
 
 ## Resumo
@@ -22,6 +20,8 @@ This work estimates how many of the up to 1,000,000 satellites of the Starmind c
 
 **Keywords:** satellite megaconstellations; night sky brightness; naked-eye visibility; light pollution; numerical simulation.
 
+Versão provisória de 30 de novembro de 2026. Manuscrito não submetido a periódico e não revisado por pares. Elaborado com apoio de modelos de inteligência artificial (Seção 2.8). O trabalho não teve financiamento, e o autor declara não haver conflito de interesses.
+
 ## 1 Introdução
 
 Em 25 de novembro de 2026, a Comissão Federal de Comunicações dos Estados Unidos (FCC) autorizou, em parte e com condições, a constelação Starmind da SpaceX, de até 1.000.000 de satélites, centros de dados em órbita baixa, com prazos para 100.000 satélites em 2035, 500.000 em 2038 e 1.000.000 em 2040; as camadas acima de 600 km dependem da aprovação posterior do plano de descarte (FCC, 2026). Cada satélite AI1 tem 75 m de envergadura, 30 m de altura, um painel solar de 210 kW e um radiador de 160 m² (SpaceX, 2026).
@@ -32,7 +32,7 @@ O efeito das grandes constelações sobre o céu é estudado desde o início da 
 
 Em 2026, pelo menos três trabalhos trataram constelações de centros de dados em órbita, a classe da Starmind. Boley, Lawler e Rein (2026) simularam cerca de 1,2 milhão de satélites da SpaceX, cada um como uma esfera lambertiana com 160 m² de área vezes albedo, e obtiveram cerca de 100 mil satélites mais brilhantes que a magnitude 6 às 18 h, a 30° de latitude, no inverno, contra 1.700 estrelas, contadas com a mesma extinção. Jangid *et al.* (2026) usaram curvas de reflexão medidas, com o painel apontado 20° fora da direção do Sol, para avaliar o efeito de cerca de 1 milhão de satélites sobre o Observatório Vera C. Rubin, e encontraram um aumento do brilho do céu de mais de 1.000% perto do crepúsculo. Hainaut (2026) mostrou que, se esses satélites tivessem magnitude 5 a 550 km de distância, cerca de 2.000 seriam mais brilhantes que V = 7, limite que aquele trabalho toma para o olho nu, uma hora após o pôr do sol, e concluiu que, mesmo com satélites de magnitude 7, a população total deveria ficar abaixo de cerca de 100.000 para limitar as perdas nas observações.
 
-A pergunta sobre quantos satélites seriam visíveis já tem, portanto, respostas publicadas, e elas diferem por um fator de cerca de 50, com modelos de brilho e cortes de magnitude diferentes. Os dois trabalhos que contam satélites visíveis decidem o que é visível por um corte fixo de magnitude; os três descrevem o satélite como uma esfera, como um objeto de magnitude padrão ou como um Starlink ampliado, com curvas de reflexão medidas.
+A pergunta sobre quantos satélites seriam visíveis já tem, portanto, respostas publicadas, e elas diferem por um fator de cerca de 50, com modelos de brilho e cortes de magnitude diferentes. Os dois trabalhos que contam satélites visíveis decidem o que é visível por um corte fixo de magnitude, sem calcular o brilho do fundo do céu em cada direção. Nenhum dos três usa as dimensões e a disposição publicadas do AI1: Boley, Lawler e Rein (2026) descrevem o satélite como uma esfera; Hainaut (2026), como um objeto de magnitude padrão, cujo brilho varia apenas com a distância; e Jangid *et al.* (2026), como um Starlink ampliado, de três superfícies, com curvas de reflexão medidas em laboratório. Os dois trabalhos que calculam o brilho a partir de um modelo do satélite consideram apenas a luz direta do Sol, sem a luz da Terra, e tratam a sombra da Terra como um cilindro, sem penumbra.
 
 Este trabalho faz uma estimativa independente, com três perguntas:
 
@@ -46,13 +46,13 @@ Em relação aos trabalhos citados, ele acrescenta quatro elementos:
 
 a) o limite de visibilidade é calculado em cada direção a partir do brilho do fundo do céu, que inclui o crepúsculo e a luz dos próprios satélites espalhada pela atmosfera;
 
-b) o satélite é descrito pelas superfícies do AI1, com as medidas publicadas e o painel plano apontado para o Sol;
+b) o satélite é descrito pela geometria publicada do AI1, e não por uma forma genérica: o painel e o radiador seguem as medidas e a disposição divulgadas pela SpaceX, e o corpo, medidas presumidas; cada superfície tem lei de reflexão e orientação próprias, e o cálculo inclui a luz da Terra refletida pelo satélite; as refletâncias e o apontamento, que não são publicados, constam como premissas (Apêndice A);
 
 c) a constelação segue os máximos por camada e os planos por subcamada informados pela SpaceX, em três cenários para o horário local dos planos, e a diferença para a estimativa publicada mais próxima é decomposta fator a fator;
 
 d) o observador está num local tropical de céu escuro, no Brasil.
 
-As respostas vêm de uma simulação numérica desenvolvida pelo Space Orbit. Cada etapa é calculada a partir de modelos físicos e de dados publicados; onde não há dado, adota-se uma premissa declarada (Apêndice A), e nenhuma contagem foi ajustada depois de calculada. O mesmo cálculo produz as imagens e as contagens, de modo que umas não podem divergir das outras. Nenhuma medida de redução de brilho dos satélites é considerada. O observador fica na Chapada dos Veadeiros, em Goiás, um dos céus mais escuros do Brasil, em noites de lua nova.
+As respostas vêm de uma simulação numérica desenvolvida para este trabalho. Cada etapa é calculada a partir de modelos físicos e de dados publicados; onde não há dado, adota-se uma premissa declarada (Apêndice A), e nenhuma contagem foi ajustada depois de calculada. O mesmo cálculo produz as imagens e as contagens, de modo que umas não podem divergir das outras. Nenhuma medida de redução de brilho dos satélites é considerada. O observador fica na Chapada dos Veadeiros, em Goiás, um dos céus mais escuros do Brasil, em noites de lua nova.
 
 A Seção 2 descreve o modelo. A Seção 3 compara com medições o brilho do céu simulado e o modelo de brilho dos satélites e testa o cálculo da luz espalhada. A Seção 4 apresenta os resultados, a Seção 5 compara os resultados com a literatura e discute as incertezas e as limitações, e a Seção 6 conclui. O Apêndice A lista as premissas adotadas onde não há dado publicado.
 
@@ -107,7 +107,7 @@ b) nós exatos: os mesmos planos, com o nó ascendente exatamente às 06:00 e à
 
 c) todos às 18:00: um plano por satélite, com o nó ascendente às 18:00 e dispersão gaussiana de 45 minutos de desvio padrão. Esse cenário não tem os dois planos por subcamada da carta e é o mais favorável à visibilidade.
 
-Nas camadas 1, 3 e 5, os nós se distribuem por todas as longitudes. A constelação é gerada por uma semente fixa. Cada satélite recebe altitude, inclinação, plano, posição inicial e data de lançamento próprios, e seus elementos são propagados até o instante de cada cena. As posições do Sol e da Lua vêm de efemérides para a data, a rotação da Terra segue o tempo sideral médio de Greenwich, e as estrelas recebem a precessão de J2000 até a data.
+Nas camadas 1, 3 e 5, os nós se distribuem por todas as longitudes. A constelação é gerada por uma semente fixa. Cada satélite recebe altitude, inclinação, plano, posição inicial e data de lançamento próprios, e seus elementos são propagados até o instante de cada cena. Os satélites não são espaçados regularmente: a altitude, dentro da faixa da camada, e a posição ao longo da órbita são sorteadas, assim como a longitude do nó nas camadas 1, 3 e 5. Numa constelação em operação, as posições em cada plano seriam controladas, mas o espaçamento não é publicado. A contagem depende de quantos satélites há em cada região do céu, e não da posição de cada um: com seis sorteios diferentes, ela varia cerca de 2% com a constelação completa e cerca de 5% com 100.000 satélites (Seção 4.4). As posições do Sol e da Lua vêm de efemérides para a data, a rotação da Terra segue o tempo sideral médio de Greenwich, e as estrelas recebem a precessão de J2000 até a data.
 
 ### 2.2 Geometria e fotometria do satélite
 
@@ -135,7 +135,7 @@ O modelo geométrico adotado segue essa disposição, e as proporções saem das
 
 Fonte: elaborada pelo autor.
 
-Nota: Satélite vizinho a 52 km, visto de outro AI1 em 26 de novembro de 2040, com campo de visão de 0,21°. Em (a), o brilho está em escala linear com correção de gama, normalizado pela superfície mais brilhante: o corpo (albedo 0,3, Sol direto) é cerca de 6 vezes mais brilhante que os painéis (albedo 0,05, Sol direto), e os painéis são 54 vezes mais brilhantes que o radiador (albedo 0,8, apenas luz da Terra). Em (b), as mesmas superfícies aparecem sob iluminação uniforme, que mostra apenas o albedo: radiador claro, corpo intermediário, painéis escuros.
+Nota: Satélite visto a 52 km de distância, em 26 de novembro de 2040, com campo de visão de 0,21°. Em (a), o brilho está em escala linear com correção de gama, normalizado pela superfície mais brilhante: o corpo (albedo 0,3, Sol direto) é cerca de 6 vezes mais brilhante que os painéis (albedo 0,05, Sol direto), e os painéis são 54 vezes mais brilhantes que o radiador (albedo 0,8, apenas luz da Terra). Em (b), as mesmas superfícies aparecem sob iluminação uniforme, que mostra apenas o albedo: radiador claro, corpo intermediário, painéis escuros.
 
 As refletâncias não foram publicadas. O Quadro 1 lista os valores adotados, de materiais equivalentes, e a fonte de luz de cada superfície.
 
@@ -213,13 +213,13 @@ A atmosfera tem três componentes. As moléculas do ar espalham a luz segundo Ra
 
 O transporte da luz usa tabelas pré-calculadas de transmitância e de espalhamento (Bruneton; Neyret, 2008; Bruneton, 2017), com o espalhamento múltiplo de Hillaire (2020) integrado em 576 direções por ponto. O terminador considera a fração exata do disco solar acima do horizonte, e a Lua ilumina o céu com a fase da data. A mesma tabela de transmitância fornece T\_v na Equação 5, de modo que um satélite perto do horizonte fica mais fraco e mais vermelho. O cálculo é feito em três comprimentos de onda (680, 550 e 440 nm). A magnitude V de um satélite e o brilho do fundo do céu vêm da soma das três faixas com os pesos de luminância 0,2126, 0,7152 e 0,0722, referida à irradiância solar em 550 nm, com V = −26,74 para o Sol; para uma superfície cinza, essa normalização difere em 0,05 magnitude da soma ponderada do próprio espectro solar, diferença igual para os satélites e para o fundo.
 
-Além da luz solar espalhada, o fundo do céu recebe as seguintes fontes: o airglow, nas linhas de 557,7 nm (camada a 95 km) e de 630 nm (a 250 km), com 180 S10 no zênite (a unidade S10 equivale a uma estrela de magnitude 10 por grau quadrado) e atenuado pelo ar abaixo das camadas; a luz zodiacal (Levasseur-Regourd; Dumont, 1980) e a luz estelar difusa (Benn; Ellison, 1998); a Via Láctea, por um modelo analítico em coordenadas galácticas, com brilho superficial de 22,3 mag/arcsec² nas bordas da faixa a 20,5 no bojo; as 9.096 estrelas do Yale Bright Star Catalogue (Hoffleit; Warren, 1991), com a cor dada pelo índice B−V; e a poluição luminosa, calculada a partir do mapa noturno Black Marble, da National Aeronautics and Space Administration (NASA), num raio de 400 km, que resulta em 23,3 mag/arcsec² no zênite da Chapada. Nesse cálculo, cada ponto iluminado do mapa contribui para o zênite com o seu brilho dividido pela distância elevada a 2,5, e a escala é fixada por um único ponto de referência, o céu de 17,5 mag/arcsec² adotado para o centro de São Paulo; o brilho artificial cresce do zênite para o horizonte por uma lei empírica. É um modelo simplificado, sem validação própria.
+Além da luz solar espalhada, o fundo do céu recebe as seguintes fontes: o airglow, nas linhas de 557,7 nm (camada a 95 km) e de 630 nm (a 250 km), com 180 S10 no zênite (a unidade S10 equivale a uma estrela de magnitude 10 por grau quadrado) e atenuado pelo ar abaixo das camadas; a luz zodiacal (Levasseur-Regourd; Dumont, 1980) e a luz estelar difusa (Benn; Ellison, 1998); a Via Láctea, por um modelo analítico em coordenadas galácticas, com brilho superficial de 22,3 mag/arcsec² nas bordas da faixa a 20,5 no bojo; as 9.096 estrelas do Yale Bright Star Catalogue (Hoffleit; Warren, 1991), com a cor dada pelo índice B−V; e a poluição luminosa, calculada a partir do mapa noturno Black Marble, da National Aeronautics and Space Administration (NASA), num raio de 400 km, que resulta em 23,3 mag/arcsec² no zênite da Chapada. Nesse cálculo, cada ponto iluminado do mapa contribui para o zênite com o seu brilho dividido pela distância elevada a 2,5, e a escala é fixada por um único ponto de referência, o céu de 17,5 mag/arcsec² adotado para o centro da cidade de São Paulo (SP), Brasil; o brilho artificial cresce do zênite para o horizonte por uma lei empírica. É um modelo simplificado, sem validação própria.
 
 A última fonte é a luz dos próprios satélites espalhada pela atmosfera. A irradiância de todos os satélites, antes da extinção, é somada num mapa do céu de 32 × 32 células, de cerca de 5,6° de lado, e cada célula é tratada como uma fonte no seu centro. Para cada direção do céu, soma-se a luz de cada célula espalhada em direção ao observador, numa atmosfera plana com os mesmos perfis verticais de ar, de aerossol e de ozônio do modelo do céu. São três parcelas: o espalhamento simples pelo ar e o pelo aerossol, com as respectivas funções de fase, e o espalhamento múltiplo, que inclui a luz refletida pelo solo (albedo de 0,30, Quadro 2) e vem da mesma tabela de Hillaire (2020) usada para a luz do Sol e da Lua. As três são tabeladas em função do ângulo zenital da direção e do da fonte. O ângulo de espalhamento tem mínimo de 3°, porque o halo mais próximo de cada satélite pertence à imagem do próprio ponto. O teste do módulo está na Seção 3.3, e o efeito sobre o fundo do céu e sobre as estrelas, na Seção 4.6.
 
 ### 2.5 Superfície e relevo
 
-No solo, o observador está sobre o relevo da Chapada dos Veadeiros, obtido do levantamento Shuttle Radar Topography Mission (SRTM), da NASA, com resolução de 30 m, em dois mapas que cobrem ±12 km e ±96 km em torno dele. Um satélite encoberto pelo relevo não é desenhado nem contado. Na vista de órbita (Seção 2.7), a Terra tem texturas de dia e de noite, nuvens e o reflexo do Sol no oceano, calculado pela distribuição de inclinações da superfície do mar de Cox e Munk (1954).
+No solo, o observador está sobre o relevo da Chapada dos Veadeiros, obtido do levantamento Shuttle Radar Topography Mission (SRTM), da NASA, com resolução de 30 m, em dois mapas que cobrem ±12 km e ±96 km em torno dele. Um satélite encoberto pelo relevo não é desenhado nem contado.
 
 ### 2.6 Modelo do observador e critério de visibilidade
 
@@ -233,21 +233,7 @@ m_{lim} = 7{,}93 - 5 \log_{10}\!\left(10^{\,4{,}316 - S/5} + 1\right) \qquad (6)
 
 O valor de S vem de uma sonda do céu inteiro, calculada sem as estrelas e sem os satélites como pontos, mas com a luz dos satélites espalhada pela atmosfera (Seção 2.4). Um satélite conta como visível quando a magnitude correspondente à iluminância da Equação 5 é menor que m\_lim. Num céu de 21,3 mag/arcsec², como o zênite da Chapada à meia-noite, a Equação 6 dá m\_lim ≈ 6,3. Essa relação descreve o limiar para uma fonte pontual parada; aplicá-la a fontes em movimento, num céu com milhares de fontes brilhantes, é uma aproximação, discutida na Seção 5.3. Crumey (2014) apresenta um modelo mais completo do limiar visual, com o qual a contagem foi repetida (Seção 5.2.4). A contagem é feita pelo mesmo programa que desenha os satélites, com a mesma sombra, a mesma extinção, a mesma luz da Terra e o mesmo relevo.
 
-### 2.7 Vista de órbita
-
-A simulação também mostra o céu a partir de um AI1 a 600 km de altitude, em órbita heliossíncrona com o nó às 18:00, como na Figura 5. Os vizinhos mais próximos são os das camadas de 550 a 585 km, de 15 a 50 km abaixo dele. Ao longo de uma órbita, em 26 de novembro de 2040, o mais próximo fica entre 17 e 53 km (mediana de 37 km). Em 78% do tempo, é um satélite da camada heliossíncrona de 565 a 585 km num plano vizinho ao do AI1, que se move a menos de 100 m/s em relação a ele; no restante, é um satélite de outro plano, que cruza a até 15 km/s. A 52 km, a distância do vizinho da Figura 3, os 75 m de envergadura ocupam cerca de 5′.
-
-A essas distâncias, o satélite deixa de ser um ponto. A simulação troca o ponto pelo modelo geométrico da Figura 3 quando a envergadura ocupa de 3 a 6 vezes o tamanho do ponto, com transição gradual. Cada superfície do modelo recebe, por unidade de área, a mesma luz da Seção 2.2. Com o painel de frente para a câmera, a soma da imagem do modelo fica a menos de 5% do brilho do ponto. Com o painel quase de perfil, o corpo passa a dominar, e o modelo, de corpo cúbico, chega a ter metade do brilho do ponto, de corpo esférico. A vista de órbita não entra nas contagens da Seção 4.
-
-**Figura 5** – Vista a partir de um AI1 a 600 km de altitude, com a constelação completa
-
-&#91;image: Satélites vizinhos vistos do AI1 sobre o lado noturno da Terra\]
-
-Fonte: elaborada pelo autor.
-
-Nota: Cena de 26 de novembro de 2040. A câmera aponta para o lado oposto ao Sol, a 8° do ponto antissolar, 16° acima do horizonte da Terra, com campo de 58°. Cada ponto é um satélite iluminado pelo Sol. O grupo brilhante no centro, com cerca de 6° de raio, está em torno do ponto antissolar: são os satélites cujo painel, apontado exatamente para o Sol, devolve o reflexo do vidro na direção da câmera (Equação 3). A faixa azulada na base é a atmosfera no limbo da Terra.
-
-### 2.8 Cenários simulados e implementação
+### 2.7 Cenários simulados e implementação
 
 O observador está em Alto Paraíso de Goiás, na Chapada dos Veadeiros (14,13° S, 47,51° O), com o terreno a 1.172 m de altitude. As cenas de solo usam a noite de lua nova de agosto ou setembro de cada ano e o instante em que o Sol está 14° abaixo do horizonte, cerca de 56 minutos após o pôr do sol. Nesse instante o céu já está escuro e a maior parte dos satélites acima do horizonte ainda recebe luz do Sol. A quantidade de satélites em órbita é a do marco de cada ano: 0 em 2026, 100.000 em 2035, 500.000 em 2038 e 1.000.000 em 2040. Para 2040 foram simulados ainda a meia-noite solar e o amanhecer, com o Sol 14° abaixo do horizonte antes de nascer.
 
@@ -259,11 +245,11 @@ Para a comparação com a literatura, contaram-se também os satélites mais bri
 
 A simulação é executada na placa de vídeo, em WebGL2, e recalcula a posição e o brilho de até 1.000.000 de satélites a cada quadro. Ela é determinística: a mesma data produz a mesma imagem e a mesma contagem. As imagens deste artigo têm 1920 × 1080 pixels. Nas imagens de solo foram sobrepostos o azimute, a elevação e o campo de visão da câmera, além de uma escala de azimute sobre o horizonte matemático, em graus, com os pontos cardeais.
 
-### 2.9 Uso de inteligência artificial e disponibilidade do código
+### 2.8 Uso de inteligência artificial e disponibilidade do código
 
 O código da simulação, os cálculos, as figuras e a redação deste artigo foram produzidos com modelos de inteligência artificial da Anthropic (Claude Opus 5.5 e Claude Fable 5.2, por meio do Claude Code), sob direção e revisão do autor, que responde integralmente pelo conteúdo. Modelos de inteligência artificial podem cometer erros de cálculo, de programação e de interpretação. Os resultados passaram pelas verificações descritas na Seção 3, mas não por revisão independente nem por revisão por pares, e devem ser lidos como estimativas condicionadas às premissas do Apêndice A.
 
-A simulação é um arquivo HTML único, em WebGL2, que funciona sem conexão, com as texturas, o relevo e o catálogo de estrelas embutidos, e faz parte do repositório de animações do Space Orbit, que não é público; o código, os roteiros de análise e os resultados estão disponíveis mediante solicitação ao autor. Os resultados deste artigo são os da versão 41945ca do repositório, de 29 de novembro de 2026. As contagens do cenário de referência (Tabelas 3 e 4 e Figura 9) podem ser reproduzidas com a própria simulação, nas datas e condições da Seção 2.8. A validação com o Starlink (Tabela 2), a grade de latitudes, a separação por camada, a contagem de estrelas, as contagens por corte de magnitude e os testes de sensibilidade (Tabelas 5 a 16) foram obtidos com variantes da simulação e roteiros de análise que estão na pasta de análises do mesmo repositório, com os resultados da última execução.
+A simulação é um arquivo HTML único, em WebGL2, que funciona sem conexão, com as texturas, o relevo e o catálogo de estrelas embutidos. Ela está, com os roteiros de análise, os resultados e este manuscrito, no repositório do trabalho (https://github.com/pedropallotta/starmind), que ainda não é público e será aberto com a divulgação do artigo; até lá, o material está disponível mediante solicitação ao autor. Os resultados deste artigo são os da revisão 242fa83 desse repositório, de 29 de novembro de 2026. As contagens do cenário de referência (Tabelas 3 e 4 e Figura 8) podem ser reproduzidas com a própria simulação, nas datas e condições da Seção 2.7. A validação com o Starlink (Tabela 2), a grade de latitudes, a separação por camada, a contagem de estrelas, as contagens por corte de magnitude e os testes de sensibilidade (Tabelas 5 a 16) foram obtidos com variantes da simulação e roteiros de análise que estão na pasta de análises do mesmo repositório, com os resultados da última execução.
 
 ## 3 Validação
 
@@ -271,9 +257,9 @@ A validação tem três partes. A Seção 3.1 compara com medições publicadas 
 
 ### 3.1 Brilho do fundo do céu
 
-Como o brilho do fundo do céu define a magnitude limite (Equação 6), ele foi comparado com medições publicadas antes de qualquer contagem. A Figura 6 mostra o brilho do céu no zênite, simulado na Chapada sem Lua e sem satélites, ao lado das medições, do crepúsculo civil à meia-noite. Cada valor simulado é a média de 3 × 3 pixels da sonda de céu inteiro, uma região de 1,4°.
+Como o brilho do fundo do céu define a magnitude limite (Equação 6), ele foi comparado com medições publicadas antes de qualquer contagem. A Figura 5 mostra o brilho do céu no zênite, simulado na Chapada sem Lua e sem satélites, ao lado das medições, do crepúsculo civil à meia-noite. Cada valor simulado é a média de 3 × 3 pixels da sonda de céu inteiro, uma região de 1,4°.
 
-**Figura 6** – Brilho do céu no zênite em função da altura do Sol: simulação e medições
+**Figura 5** – Brilho do céu no zênite em função da altura do Sol: simulação e medições
 
 &#91;embedded content\]
 
@@ -283,15 +269,15 @@ Nota: Brilho na banda V (visual), em mag/arcsec², em função da altura do Sol,
 
 A referência principal são as medições de Paranal, a 2.635 m de altitude. Até −15°, usa-se o polinômio da Tabela 1 de Patat, Ugolnikov e Postylyakov (2006), que tem dispersão de 0,18 magnitude; em −16° e −18°, a mediana dos pontos da Figura 5 do mesmo trabalho; e, para a noite plena, os valores de Patat (2003, 2008). As outras medições são as de Koomen *et al.* (1952), em Maryland e em Sacramento Peak, convertidas de luminância, e as médias anuais de Mauna Kea e de Cerro Tololo (Krisciunas, 1997; Krisciunas *et al.*, 2007).
 
-Na Figura 6, a simulação acompanha as medições de Paranal ao longo de 8 magnitudes, de 13,3 mag/arcsec² com o Sol a −6° até 21,5 com o Sol a −18°, onde a simulação dá 21,2. A maior diferença nesse intervalo é de 0,28 magnitude com ar típico e de 0,36 com ar limpo, sem nenhum fator de escala ajustado às medições (as duas correções feitas no modelo à vista desses dados são descritas adiante). À meia-noite, a simulação fica de 0,2 a 0,6 magnitude mais clara que Paranal. Essa diferença é esperada: em agosto, o zênite da Chapada tem a Via Láctea e a eclíptica altas, e a simulação inclui a poluição luminosa local, enquanto as medições de noite plena são de campos afastados da Via Láctea.
+Na Figura 5, a simulação acompanha as medições de Paranal ao longo de 8 magnitudes, de 13,3 mag/arcsec² com o Sol a −6° até 21,5 com o Sol a −18°, onde a simulação dá 21,2. A maior diferença nesse intervalo é de 0,28 magnitude com ar típico e de 0,36 com ar limpo, sem nenhum fator de escala ajustado às medições (as duas correções feitas no modelo à vista desses dados são descritas adiante). À meia-noite, a simulação fica de 0,2 a 0,6 magnitude mais clara que Paranal. Essa diferença é esperada: em agosto, o zênite da Chapada tem a Via Láctea e a eclíptica altas, e a simulação inclui a poluição luminosa local, enquanto as medições de noite plena são de campos afastados da Via Láctea.
 
-A comparação também serviu para corrigir o modelo. Numa versão anterior, o céu simulado estava cerca de 1 magnitude escuro demais entre −10° e −12°, por causa do número pequeno de direções (64) na integral do espalhamento múltiplo, e de 0,3 a 0,6 magnitude escuro demais na noite plena, pela falta da luz zodiacal e da luz estelar difusa. As duas correções foram físicas, sem fator de escala. A primeira é de convergência numérica: com as 576 direções atuais, o zênite no crepúsculo difere em no máximo 0,02 magnitude do calculado com 2.304. Ainda assim, como o modelo foi corrigido à vista desses mesmos dados, a concordância da Figura 6 não é um teste cego.
+A comparação também serviu para corrigir o modelo. Numa versão anterior, o céu simulado estava cerca de 1 magnitude escuro demais entre −10° e −12°, por causa do número pequeno de direções (64) na integral do espalhamento múltiplo, e de 0,3 a 0,6 magnitude escuro demais na noite plena, pela falta da luz zodiacal e da luz estelar difusa. As duas correções foram físicas, sem fator de escala. A primeira é de convergência numérica: com as 576 direções atuais, o zênite no crepúsculo difere em no máximo 0,02 magnitude do calculado com 2.304. Ainda assim, como o modelo foi corrigido à vista desses mesmos dados, a concordância da Figura 5 não é um teste cego.
 
 A maior parte dos satélites visíveis está fora do zênite: no pico, 93% ficam abaixo de 60° de elevação, e 53%, entre 10° e 30°. Fora do zênite, o fundo foi comparado com as medições de Koomen *et al.* (1952), que tabelam o brilho do céu no crepúsculo em seis elevações e seis azimutes contados a partir do Sol, em Sacramento Peak (2.800 m) e em Maryland (30 m). A comparação foi feita em relação ao zênite de cada tabela, pela diferença de magnitude entre cada direção e o zênite, para não depender da calibração absoluta das medições nem da definição da altura do Sol. Foram usadas as seis direções em que se concentram os satélites: 10° e 30° de elevação, a 90°, 135° e 180° do azimute do Sol.
 
 Com o Sol entre −6° e −15°, a diferença média entre a simulação e as medições de Maryland fica entre −0,2 e +0,4 magnitude com ar típico e entre −0,2 e +0,2 com ar limpo. Em relação às de Sacramento Peak, fica entre +0,6 e +0,8 com ar típico e entre +0,4 e +0,6 com ar limpo. Valor positivo significa que, na simulação, o céu a baixa elevação é mais escuro em relação ao zênite do que na medição. As duas séries de medições diferem entre si em 0,3 a 0,8 magnitude, e a Chapada, a 1.172 m, tem altitude intermediária. A simulação reproduz, portanto, a distribuição do brilho pelo céu medida ao nível do mar e fica até 0,8 magnitude mais escura, a baixa elevação, que a medida em montanha. Retirar a Via Láctea do cálculo muda essas diferenças em no máximo 0,1 magnitude. O efeito dessa diferença nas contagens está na Seção 5.2.4.
 
-Restam dois limites. As medições fora do zênite são de dois locais do hemisfério norte e vão até o Sol a −15°; com o Sol mais baixo, o fundo fora do zênite não foi comparado com medições. E a Figura 6 confronta um local a 1.172 m, com o aerossol do Quadro 2, com um observatório a 2.635 m. Para medir o efeito dessa diferença, o zênite foi recalculado na altitude e na latitude de Paranal, sem poluição luminosa. No crepúsculo, com o mesmo ar, os valores mudam menos de 0,1 magnitude em relação aos da Chapada, e a maior diferença para as medições fica em 0,29 magnitude com ar limpo e em 0,28 com ar típico. À meia-noite, a simulação dá 21,4 mag/arcsec² com ar limpo, 0,1 magnitude mais clara que a faixa medida (21,5 a 21,9), e 21,6 sem a Via Láctea, dentro dela. A concordância no zênite não depende, portanto, da diferença de altitude.
+Restam dois limites. As medições fora do zênite são de dois locais do hemisfério norte e vão até o Sol a −15°; com o Sol mais baixo, o fundo fora do zênite não foi comparado com medições. E a Figura 5 confronta um local a 1.172 m, com o aerossol do Quadro 2, com um observatório a 2.635 m. Para medir o efeito dessa diferença, o zênite foi recalculado na altitude e na latitude de Paranal, sem poluição luminosa. No crepúsculo, com o mesmo ar, os valores mudam menos de 0,1 magnitude em relação aos da Chapada, e a maior diferença para as medições fica em 0,29 magnitude com ar limpo e em 0,28 com ar típico. À meia-noite, a simulação dá 21,4 mag/arcsec² com ar limpo, 0,1 magnitude mais clara que a faixa medida (21,5 a 21,9), e 21,6 sem a Via Láctea, dentro dela. A concordância no zênite não depende, portanto, da diferença de altitude.
 
 ### 3.2 Brilho dos satélites
 
@@ -371,9 +357,9 @@ Fonte: elaborada pelo autor.
 
 Nota: Chapada dos Veadeiros, ar típico, camada 4 com os 97,2° da ordem. Os cenários estão definidos na Seção 2.1.
 
-A Figura 7 mostra o mesmo campo do céu, com a mesma posição do Sol, nos quatro anos, no cenário de referência. Em 2026 (Figura 7a) veem-se apenas as estrelas e a Via Láctea. Em 2035 (Figura 7b) os satélites já superam as estrelas nesse campo, e em 2040 (Figura 7d) ocupam o campo inteiro.
+A Figura 6 mostra o mesmo campo do céu, com a mesma posição do Sol, nos quatro anos, no cenário de referência. Em 2026 (Figura 6a) veem-se apenas as estrelas e a Via Láctea. Em 2035 (Figura 6b) os satélites já superam as estrelas nesse campo, e em 2040 (Figura 6d) ocupam o campo inteiro.
 
-**Figura 7** – Céu a olho nu na Chapada dos Veadeiros nos quatro marcos da constelação, com o Sol 14° abaixo do horizonte, no cenário de referência
+**Figura 6** – Céu a olho nu na Chapada dos Veadeiros nos quatro marcos da constelação, com o Sol 14° abaixo do horizonte, no cenário de referência
 
 &#91;image: Céu em 2026, sem satélites Starmind\]
 
@@ -397,11 +383,11 @@ Nota: Noites de lua nova, após o pôr do sol, com ar típico. Em todas as image
 
 ### 4.2 Distribuição no céu
 
-A Figura 8 mostra o céu inteiro no instante da cena de 2040 ao anoitecer. Os satélites visíveis não se distribuem por igual: concentram-se na metade leste do céu, oposta ao Sol, que se pôs a oeste-noroeste. Dois efeitos do modelo contribuem para essa assimetria. Pela Equação 2, o painel só é visto de frente por quem olha para o lado oposto ao Sol; do lado do Sol, o observador vê o verso do painel, que recebe apenas a luz da Terra. E o fundo do céu é mais claro a oeste, onde ainda há crepúsculo, o que reduz a magnitude limite nessa direção. A contagem não separa os dois efeitos.
+A Figura 7 mostra o céu inteiro no instante da cena de 2040 ao anoitecer. Os satélites visíveis não se distribuem por igual: concentram-se na metade leste do céu, oposta ao Sol, que se pôs a oeste-noroeste. Dois efeitos do modelo contribuem para essa assimetria. Pela Equação 2, o painel só é visto de frente por quem olha para o lado oposto ao Sol; do lado do Sol, o observador vê o verso do painel, que recebe apenas a luz da Terra. E o fundo do céu é mais claro a oeste, onde ainda há crepúsculo, o que reduz a magnitude limite nessa direção. A contagem não separa os dois efeitos.
 
 Em elevação, 93% dos satélites visíveis ficam abaixo de 60°, e 53%, entre 10° e 30°. Junto ao horizonte, de leste a sudeste, há uma faixa sem satélites. É a sombra da Terra, que se ergue a partir do ponto oposto ao Sol e encobre primeiro os satélites mais baixos nessa direção. Os satélites das camadas 2 e 6 aparecem alinhados em arcos de norte a sul, um por plano orbital; os da camada 4, cujos nós estão espalhados, não formam arcos.
 
-**Figura 8** – Céu inteiro em 7 de agosto de 2040, às 18:59, com 1.000.000 de satélites em órbita, no cenário de referência
+**Figura 7** – Céu inteiro em 7 de agosto de 2040, às 18:59, com 1.000.000 de satélites em órbita, no cenário de referência
 
 &#91;image: Céu inteiro em 2040, 56 minutos após o pôr do sol\]
 
@@ -411,9 +397,9 @@ Nota: Há 20,8 mil satélites visíveis a olho nu. Projeção de 180°, com o z�
 
 ### 4.3 Variação ao longo da noite
 
-A Figura 9 mostra o número de satélites visíveis ao longo da noite de 7 para 8 de agosto de 2040, nos três cenários. As curvas têm dois picos, um no anoitecer e outro no amanhecer, separados por um intervalo de quase sete horas sem nenhum satélite visível.
+A Figura 8 mostra o número de satélites visíveis ao longo da noite de 7 para 8 de agosto de 2040, nos três cenários. As curvas têm dois picos, um no anoitecer e outro no amanhecer, separados por um intervalo de quase sete horas sem nenhum satélite visível.
 
-**Figura 9** – Satélites visíveis a olho nu ao longo da noite de 7 para 8 de agosto de 2040, na Chapada dos Veadeiros, nos três cenários de planos
+**Figura 8** – Satélites visíveis a olho nu ao longo da noite de 7 para 8 de agosto de 2040, na Chapada dos Veadeiros, nos três cenários de planos
 
 &#91;embedded content\]
 
@@ -423,19 +409,19 @@ Nota: Número de satélites visíveis ao mesmo tempo, em milhares, em função d
 
 No cenário de referência, os primeiros satélites tornam-se visíveis às 18:27, cerca de 25 minutos após o pôr do sol (18:03). A contagem sobe à medida que o céu escurece, e o maior valor amostrado é de 20,6 mil, às 18:57, com o Sol 13,5° abaixo do horizonte, antes do fim do crepúsculo astronômico (19:16); a amostragem, de 3 em 3 minutos, não inclui o máximo: com passo de 1 minuto, ele é de 20,9 mil, às 18:58, e às 18:59, instante da cena, a contagem é de 20,8 mil. A partir daí a sombra da Terra sobe no céu e apaga os satélites. Os últimos são vistos às 20:48, 2 h 45 min após o pôr do sol. Nos outros dois cenários, os horários são os mesmos a menos de 3 minutos, e os máximos são de 15,7 mil e de 25,0 mil.
 
-Das 20:48 às 03:45 nenhum satélite é visível. Em parte desse intervalo ainda há satélites iluminados acima do horizonte, mas baixos, do lado do Sol, e abaixo do limite de detecção. À meia-noite solar (00:16), na Chapada, em agosto, o Sol está 88° abaixo do horizonte, e a sombra da Terra cobre todas as camadas, até 1.002 km, no céu inteiro. A Figura 10 mostra esse instante: há 51 mil satélites acima do horizonte, todos na sombra.
+Das 20:48 às 03:45 nenhum satélite é visível. Em parte desse intervalo ainda há satélites iluminados acima do horizonte, mas baixos, do lado do Sol, e abaixo do limite de detecção. À meia-noite solar (00:16), na Chapada, em agosto, o Sol está 88° abaixo do horizonte, e a sombra da Terra cobre todas as camadas, até 1.002 km, no céu inteiro. A Figura 9 mostra esse instante: há 51 mil satélites acima do horizonte, todos na sombra.
 
-**Figura 10** – Céu a olho nu em 8 de agosto de 2040, às 00:16 (meia-noite solar), com 1.000.000 de satélites em órbita
+**Figura 9** – Céu a olho nu em 8 de agosto de 2040, às 00:16 (meia-noite solar), com 1.000.000 de satélites em órbita
 
 &#91;image: Céu em 2040 à meia-noite, com todos os satélites na sombra da Terra\]
 
 Fonte: elaborada pelo autor.
 
-Nota: Nenhum satélite é visível: os 51 mil que estão acima do horizonte estão na sombra da Terra. Mesmo enquadramento da Figura 7 (azimute de 70°, elevação de 26°, campo de 80°).
+Nota: Nenhum satélite é visível: os 51 mil que estão acima do horizonte estão na sombra da Terra. Mesmo enquadramento da Figura 6 (azimute de 70°, elevação de 26°, campo de 80°).
 
-Na madrugada o ciclo se inverte. Os satélites voltam a ser visíveis às 03:45, o maior valor amostrado é de 22,6 mil, às 05:33, com o Sol 13,9° abaixo do horizonte, e os últimos são vistos às 06:06, cerca de 25 minutos antes do nascer do sol (06:29). A Figura 11 mostra o céu perto desse pico, com a câmera voltada para o sul.
+Na madrugada o ciclo se inverte. Os satélites voltam a ser visíveis às 03:45, o maior valor amostrado é de 22,6 mil, às 05:33, com o Sol 13,9° abaixo do horizonte, e os últimos são vistos às 06:06, cerca de 25 minutos antes do nascer do sol (06:29). A Figura 10 mostra o céu perto desse pico, com a câmera voltada para o sul.
 
-**Figura 11** – Céu a olho nu em 8 de agosto de 2040, às 05:32, com o Sol 14° abaixo do horizonte antes de nascer, no cenário de referência
+**Figura 10** – Céu a olho nu em 8 de agosto de 2040, às 05:32, com o Sol 14° abaixo do horizonte antes de nascer, no cenário de referência
 
 &#91;image: Céu em 2040 ao amanhecer\]
 
@@ -447,9 +433,9 @@ Em cada ponta da noite há satélites visíveis por cerca de 2 h 20 min, nos tr�
 
 ### 4.4 Latitude e época do ano
 
-A Figura 12 mostra a contagem ao longo de 24 horas em quatro latitudes, no inverno e no verão austrais, e a Tabela 5 resume as doze noites dessa grade, no cenário de referência. O padrão de dois picos repete-se em todas as latitudes.
+A Figura 11 mostra a contagem ao longo de 24 horas em quatro latitudes, no inverno e no verão austrais, e a Tabela 5 resume as doze noites dessa grade, no cenário de referência. O padrão de dois picos repete-se em todas as latitudes.
 
-**Figura 12** – Satélites visíveis a olho nu ao longo de 24 horas, em quatro latitudes, no cenário de referência: (a) 10 de junho de 2040, inverno austral; (b) 3 de janeiro de 2041, verão austral
+**Figura 11** – Satélites visíveis a olho nu ao longo de 24 horas, em quatro latitudes, no cenário de referência: (a) 10 de junho de 2040, inverno austral; (b) 3 de janeiro de 2041, verão austral
 
 &#91;embedded content\]
 
@@ -480,7 +466,7 @@ Nota: Horas em hora solar média local. Os picos são os maiores valores antes e
 
 Três resultados se destacam. Primeiro, os maiores picos ocorrem no inverno: 29,8 mil a 30° S e 25,2 mil a 14° S, em junho, contra 15,2 mil e 15,7 mil em janeiro. Boley, Lawler e Rein (2026) também encontram os maiores efeitos no inverno. Segundo, o pico não cresce de forma monótona com a latitude: no inverno é máximo a 30° S e menor tanto no equador quanto a 50° S. Terceiro, o intervalo sem satélites no meio da noite depende da latitude e da estação. De 0° a 30° S, no inverno, o intervalo contínuo em torno da meia-noite dura de 5,9 a 7,3 horas (a coluna "Horas sem nenhum" da Tabela 5 dá de 6,7 a 8,2 horas, porque soma também o crepúsculo claro, em que ainda não se vê nenhum satélite). A 50° S, o intervalo desaparece na primavera e no verão: há satélites visíveis durante toda a parte escura da noite, e o período sem nenhum (1,2 e 1,4 hora) corresponde ao crepúsculo claro, logo depois do pôr e antes do nascer do sol.
 
-A grade foi depois estendida a treze latitudes, de 80° S a 80° N, incluindo os dois círculos polares, nas mesmas três noites (Tabela 6 e Figura 13).
+A grade foi depois estendida a treze latitudes, de 80° S a 80° N, incluindo os dois círculos polares, nas mesmas três noites (Tabela 6 e Figura 12).
 
 **Tabela 6** – Máximo de satélites visíveis a olho nu ao mesmo tempo e horas do dia com algum satélite visível, por latitude e época do ano, para um local escuro ideal e 1.000.000 de satélites em órbita, no cenário de referência
 
@@ -504,7 +490,7 @@ Fonte: elaborada pelo autor.
 
 Nota: As horas contam as 24 horas do dia, em passos de 5 minutos. O modelo não inclui a aurora.
 
-**Figura 13** – Máximo de satélites visíveis a olho nu ao mesmo tempo, por latitude, em três épocas do ano, no cenário de referência
+**Figura 12** – Máximo de satélites visíveis a olho nu ao mesmo tempo, por latitude, em três épocas do ano, no cenário de referência
 
 &#91;embedded content\]
 
@@ -740,15 +726,15 @@ A contagem é muito sensível a erros pequenos de alinhamento do radiador, a sup
 
 Para testar orientações diferentes de um satélite para outro, cada satélite recebeu um erro de apontamento próprio e fixo, com dois ângulos gaussianos de mesmo desvio padrão: a guinada, em torno do eixo vertical, e a arfagem, em torno do eixo das asas. O aumento da contagem vem todo do radiador: com 3° de dispersão só no painel e o radiador alinhado, a contagem cai 0,7%. A dispersão também leva o reflexo do vidro ao solo: a partir de 2° de desvio padrão, o satélite mais brilhante passa de magnitude 0,1 para −2,5, e com 3°, para −3,4.
 
-A premissa de que o painel aponta exatamente para o Sol apoia-se na geração de energia: a potência cai com o cosseno do ângulo de incidência, e 20° fora do Sol custam 6% da potência. Jangid *et al.* (2026) adotam outra hipótese, com a normal do painel 20° fora do Sol, em direção ao nadir, como margem para o envelhecimento das células. Com ela, a contagem de 2040 sobe 8%. A mudança mais visível é outra, mostrada na Figura 14. O reflexo do vidro sai no dobro do ângulo de inclinação do painel. Com o painel apontado para o Sol, ele retorna na direção do Sol e só alcança satélites em torno do ponto antissolar, que para um observador no solo está quase todo na sombra da Terra. Com o painel 20° fora, o reflexo sai 40° fora da direção do Sol e alcança o solo: surge no céu um grupo de satélites muito brilhantes, com magnitudes de até −4,9, e o fundo do céu a 30° de elevação, a leste, passa de 1.248 para 1.652 S10.
+A premissa de que o painel aponta exatamente para o Sol apoia-se na geração de energia: a potência cai com o cosseno do ângulo de incidência, e 20° fora do Sol custam 6% da potência. Jangid *et al.* (2026) adotam outra hipótese, com a normal do painel 20° fora do Sol, em direção ao nadir, como margem para o envelhecimento das células. Com ela, a contagem de 2040 sobe 8%. A mudança mais visível é outra, mostrada na Figura 13. O reflexo do vidro sai no dobro do ângulo de inclinação do painel. Com o painel apontado para o Sol, ele retorna na direção do Sol e só alcança satélites em torno do ponto antissolar, que para um observador no solo está quase todo na sombra da Terra. Com o painel 20° fora, o reflexo sai 40° fora da direção do Sol e alcança o solo: surge no céu um grupo de satélites muito brilhantes, com magnitudes de até −4,9, e o fundo do céu a 30° de elevação, a leste, passa de 1.248 para 1.652 S10.
 
-**Figura 14** – Céu inteiro em 7 de agosto de 2040, às 18:59, com dois apontamentos do painel solar: (a) exatamente para o Sol; (b) 20° fora do Sol, em direção ao nadir
+**Figura 13** – Céu inteiro em 7 de agosto de 2040, às 18:59, com dois apontamentos do painel solar: (a) exatamente para o Sol; (b) 20° fora do Sol, em direção ao nadir
 
 &#91;image: Céu inteiro com painéis apontados para o Sol e com painéis 20 graus fora do Sol\]
 
 Fonte: elaborada pelo autor.
 
-Nota: Há 1.000.000 de satélites em órbita, no cenário de referência. Em (b), o grupo de pontos muito brilhantes perto do centro são satélites cujo vidro reflete o Sol para o observador. Mesma projeção da Figura 8, sem as marcas de azimute. O reflexo aparece concentrado porque todos os satélites do modelo têm exatamente a mesma orientação; o mesmo vale para o grupo brilhante da Figura 5.
+Nota: Há 1.000.000 de satélites em órbita, no cenário de referência. Em (b), o grupo de pontos muito brilhantes perto do centro são satélites cujo vidro reflete o Sol para o observador. Mesma projeção da Figura 7, sem as marcas de azimute. O reflexo aparece concentrado porque todos os satélites do modelo têm exatamente a mesma orientação.
 
 #### 5.2.4 Observador e céu
 
@@ -824,7 +810,7 @@ f) cobertura: as cenas de referência são da Chapada dos Veadeiros, em agosto o
 
 g) condições do ar: não há nuvens nem fumaça de queimadas, comum no Cerrado em agosto e setembro; ambas reduziriam as contagens;
 
-h) constelação idealizada: não há satélites em subida ou descida de órbita, falhas nem redução de brilho, e todos os satélites têm o apontamento nominal, salvo nos testes da Seção 5.2.3;
+h) constelação idealizada: não há satélites em subida ou descida de órbita, falhas nem redução de brilho, e todos os satélites têm o apontamento nominal, salvo nos testes da Seção 5.2.3; as posições ao longo de cada órbita são sorteadas, e não espaçadas regularmente como numa constelação em operação (Seção 2.1);
 
 i) outros: planetas, movimento próprio das estrelas e refração nas posições aparentes do Sol e das estrelas não são incluídos; a luz zodiacal a menos de 90° do Sol vem de aproximação analítica, com incerteza de dezenas por cento.
 
@@ -857,8 +843,6 @@ BOLEY, A. C.; LAWLER, S. M.; REIN, H. *Rings in the sky*: orbital data centres a
 BRUNETON, E. A qualitative and quantitative evaluation of 8 clear sky models. *IEEE Transactions on Visualization and Computer Graphics*, \[s. l.\], v. 23, n. 12, p. 2641-2655, 2017. DOI: 10.1109/TVCG.2016.2622272. Disponível em: https://doi.org/10.1109/TVCG.2016.2622272. Acesso em: 27 nov. 2026.
 
 BRUNETON, E.; NEYRET, F. Precomputed atmospheric scattering. *Computer Graphics Forum*, \[s. l.\], v. 27, n. 4, p. 1079-1086, 2008. DOI: 10.1111/j.1467-8659.2008.01245.x. Disponível em: https://doi.org/10.1111/j.1467-8659.2008.01245.x. Acesso em: 28 nov. 2026.
-
-COX, C.; MUNK, W. Measurement of the roughness of the sea surface from photographs of the sun's glitter. *Journal of the Optical Society of America*, \[s. l.\], v. 44, n. 11, p. 838-850, 1954. DOI: 10.1364/JOSA.44.000838. Disponível em: https://doi.org/10.1364/JOSA.44.000838. Acesso em: 27 nov. 2026.
 
 CRUMEY, A. Human contrast threshold and astronomical visibility. *Monthly Notices of the Royal Astronomical Society*, \[s. l.\], v. 442, n. 3, p. 2600-2619, 2014. DOI: 10.1093/mnras/stu992. Disponível em: https://arxiv.org/abs/1405.4209. Acesso em: 27 nov. 2026.
 
@@ -945,4 +929,4 @@ Fonte: elaborada pelo autor.
 
 ## Agradecimentos
 
-O autor agradece às instituições que mantêm os dados públicos usados na simulação. As texturas da Terra são de Solar System Scope (licença CC BY 4.0), feitas a partir dos mosaicos Blue Marble e Black Marble da NASA. O relevo é do levantamento SRTM, da NASA. O catálogo de estrelas é o Yale Bright Star Catalogue (Hoffleit; Warren, 1991).
+O autor agradece às instituições que mantêm os dados públicos usados na simulação. O mapa de luzes noturnas de que se calcula a poluição luminosa (Seção 2.4) é a textura noturna da Terra de Solar System Scope (licença CC BY 4.0), feita a partir do mosaico Black Marble da NASA. O relevo é do levantamento SRTM, da NASA. O catálogo de estrelas é o Yale Bright Star Catalogue (Hoffleit; Warren, 1991).

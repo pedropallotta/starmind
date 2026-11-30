@@ -23,14 +23,14 @@ Dois roteiros ao mesmo tempo não funcionam: todos usam a mesma porta de depura�
 
 | Roteiro | No artigo | Resultado | Tempo |
 |---|---|---|---|
-| `referencia.py` | Tabela 3 (cenas), Tabela 8 (fundo do céu), Figura 9 (noite inteira), Seções 2.3 e 4.2 | `referencia.json`, `noite_2040.csv` | 2 min |
+| `referencia.py` | Tabela 3 (cenas), Tabela 8 (fundo do céu), Figura 8 (noite inteira), Seções 2.3 e 4.2 | `referencia.json`, `noite_2040.csv` | 2 min |
 | `ceu_fora_do_zenite.py` | Seção 3.1 e três linhas da Tabela 15 (fundo do céu fora do zênite contra Koomen et al., 1952; contagem com o fundo 0,3, 0,6 e 0,8 magnitude mais claro abaixo de 30°) | `ceu_fora_do_zenite.json` | 5 min |
-| `grade.py` | Tabela 5 e Figura 12 (quatro latitudes e três épocas do ano) | `grade.json`, `grade_latitudes.csv` | 3 min |
-| `cobertura.py` | Tabela 6, Figura 13 e Seção 4.4 (latitudes de 80° S a 80° N, longitudes, sorteios dos satélites, todos os planos às 18:00 ou às 06:00) | `cobertura.json` | 8 min |
+| `grade.py` | Tabela 5 e Figura 11 (quatro latitudes e três épocas do ano) | `grade.json`, `grade_latitudes.csv` | 3 min |
+| `cobertura.py` | Tabela 6, Figura 12 e Seção 4.4 (latitudes de 80° S a 80° N, longitudes, sorteios dos satélites, todos os planos às 18:00 ou às 06:00) | `cobertura.json` | 8 min |
 | `estrelas.py` | Tabela 9 (satélites e estrelas pelo mesmo critério) | `estrelas.json` | 30 s |
 | `cenarios.py` | Tabela 10 (condições de Boley, Lawler e Rein) e Seção 5.2 (esfera e painel 20° fora do Sol) | `cenarios.json` | 4 min |
 | `diferenca_boley.py` | Tabela 11 e Seção 4.7 (de onde vem a diferença para Boley, Lawler e Rein: extinção, camada 4 heliossíncrona, nós exatos, sombra cilíndrica) | `diferenca_boley.json` | 5 min |
-| `planos.py` | Tabelas 4, 7 e 12, Figura 9 e Seções 4.1, 4.5 e 5.2.1 (três cenários de planos, camada 4, dispersão dos nós, contagem por camada, sorteio dos planos, corte fixo de magnitude) | `planos.json` | 15 min |
+| `planos.py` | Tabelas 4, 7 e 12, Figura 8 e Seções 4.1, 4.5 e 5.2.1 (três cenários de planos, camada 4, dispersão dos nós, contagem por camada, sorteio dos planos, corte fixo de magnitude) | `planos.json` | 15 min |
 | `incerteza.py` | Tabela 16 e Seção 5.2.5 (premissas variadas em conjunto: planos, camada 4 e três níveis de satélite e observador; corpo cúbico) | `incerteza.json` | 9 min |
 | `verso_e_camada4.py` | Seções 4.5, 5.2.1, 5.2.2 e 5.2.5; linhas de planos inteiros da Tabela 12, de painel translúcido da Tabela 13 e última coluna da Tabela 16 (luz que atravessa o painel; camada 4 em planos inteiros, de hora em hora; contagem por camada com o amanhecer de 2038) | `verso_e_camada4.json` | 12 min |
 | `luz_espalhada.py` | Seção 3.3, Seção 5.1 e quatro linhas da Tabela 15 (teste do módulo da luz espalhada dos satélites: Lua cheia como fonte, contra o modelo completo da atmosfera e a fórmula de Krisciunas e Schaefer, 1991; a mesma fórmula aplicada ao mapa de luz direta dos satélites; satélite de Hainaut, 2026, com o Sol a −21°; contagens e estrelas com a luz espalhada multiplicada por 0,5, 1,5 e 2 e só com o espalhamento simples) | `luz_espalhada.json` | 25 min |
@@ -99,4 +99,4 @@ O trecho a trocar tem de existir exatamente uma vez. Se o `Starmind.html` mudar 
 ## O que não está aqui
 
 - Os roteiros que geraram as imagens do artigo (Figuras 3, 5, 7, 8, 10, 11 e 13).
-- Os pontos de medições digitalizados da literatura usados na Figura 6 (validação do fundo do céu).
+- Os pontos de medições digitalizados da literatura usados na Figura 5 (validação do fundo do céu).

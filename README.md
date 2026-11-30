@@ -16,7 +16,7 @@ The work estimates how many satellites of SpaceX's proposed Starmind constellati
 |---|---|
 | `Starmind.html`, `css/`, `js/`, `tex/` | The simulation: a single WebGL2 page that runs offline, with the textures, the terrain and the star catalogue embedded |
 | `analise/` | Scripts that produce every number of the manuscript from `Starmind.html`, and the results of the last run (`analise/resultados/`). [`analise/LEIA-ME.md`](analise/LEIA-ME.md) maps each script to the tables and sections it feeds |
-| `artigo/pt/` | Manuscript in Portuguese (PDF and Markdown), the reference version |
+| `artigo/pt/` | Manuscript in Portuguese, the reference version: exports of the working document (Markdown and HTML), its figures, the script that typesets the PDF in the Brazilian ABNT format, and the PDF |
 | `artigo/en/` | Manuscript in English (LaTeX, Open Journal of Astrophysics style, with the compiled PDF and the figure scripts) |
 | `renderizar/` | Batch video renderer (Node, Playwright and ffmpeg) |
 | `ferramentas/`, `imagens/` | Scripts that built the embedded data, and images of the documentation |
@@ -60,4 +60,4 @@ See [`CITATION.cff`](CITATION.cff).
   - `js/vendor/`: mp4-muxer and webm-muxer (Vanilagy), MIT.
   - `analise/starlink/dados/`: Starlink photometry and laboratory BRDFs of Fankhauser, Tyson & Askari (2023), MIT (`LICENSE-satellite-optical-brightness.txt`).
   - `artigo/en/openjournal.cls`: class of The Open Journal of Astrophysics, LPPL.
-  - Figure 2 of the Portuguese manuscript reproduces two official SpaceX images under CC BY-NC, as stated in its caption; they are not covered by the licences above.
+  - Figure 2 of the Portuguese manuscript reproduces two official SpaceX images under CC BY-NC, as stated in its caption (`artigo/pt/figuras/imagem-4d97a570-347d.jpg` and `imagem-c9cdd357-2605.jpg`); they are not covered by the licences above.

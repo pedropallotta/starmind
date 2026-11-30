@@ -1,4 +1,4 @@
-"""Cenário de referência: contagens das cenas (Tabela 4), fundo do céu (Tabela 2), noite inteira (Figura 9),
+"""Cenário de referência: contagens das cenas (Tabela 4), fundo do céu (Tabela 2), noite inteira (Figura 8),
 faixa de transição da sombra e luz direta somada dos satélites (Seções 2.3 e 2.4)."""
 import datetime
 
