@@ -33,16 +33,16 @@ The reflectance model of Section~\ref{sec:photometry} was applied to each observ
 \centering
 \caption{Computed and observed magnitudes of Starlink v1.5 satellites, in 1,173 observations. The error is the computed minus the observed magnitude; a negative value means a model brighter than the satellite. The mean errors of the unfitted models use the $V$ magnitude of the Sun ($-26.74$); the magnitudes of the observation file are in the AB system, with no filter stated, and with the zero point adopted by \citet{fankhauser2023}, 0.32~mag brighter, they would be $+0.52$ and $-0.97$.}
 \label{tab:starlink}
-\begin{tabular}{>{\RaggedR}p{3.3cm}cccc}
+\begin{tabular}{p{3.3cm}cccc}
 \hline
-Model & Fitted & Mean & Std. & Corr. \\
+\RaggedR Model & Fitted & Mean & Std. & Corr. \\
  & param. & (mag) & (mag) & \\
 \hline
-Diffuse sphere & 1 & $0.00$ & 1.17 & 0.47 \\
-Laboratory-measured BRDFs$^{a}$ & 0 & $+0.84$ & 0.81 & 0.69 \\
-Fitted Phong model$^{a}$ & 6 & $-0.01$ & 0.75 & 0.69 \\
-This work, AI1 parameters & 0 & $-0.65$ & 0.92 & 0.60 \\
-This work, array and chassis albedos fitted & 2 & $+0.03$ & 0.90 & 0.58 \\
+\RaggedR Diffuse sphere & 1 & $0.00$ & 1.17 & 0.47 \\
+\RaggedR Laboratory-measured BRDFs$^{a}$ & 0 & $+0.84$ & 0.81 & 0.69 \\
+\RaggedR Fitted Phong model$^{a}$ & 6 & $-0.01$ & 0.75 & 0.69 \\
+\RaggedR This work, AI1 parameters & 0 & $-0.65$ & 0.92 & 0.60 \\
+\RaggedR This work, array and chassis albedos fitted & 2 & $+0.03$ & 0.90 & 0.58 \\
 \hline
 \multicolumn{5}{l}{$^{a}$ Models of \citet{fankhauser2023}.}
 \end{tabular}

@@ -17,6 +17,8 @@ for inteiro, decimal in re.findall(r"\b(\d+)(?:,(\d+))? mil\b", pt):
 faltam = {}
 for f in sorted(AQUI.glob("*.tex")):
     s = re.sub(r"(?<!\\)%.*", "", f.read_text(encoding="utf-8"))
+    # o preâmbulo do arquivo principal é diagramação (penalidades, espaçamentos), não texto do artigo
+    s = s.split("\\begin{document}", 1)[-1]
     s = re.sub(r"\\(label|ref|cite[a-z]*|includegraphics(\[[^\]]*\])?|input|begin|end)\{[^}]*\}", " ", s)
     s = re.sub(r"p\{[\d.]+cm\}|\d+(\.\d+)?\\textwidth|\[\d+pt\]|trim=[\d ]+", " ", s)
     # não são números do trabalho: endereços, código da revisão do repositório e versão de licença

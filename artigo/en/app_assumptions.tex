@@ -5,31 +5,31 @@ Table~\ref{tab:assumptions} lists the values adopted where the FCC and SpaceX ha
 \begin{apptable}
 \caption{Assumptions of the simulation.}
 \label{tab:assumptions}
-\begin{tabular}{@{}>{\RaggedR}p{3.3cm}>{\RaggedR}p{6.2cm}>{\RaggedR}p{7.4cm}@{}}
+\begin{tabular}{@{}p{3.3cm}p{6.2cm}p{7.4cm}@{}}
 \hline
-Item & Adopted value & Reason \\
+\RaggedR Item & \RaggedR Adopted value & \RaggedR Reason \\
 \hline
-Satellites per shell & in proportion to the maxima of the SpaceX letter, by altitude band, half of each band at each inclination & the letter \citep{tenge2026} gives per-shell maxima that add up to 1,198,120 for a total of 1,000,000 \\
-Launch order & shells below 600~km, then 686--744~km, then 946--1,002~km & the higher shells depend on a disposal plan \\
-Launch rate & constant between milestones (1 July 2035, 2038 and 2040) & the order sets the milestone deadlines on 25 November of each year; here they are reached before the scenes \\
-Number in each scene & the exact number of the milestone of the year & the scenes represent the milestones \\
-Altitude within the shell & uniform in the band & distribution not published \\
-Local time of shells 2, 4 and 6 at launch & two planes per sub-shell, at 06:00 and 18:00, nodes within $\pm10\dg$ (reference); exact nodes and all at 18:00 $\pm$ 45~min as scenarios & the letter gives two planes per sub-shell, without local time or node tolerance; \citet{spacex2026} cites continuous solar power in Sun-synchronous orbit \\
-Position along the orbit & random within each plane; in shells 1, 3 and 5, nodes drawn at all longitudes & the letter gives 30 planes per sub-shell in the 30\dg{} shells, without local time or in-plane positions \\
-Solar array area & 840~\msq & 210~kW divided by 250~W~m$^{-2}$, both published; the area is not \\
-Albedo of the cell side & 0.05 & reference value, of a silicon heterojunction cell with anti-reflective glass; the SpaceX letter \citep{tenge2026} describes flexible thin-film arrays, whose reflectance is not published; from 0.025 to 0.20 the count changes by 3 per cent (Section~\ref{sec:sensitivity}) \\
-Reflection of the glass & Fresnel with $F_0=0.02$; Beckmann spread of 1.4\dg & cover treated as anti-reflective glass, also by reference (the cover of a thin-film array is not published); intrinsic width below 1\dg{} (peak unresolved in the laboratory measurement, \citealt{fankhauser2023}); the solar disc, 0.53\dg{} across, sets the minimum width of the glint; the margin for wing flatness is estimated; with a spread of 4\dg{} the count does not change (Section~\ref{sec:sensitivity}) \\
-Albedo of the array rear side & 0.2 & material not published; the array is treated as opaque, and the light transmitted through it is tested in Section~\ref{sec:sensitivity} \\
-Bus & 30~\msq{} mean cross-section, albedo 0.3; 4.5~m cube in the geometric model & thermal blankets and structure; dimensions not published \\
-Radiator & 160~\msq{} (published), albedo 0.8, edge-on to the Sun and to the Earth & perpendicular to the array, as in the images published by \citet{spacex2026}, so as not to expose the faces to the Sun; coating not published. Aligned, it contributes about 0.3 per cent of the count \\
-Proportions of the AI1 & wings of $32.5\times12.9$~m; radiator in two plates of $12.75\times6.3$~m & span (75~m), height (30~m) and areas published; widths derived from the areas \\
-Array pointing & cell side always facing the Sun & maximises power generation \\
-Earth albedo & 0.30, uniform diffuse surface & planetary mean \\
-Aerosol & optical depth of 0.12 (typical) or 0.04 (clean) at 550~nm & continental air without smoke \\
-Refractivity of air & 2.76 to $2.81\times10^{-4}$ at sea level (680 to 440~nm) & \citet{edlen1966} \\
-Solar limb darkening & linear, coefficient 0.6 & typical value in the visible \\
-Airglow & 180~\sten{} at the zenith & between solar minimum (145~\sten) and maximum (about 230~\sten), \citet{benn1998} \\
-Eye height & 1.80~m & standing adult \\
+\RaggedR Satellites per shell & \RaggedR in proportion to the maxima of the SpaceX letter, by altitude band, half of each band at each inclination & \RaggedR the letter \citep{tenge2026} gives per-shell maxima that add up to 1,198,120 for a total of 1,000,000 \\
+\RaggedR Launch order & \RaggedR shells below 600~km, then 686--744~km, then 946--1,002~km & \RaggedR the higher shells depend on a disposal plan \\
+\RaggedR Launch rate & \RaggedR constant between milestones (1 July 2035, 2038 and 2040) & \RaggedR the order sets the milestone deadlines on 25 November of each year; here they are reached before the scenes \\
+\RaggedR Number in each scene & \RaggedR the exact number of the milestone of the year & \RaggedR the scenes represent the milestones \\
+\RaggedR Altitude within the shell & \RaggedR uniform in the band & \RaggedR distribution not published \\
+\RaggedR Local time of shells 2, 4 and 6 at launch & \RaggedR two planes per sub-shell, at 06:00 and 18:00, nodes within $\pm10\dg$ (reference); exact nodes and all at 18:00 $\pm$ 45~min as scenarios & \RaggedR the letter gives two planes per sub-shell, without local time or node tolerance; \citet{spacex2026} cites continuous solar power in Sun-synchronous orbit \\
+\RaggedR Position along the orbit & \RaggedR random within each plane; in shells 1, 3 and 5, nodes drawn at all longitudes & \RaggedR the letter gives 30 planes per sub-shell in the 30\dg{} shells, without local time or in-plane positions \\
+\RaggedR Solar array area & \RaggedR 840~\msq & \RaggedR 210~kW divided by 250~W~m$^{-2}$, both published; the area is not \\
+\RaggedR Albedo of the cell side & \RaggedR 0.05 & \RaggedR reference value, of a silicon heterojunction cell with anti-reflective glass; the SpaceX letter \citep{tenge2026} describes flexible thin-film arrays, whose reflectance is not published; from 0.025 to 0.20 the count changes by 3 per cent (Section~\ref{sec:sensitivity}) \\
+\RaggedR Reflection of the glass & \RaggedR Fresnel with $F_0=0.02$; Beckmann spread of 1.4\dg & \RaggedR cover treated as anti-reflective glass, also by reference (the cover of a thin-film array is not published); intrinsic width below 1\dg{} (peak unresolved in the laboratory measurement, \citealt{fankhauser2023}); the solar disc, 0.53\dg{} across, sets the minimum width of the glint; the margin for wing flatness is estimated; with a spread of 4\dg{} the count does not change (Section~\ref{sec:sensitivity}) \\
+\RaggedR Albedo of the array rear side & \RaggedR 0.2 & \RaggedR material not published; the array is treated as opaque, and the light transmitted through it is tested in Section~\ref{sec:sensitivity} \\
+\RaggedR Bus & \RaggedR 30~\msq{} mean cross-section, albedo 0.3; 4.5~m cube in the geometric model & \RaggedR thermal blankets and structure; dimensions not published \\
+\RaggedR Radiator & \RaggedR 160~\msq{} (published), albedo 0.8, edge-on to the Sun and to the Earth & \RaggedR perpendicular to the array, as in the images published by \citet{spacex2026}, so as not to expose the faces to the Sun; coating not published. Aligned, it contributes about 0.3 per cent of the count \\
+\RaggedR Proportions of the AI1 & \RaggedR wings of $32.5\times12.9$~m; radiator in two plates of $12.75\times6.3$~m & \RaggedR span (75~m), height (30~m) and areas published; widths derived from the areas \\
+\RaggedR Array pointing & \RaggedR cell side always facing the Sun & \RaggedR maximises power generation \\
+\RaggedR Earth albedo & \RaggedR 0.30, uniform diffuse surface & \RaggedR planetary mean \\
+\RaggedR Aerosol & \RaggedR optical depth of 0.12 (typical) or 0.04 (clean) at 550~nm & \RaggedR continental air without smoke \\
+\RaggedR Refractivity of air & \RaggedR 2.76 to $2.81\times10^{-4}$ at sea level (680 to 440~nm) & \RaggedR \citet{edlen1966} \\
+\RaggedR Solar limb darkening & \RaggedR linear, coefficient 0.6 & \RaggedR typical value in the visible \\
+\RaggedR Airglow & \RaggedR 180~\sten{} at the zenith & \RaggedR between solar minimum (145~\sten) and maximum (about 230~\sten), \citet{benn1998} \\
+\RaggedR Eye height & \RaggedR 1.80~m & \RaggedR standing adult \\
 \hline
 \end{tabular}
 \end{apptable}

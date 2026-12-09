@@ -1,12 +1,13 @@
 % One million satellites in the night sky -- English version, Open Journal of Astrophysics style.
 % Working copy derived from the consolidated Portuguese version (../pt/), shortened and translated.
 % Compile: pdflatex starmind && bibtex starmind && pdflatex starmind && pdflatex starmind
-\documentclass[twocolumn,iop,numberedappendix,appendixfloats]{openjournal}
+% letterpaper: the page size is fixed here so that every TeX installation gives the same layout
+% (MiKTeX defaults to A4, TeX Live and Tectonic to letter).
+\documentclass[twocolumn,iop,numberedappendix,appendixfloats,letterpaper]{openjournal}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
-\usepackage{array}
 \usepackage{natbib}
 \usepackage[colorlinks,allcolors=blue]{hyperref}
 \graphicspath{{./figuras/}}
@@ -14,10 +15,14 @@
 % Words that TeX hyphenates badly or should not hyphenate.
 \hyphenation{WebGL Vea-dei-ros Kris-ciu-nas un-re-solved Star-link Star-mind earth-shine air-glow Pa-ra-nal}
 
-% Ragged-right paragraph cells for the narrow table columns: write >{\RaggedR}p{...} in the column
-% specification (justified p columns give rivers and hyphenated cells). The lines after the first are
+% Ragged-right paragraph cells for the narrow table columns: start each cell of a p{...} column with
+% \RaggedR (justified p columns give rivers and hyphenated cells). The lines after the first are
 % indented, so that a wrapped cell is not mistaken for a new row.
-\newcommand{\RaggedR}{\raggedright\arraybackslash\hangindent=0.8em\hangafter=1\relax}
+% Do not load the array package or use >{...} in column specifications: REVTeX, loaded by the class,
+% replaces the tabular preamble code with its own, and with the current LaTeX kernel every tabular then
+% stops with "Extra \or" under pdfLaTeX (the arXiv engine). \let\\\tabularnewline is what
+% \arraybackslash does, so that \\ still ends the row after \raggedright.
+\newcommand{\RaggedR}{\raggedright\let\\\tabularnewline\hangindent=0.8em\hangafter=1\relax}
 
 % Appendix tables are set where they are declared, not as floats, so that each one stays under its
 % heading (in the one-column appendix the class leaves table* floats stuck until the end of the document).
@@ -34,13 +39,19 @@
 \def\frontmatter@title@below{\vspace*{-1.4\baselineskip}}
 \makeatother
 
+% Keep every heading with the text that follows it. The class puts \penalty\ApjSectionpenalty after
+% each heading, with the value 0, which allows a column break there and can leave a heading alone at
+% the foot of a column. This covers \section, \subsection and the starred headings, REFERENCES included.
+\def\ApjSectionpenalty{10000}
+
 \newcommand{\dg}{\ensuremath{^\circ}}
 \newcommand{\masq}{mag\,arcsec$^{-2}$}
 \newcommand{\sten}{S$_{10}$}
 \newcommand{\msq}{m$^{2}$}
 
 \begin{document}
-\journalinfo{The Open Journal of Astrophysics}
+% Header line of the first page. Not the journal name while the paper has not been submitted to it.
+\journalinfo{Preprint, not peer reviewed}
 \submitted{Draft version of 30 November 2026; not yet submitted}
 
 \shorttitle{Naked-eye visibility of the Starmind constellation}
