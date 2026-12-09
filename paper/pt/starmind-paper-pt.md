@@ -135,7 +135,7 @@ O modelo geométrico adotado segue essa disposição, e as proporções saem das
 
 Fonte: elaborada pelo autor.
 
-Nota: Satélite visto a 52 km de distância, em 26 de novembro de 2040, com campo de visão de 0,21°. Em (a), o brilho está em escala linear com correção de gama, normalizado pela superfície mais brilhante: o corpo (albedo 0,3, Sol direto) é cerca de 6 vezes mais brilhante que os painéis (albedo 0,05, Sol direto), e os painéis são 54 vezes mais brilhantes que o radiador (albedo 0,8, apenas luz da Terra). Em (b), as mesmas superfícies aparecem sob iluminação uniforme, que mostra apenas o albedo: radiador claro, corpo intermediário, painéis escuros.
+Nota: Satélite visto a 52 km de distância, em 26 de novembro de 2040, com campo de visão de 0,21°. Em (a), o brilho está em escala linear com correção de gama, normalizado pela superfície mais brilhante: o corpo (albedo 0,3, Sol direto) é cerca de 6 vezes mais brilhante que os painéis (albedo 0,05, Sol direto), e os painéis são 52 vezes mais brilhantes que o radiador (albedo 0,8, apenas luz da Terra). Em (b), as mesmas superfícies aparecem sob iluminação uniforme, que mostra apenas o albedo: radiador claro, corpo intermediário, painéis escuros.
 
 As refletâncias não foram publicadas. O Quadro 1 lista os valores adotados, de materiais equivalentes, e a fonte de luz de cada superfície.
 
