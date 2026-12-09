@@ -1,0 +1,8 @@
+{
+  "name": "starmind-render",
+  "private": true,
+  "type": "module",
+  "description": "Renders the Starmind video sequence (4K or Full HD, 60 fps) through ffmpeg.",
+  "scripts": { "4k": "node render.mjs --res 3840x2160" },
+  "dependencies": { "playwright-core": "1.56.1" }
+}

@@ -2,8 +2,8 @@ Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 Copyright (c) 2026 Pedro Pallotta
 
-The manuscript (artigo/), the figures and images produced by the simulation
-(artigo/en/figuras/, imagens/) and the result files (analise/resultados/) of
+The manuscript (paper/), the figures and images produced by the simulation
+(paper/en/figures/, images/) and the result files (analysis/results/) of
 this repository are licensed under the Creative Commons Attribution 4.0
 International Licence.
 

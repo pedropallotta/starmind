@@ -1,8 +1,8 @@
 /* =============================================================================
- * interface.js — painel da sequência do vídeo (vindo do motor de animações, como na
- * Voyager): linha do tempo, durações das cenas, exportação pela interface, PNG do
- * quadro e comando da renderização em lote. Só chama a API (window.OXAPI).
- * Os controles da simulação livre (órbita e solo) ficam no Starmind.html.
+ * interface.js — video sequence panel (taken from the animation engine, as in
+ * Voyager): timeline, scene durations, export from the interface, PNG of the
+ * frame and the batch-render command. Only calls the API (window.OXAPI).
+ * The free-simulation controls (orbit and ground) live in Starmind.html.
  * ========================================================================== */
 window.OX = window.OX || {};
 
@@ -15,7 +15,7 @@ OX.UI = function (api, opts) {
     return `${String(m).padStart(2, '0')}:${s.toFixed(2).padStart(5, '0')}`;
   };
 
-  // ----- transporte -----------------------------------------------------------
+  // ----- transport -------------------------------------------------------------
   const scrub = $('scrub');
   const playBtn = $('btnPlay');
   function buildMarkers() {
@@ -57,13 +57,13 @@ OX.UI = function (api, opts) {
     rebuild() { buildMarkers(); buildDurations(); },
   };
 
-  // ----- sequência do vídeo ------------------------------------------------------
+  // ----- video sequence ----------------------------------------------------------
   const toggles = [['optCaptions', 'captions'], ['optLoop', 'loop']];
   for (const [id, key] of toggles) {
     const el = $(id); el.checked = !!opts[key];
     el.onchange = () => api.setOptions({ [key]: el.checked });
   }
-  // Só Full HD e 4K, ambos a 60 fps. Abre sempre em 4K.
+  // Only Full HD and 4K, both at 60 fps. Always opens in 4K.
   const resSel = $('resolucao');
   const [rw, rh] = api.getResolution();
   resSel.value = `${rw}x${rh}`;
@@ -73,7 +73,7 @@ OX.UI = function (api, opts) {
 
   function buildDurations() {
     const box = $('duracoes'); box.innerHTML = '';
-    // todas as cenas do roteiro; duração 0 = fora da sequência
+    // all scenes of the script; duration 0 = out of the sequence
     (tl().all || tl().scenes).forEach((s, i) => {
       const row = document.createElement('label');
       row.className = 'linha-cena' + (s.duration > 0 ? '' : ' fora');
@@ -83,7 +83,7 @@ OX.UI = function (api, opts) {
     });
   }
   $('aplicarDuracoes').onclick = () => {
-    // 0 (ou vazio) tira a cena da sequência; acima de zero, mínimo de 6 s
+    // 0 (or empty) removes the scene from the sequence; above zero, minimum of 6 s
     const v = [...document.querySelectorAll('#duracoes input')].map((el) => { const d = parseFloat(el.value) || 0; return d <= 0 ? 0 : Math.max(6, d); });
     if (!v.some((d) => d > 0)) { alert('Pelo menos uma cena precisa ter duração maior que zero.'); buildDurations(); return; }
     api.setDurations(v);
@@ -92,7 +92,7 @@ OX.UI = function (api, opts) {
     videoCmd();
   };
 
-  // ----- exportação -----------------------------------------------------------
+  // ----- export --------------------------------------------------------------
   let ocupado = false;
   $('btnPng').onclick = async () => {
     if (ocupado) return;
@@ -108,13 +108,13 @@ OX.UI = function (api, opts) {
   $('seqDe').value = '0';
   $('seqAte').value = String(+tl().total.toFixed(2));
 
-  // ----- vídeo direto pela interface (WebCodecs), com barra de progresso -------
+  // ----- video straight from the interface (WebCodecs), with progress bar -------
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } },
-    set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sem armazenamento */ } } };
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* no storage */ } } };
   ['vidFormato', 'vidAccel', 'vidQualidade'].forEach((id) => {
     const v = store.get('starmind.' + id);
     if (v && [...$(id).options].some((o) => o.value === v)) $(id).value = v;
-    $(id).addEventListener('change', () => store.set('starmind.' + id, $(id).value)); // escolha fica salva nesta máquina
+    $(id).addEventListener('change', () => store.set('starmind.' + id, $(id).value)); // choice is saved on this machine
   });
   let vidCancel = false;
   $('btnVideo').onclick = async () => {
@@ -125,14 +125,14 @@ OX.UI = function (api, opts) {
     $('btnVideo').disabled = true; $('btnVideoCancelar').disabled = false;
     $('vidProgresso').hidden = false; bar.style.width = '0%'; pct.textContent = 'Preparando…';
     document.body.classList.add('gravando');
-    api.beginExport();                         // entra na sequência do vídeo e trava a pré-visualização
+    api.beginExport();                         // enters the video sequence and locks the preview
     const trecho = $('vidSoTrecho').checked;
     const from = trecho ? Math.max(0, parseFloat($('seqDe').value) || 0) : 0;
     const to = trecho ? Math.min(tl().total, parseFloat($('seqAte').value) || tl().total) : tl().total;
     try {
       const r = await OX.VideoExport.run({
         api, format: $('vidFormato').value, accel: $('vidAccel').value, quality: $('vidQualidade').value, from, to,
-        // medição da exposição e contagens: depois do seletor de arquivo, antes do primeiro quadro
+        // exposure measurement and counts: after the file picker, before the first frame
         prepare: (onStatus, cancelled) => api.prepare(onStatus, cancelled),
         cancelled: () => vidCancel,
         onStatus: (txt, frac) => {
@@ -161,14 +161,14 @@ OX.UI = function (api, opts) {
   };
   $('btnVideoCancelar').onclick = () => { vidCancel = true; };
 
-  // ----- vídeo H.265 10 bits: monta o comando do renderizar.mjs -------------------
+  // ----- H.265 10-bit video: builds the render.mjs command ---------------------
   function videoCmd() {
     const [w, h] = api.getResolution();
     const cod = $('vidCod').value, rnd = $('vidRender').value, q = $('vidQual').value;
     const fmtV = $('vidLoteFormato').value;
     const mitig = api.fileBase.includes('mitigado');
     const nome = `${api.fileBase}_${h >= 2160 ? '4k' : 'fullhd'}_60fps${$('vidSemTextos').checked ? '_sem-legendas' : ''}_${cod}.${fmtV}`;
-    const p = ['node renderizar.mjs', `--res ${h >= 2160 ? '4k' : 'fullhd'}`, `--video "..\\${nome}"`, `--codificador ${cod}`];
+    const p = ['node render.mjs', `--res ${h >= 2160 ? '4k' : 'fullhd'}`, `--video "..\\${nome}"`, `--codificador ${cod}`];
     if (fmtV === 'webm') p.push('--formato webm');
     if (rnd !== 'gpu') p.push('--render cpu');
     if (q && q !== 'youtube') p.push(`--qualidade ${q}`);
@@ -195,14 +195,14 @@ OX.UI = function (api, opts) {
   };
   videoCmd();
 
-  // ----- teclado ----------------------------------------------------------------
+  // ----- keyboard ---------------------------------------------------------------
   $('btnPainel').onclick = () => document.body.classList.toggle('painel-aberto');
   window.addEventListener('keydown', (e) => {
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.target.tagName === 'TEXTAREA') return;
-    if (document.body.classList.contains('gravando')) return; // não mexe na timeline durante a gravação
+    if (document.body.classList.contains('gravando')) return; // does not touch the timeline while recording
     if (e.code === 'KeyH') document.body.classList.toggle('limpo');
     else if (e.code === 'KeyP') document.body.classList.toggle('painel-aberto');
-    if (!api.isVideo()) return;                // os atalhos abaixo são da sequência do vídeo
+    if (!api.isVideo()) return;                // the shortcuts below belong to the video sequence
     const step = e.shiftKey ? 1 : 1 / fps;
     if (e.code === 'Space') { e.preventDefault(); playBtnState ? api.pause() : api.play(); }
     else if (e.code === 'ArrowRight') { api.pause(); api.renderFrame(api.time + step); }

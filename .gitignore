@@ -1,11 +1,11 @@
-# Vídeos e quadros renderizados não pertencem ao repositório
+# Rendered videos and frames do not belong in the repository
 *.mp4
 *.mov
 *.webm
 *.mkv
 quadro_*.png
 
-# Ambiente
+# Environment
 node_modules/
 __pycache__/
 *.pyc
@@ -13,14 +13,14 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
-# Arquivo temporário das variantes do modelo (analise/comum.py)
-_analise_tmp.html
+# Temporary file of the model variants (analysis/common.py)
+_analysis_tmp.html
 
-# Intermediários do LaTeX
-artigo/en/*.aux
-artigo/en/*.log
-artigo/en/*.blg
-artigo/en/*.out
+# LaTeX intermediates
+paper/en/*.aux
+paper/en/*.log
+paper/en/*.blg
+paper/en/*.out
 
-# Página intermediária do PDF em ABNT (artigo/pt/gerar_pdf_abnt.py)
-artigo/pt/_abnt.html
+# Intermediate page of the ABNT PDF (paper/pt/make_pdf_abnt.py)
+paper/pt/_abnt.html

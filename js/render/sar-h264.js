@@ -1,19 +1,19 @@
 /* =============================================================================
- * sar-h264.js — correção da proporção de pixel (SAR) no SPS do H.264.
- * COPIADA DO GERADOR DE LOWERS (mesma lógica, testada em RX 9060 XT, 15/10/2026):
- * o codificador de hardware da AMD (AMF) escreve 1:1 no formato "estendido"
- * (aspect_ratio_idc = 255 + sar 1/1); Premiere e VLC na máquina AMD exibiam o vídeo
- * esticado 16:9 na horizontal. Reescrever para aspect_ratio_idc = 1 resolve.
- * Encoders que não declaram SAR (NVIDIA, CPU) passam intactos.
+ * sar-h264.js — pixel aspect ratio (SAR) fix in the H.264 SPS.
+ * COPIED FROM THE LOWER-THIRDS GENERATOR (same logic, tested on RX 9060 XT, 15/10/2026):
+ * the AMD hardware encoder (AMF) writes 1:1 in the "extended" format
+ * (aspect_ratio_idc = 255 + sar 1/1); Premiere and VLC on the AMD machine showed the video
+ * stretched 16:9 horizontally. Rewriting it as aspect_ratio_idc = 1 fixes it.
+ * Encoders that do not declare a SAR (NVIDIA, CPU) pass through untouched.
  * ========================================================================== */
 window.OX = window.OX || {};
 OX.SarH264 = (function () {
 const H264_HIGH_PROFILES = new Set([100, 110, 122, 244, 44, 83, 86, 118, 128, 138, 139, 134, 135]);
 
-// nal = NAL de SPS completo (com o byte de cabeçalho, sem start code / prefixo de tamanho).
-// Retorna o NAL corrigido, ou null se não havia nada pra corrigir.
+// nal = complete SPS NAL (with the header byte, without start code / length prefix).
+// Returns the fixed NAL, or null if there was nothing to fix.
 function normalizeSpsSar(nal) {
-    // RBSP: remove os bytes de prevenção de emulação (00 00 03 → 00 00)
+    // RBSP: removes the emulation prevention bytes (00 00 03 → 00 00)
     const rbsp = [];
     for (let i = 1, zeros = 0; i < nal.length; i++) {
         if (zeros >= 2 && nal[i] === 3) { zeros = 0; continue; }
@@ -49,24 +49,24 @@ function normalizeSpsSar(nal) {
         const pocType = ue();
         if (pocType === 0) ue();
         else if (pocType === 1) { u(1); se(); se(); const n = ue(); for (let i = 0; i < n; i++) se(); }
-        ue(); u(1); ue(); ue();                           // ref frames, gaps, largura, altura
+        ue(); u(1); ue(); ue();                           // ref frames, gaps, width, height
         if (!u(1)) u(1);                                  // frame_mbs_only / mb_adaptive
         u(1);                                             // direct_8x8_inference
         if (u(1)) { ue(); ue(); ue(); ue(); }             // frame cropping
-        if (!u(1)) return null;                           // sem VUI
-        if (!u(1)) return null;                           // sem aspect_ratio_info
+        if (!u(1)) return null;                           // no VUI
+        if (!u(1)) return null;                           // no aspect_ratio_info
         const idcPos = p;
-        if (u(8) !== 255) return null;                    // já usa código da tabela
+        if (u(8) !== 255) return null;                    // already uses a table code
         const sarW = u(16), sarH = u(16);
-        if (sarW !== sarH || sarW === 0) return null;     // SAR não-quadrado: não é o nosso caso
+        if (sarW !== sarH || sarW === 0) return null;     // non-square SAR: not our case
 
-        // Troca [idc=255, sar_w, sar_h] (40 bits) por [idc=1] (8 bits). 32 bits a menos
-        // mantêm o alinhamento de byte do final (rbsp_trailing_bits) intacto.
+        // Replaces [idc=255, sar_w, sar_h] (40 bits) with [idc=1] (8 bits). 32 fewer bits
+        // keep the byte alignment of the end (rbsp_trailing_bits) intact.
         const out = bits.slice(0, idcPos).concat([0, 0, 0, 0, 0, 0, 0, 1], bits.slice(p));
         const bytes = [];
         for (let i = 0; i < out.length; i += 8) bytes.push(parseInt(out.slice(i, i + 8).join('').padEnd(8, '0'), 2));
 
-        // Recoloca a prevenção de emulação
+        // Puts the emulation prevention back
         const res = [nal[0]];
         for (let i = 0, zeros = 0; i < bytes.length; i++) {
             if (zeros >= 2 && bytes[i] <= 3) { res.push(3); zeros = 0; }
@@ -80,7 +80,7 @@ function normalizeSpsSar(nal) {
     }
 }
 
-// avcC (decoderConfig.description) → avcC com os SPS corrigidos, ou null se nada mudou.
+// avcC (decoderConfig.description) → avcC with the SPS fixed, or null if nothing changed.
 function fixAvcCDescription(desc) {
     const d = desc instanceof ArrayBuffer ? new Uint8Array(desc) : new Uint8Array(desc.buffer, desc.byteOffset, desc.byteLength);
     const numSps = d[5] & 0x1f;
@@ -94,11 +94,11 @@ function fixAvcCDescription(desc) {
         out.push(sps.length >> 8, sps.length & 0xff, ...sps);
         o += 2 + len;
     }
-    out.push(...d.subarray(o)); // PPS + extensão High profile, sem mudanças
+    out.push(...d.subarray(o)); // PPS + High profile extension, unchanged
     return changed ? new Uint8Array(out) : null;
 }
 
-// Dados de um chunk em formato AVC (NALs com prefixo de 4 bytes) → corrigido, ou null.
+// Data of a chunk in AVC format (NALs with 4-byte prefix) → fixed, or null.
 function fixInBandSps(data) {
     const parts = [];
     let o = 0, changed = false;

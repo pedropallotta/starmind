@@ -1,8 +1,0 @@
-{
-  "name": "starmind-renderizar",
-  "private": true,
-  "type": "module",
-  "description": "Renderiza a sequência do vídeo do Starmind (4K ou Full HD, 60 fps) pelo ffmpeg.",
-  "scripts": { "4k": "node renderizar.mjs --res 3840x2160" },
-  "dependencies": { "playwright-core": "1.56.1" }
-}

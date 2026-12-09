@@ -1,23 +1,23 @@
 /* =============================================================================
- * video.js — grava o MP4 DIRETO PELA INTERFACE, como no Gerador de Lowers:
- * WebCodecs (VideoEncoder do Chrome/Edge) + mp4-muxer (incluído em js/vendor).
+ * video.js — records the MP4 STRAIGHT FROM THE INTERFACE, as in the lower-thirds generator ("Gerador de Lowers"):
+ * WebCodecs (Chrome/Edge VideoEncoder) + mp4-muxer (included in js/vendor).
  *
- *   GPU ('prefer-hardware') → o navegador usa o codificador da placa:
- *                             NVENC (NVIDIA), AMF (AMD) ou Quick Sync (Intel).
- *   CPU ('prefer-software') → codificador por software do navegador.
+ *   GPU ('prefer-hardware') → the browser uses the graphics card's encoder:
+ *                             NVENC (NVIDIA), AMF (AMD) or Quick Sync (Intel).
+ *   CPU ('prefer-software') → the browser's software encoder.
  *
- * Formatos tentados, nesta ordem:
- *   MP4  : H.265 10 bits (Main10) → H.265 8 bits → H.264
- *   WebM : AV1 10 bits → AV1 8 bits → VP9 10 bits (perfil 2) → VP9 8 bits  (arquivos menores)
- * O que foi usado de fato aparece no status (depende do navegador, da placa e do driver;
- * o navegador não tem H.265 por software, então MP4 pela CPU grava em H.264).
- * Saída: só Full HD ou 4K, sempre 60 fps. Taxa de bits: padrão do YouTube a 60 fps (40 Mbps em 4K, 12 em Full HD).
+ * Formats tried, in this order:
+ *   MP4  : H.265 10-bit (Main10) → H.265 8-bit → H.264
+ *   WebM : AV1 10-bit → AV1 8-bit → VP9 10-bit (profile 2) → VP9 8-bit  (smaller files)
+ * What was actually used shows in the status (depends on the browser, card and driver;
+ * the browser has no software H.265, so MP4 on the CPU records in H.264).
+ * Output: only Full HD or 4K, always 60 fps. Bit rate: YouTube default at 60 fps (40 Mbps in 4K, 12 in Full HD).
  *
- * opts.prepare(onStatus, cancelled), opcional, roda depois do seletor de arquivo e antes do 1º quadro.
+ * opts.prepare(onStatus, cancelled), optional, runs after the file picker and before the 1st frame.
  *
- * Cada quadro é renderFrame(f/60): timeline determinística, nenhum quadro perdido,
- * mesmo que a máquina seja lenta. O arquivo é escrito no disco enquanto grava
- * (showSaveFilePicker), sem acumular o vídeo inteiro na memória.
+ * Each frame is renderFrame(f/60): deterministic timeline, no dropped frames,
+ * even on a slow machine. The file is written to disk while recording
+ * (showSaveFilePicker), without holding the whole video in memory.
  * ========================================================================== */
 window.OX = window.OX || {};
 
@@ -36,12 +36,12 @@ OX.VideoExport = (function () {
     ],
   };
 
-  // Abre o codificador de verdade e codifica um quadro: o Chrome às vezes diz que aceita a configuração
-  // e depois falha ao criar o codificador de hardware ("Encoder creation error").
+  // Opens the encoder for real and encodes one frame: Chrome sometimes says it accepts the configuration
+  // and then fails to create the hardware encoder ("Encoder creation error").
   async function opens(cfg) {
     return new Promise((resolve) => {
       let out = 0, done = false;
-      const fin = (ok) => { if (done) return; done = true; try { enc.close(); } catch (e) { /* já fechado */ } resolve(ok); };
+      const fin = (ok) => { if (done) return; done = true; try { enc.close(); } catch (e) { /* already closed */ } resolve(ok); };
       const enc = new VideoEncoder({ output: () => { out++; }, error: () => fin(false) });
       try {
         enc.configure(cfg);
@@ -54,7 +54,7 @@ OX.VideoExport = (function () {
       setTimeout(() => fin(false), 5000);
     });
   }
-  // Os parâmetros pedidos são seguidos à risca (resolução, 60 fps, GPU ou CPU): nada é trocado por conta própria.
+  // The requested parameters are followed strictly (resolution, 60 fps, GPU or CPU): nothing is swapped on its own.
   async function pick(w, h, bitrate, fps, accel, format) {
     for (const c of CANDS[format || 'mp4']) {
       for (const codec of c.codecs) {
@@ -66,20 +66,20 @@ OX.VideoExport = (function () {
           const conf = s.config || cfg;
           if (accel === 'prefer-hardware' && !(await opens(conf))) continue;
           return { cfg: conf, kind: c.kind, label: c.label, bits: c.bits };
-        } catch (e) { /* string de codec desconhecida neste navegador: tenta a próxima */ }
+        } catch (e) { /* codec string unknown to this browser: try the next one */ }
       }
     }
     return null;
   }
 
-  // Taxa de bits: recomendação do YouTube para 60 fps (SDR), pela altura do quadro.
+  // Bit rate: YouTube recommendation for 60 fps (SDR), by frame height.
   function youtubeMbps(h) { return h >= 2160 ? 40 : 12; } // 4K60 : Full HD 60
   const QUAL = { youtube: 1, alta: 1.5, leve: 0.6 };
   function bitrateFor(w, h, q) { return Math.round(youtubeMbps(h) * (QUAL[q] || 1) * 1e6); }
 
-  const wait = (ms) => new Promise((r) => setTimeout(r, ms)); // nunca requestAnimationFrame (ver MANUAL do Gerador, seção 13)
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms)); // never requestAnimationFrame (see the generator's MANUAL, Section 13)
 
-  /* opts: {api, accel, quality, from, to, onStatus(texto, fração|undefined), cancelled()} */
+  /* opts: {api, accel, quality, from, to, onStatus(text, fraction|undefined), cancelled()} */
   async function run(opts) {
     const api = opts.api;
     if (!('VideoEncoder' in window) || !window.Mp4Muxer) throw new Error('Este navegador não grava vídeo pela interface. Use o Chrome ou o Edge atualizados.');
@@ -90,14 +90,14 @@ OX.VideoExport = (function () {
     let accel = opts.accel;
     const format = opts.format === 'webm' ? 'webm' : 'mp4';
     let choice = await pick(w, h, bitrate, fps, accel, format);
-    // GPU recusada: a gravação para (não troca para a CPU nem muda a taxa de quadros por conta própria)
+    // GPU refused: recording stops (it does not switch to the CPU or change the frame rate on its own)
     if (!choice && accel === 'prefer-hardware') throw new Error(`A GPU não aceitou gravar ${w}×${h} a ${fps} fps neste navegador. O Chrome e o Edge no Windows só oferecem codificação por hardware acima de Full HD até 30 fps. Escolha "CPU" em Codificador, ou use o renderizador em lote (NVENC pelo ffmpeg).`);
     if (format === 'webm' && !window.WebMMuxer) throw new Error('Componente de WebM não carregado (js/vendor/webm-muxer).');
     if (!choice) throw new Error(`Nenhum codificador aceitou ${w}×${h} a 60 fps neste navegador. Tente Full HD.`);
     const where = accel === 'prefer-hardware' ? 'GPU' : 'CPU';
     const desc = `${choice.label} · ${where} · ${Math.round(bitrate / 1e6)} Mbps`;
 
-    // destino: arquivo no disco (streaming) ou memória + download
+    // destination: file on disk (streaming) or memory + download
     const ext = format === 'webm' ? 'webm' : 'mp4';
     const mime = format === 'webm' ? 'video/webm' : 'video/mp4';
     const name = `${api.fileBase || 'animacao'}_${h >= 2160 ? '4k' : 'fullhd'}_60fps_${{ hevc: 'h265', avc: 'h264', av1: 'av1', vp9: 'vp9' }[choice.kind]}.${ext}`;
@@ -116,7 +116,7 @@ OX.VideoExport = (function () {
       ? new WebMMuxer.Muxer({ target, firstTimestampBehavior: 'offset', video: { codec: choice.kind === 'av1' ? 'V_AV1' : 'V_VP9', width: w, height: h, frameRate: fps } })
       : new Mp4Muxer.Muxer({ target, fastStart, firstTimestampBehavior: 'offset', video: { codec: choice.kind, width: w, height: h, frameRate: fps } });
     let encErr = null;
-    // H.264: corrige o SAR "estendido" da AMD antes de empacotar (ver sar-h264.js, vindo do Gerador de Lowers).
+    // H.264: fixes the AMD "extended" SAR before muxing (see sar-h264.js, taken from the lower-thirds generator).
     const onChunk = (chunk, meta) => {
       if (choice.kind === 'avc' && OX.SarH264) {
         const d = meta && meta.decoderConfig && meta.decoderConfig.description;
@@ -135,12 +135,12 @@ OX.VideoExport = (function () {
     const enc = new VideoEncoder({ output: onChunk, error: (e) => { encErr = e; } });
     enc.configure(choice.cfg);
 
-    // preparo opcional da animação (ex.: medir a exposição de todo o vídeo), depois de escolhido o arquivo:
-    // o seletor de arquivo precisa ser aberto logo após o clique, antes de qualquer trabalho demorado
+    // optional animation preparation (e.g. measuring the exposure of the whole video), after the file is chosen:
+    // the file picker must open right after the click, before any slow work
     if (opts.prepare) {
       try { await opts.prepare(opts.onStatus, opts.cancelled); }
-      catch (e) { try { enc.close(); } catch (e2) { /* já fechado */ } if (fileStream) await fileStream.abort().catch(() => {}); throw e; }
-      if (opts.cancelled()) { try { enc.close(); } catch (e) { /* já fechado */ } if (fileStream) await fileStream.abort().catch(() => {}); return { cancelled: true }; }
+      catch (e) { try { enc.close(); } catch (e2) { /* already closed */ } if (fileStream) await fileStream.abort().catch(() => {}); throw e; }
+      if (opts.cancelled()) { try { enc.close(); } catch (e) { /* already closed */ } if (fileStream) await fileStream.abort().catch(() => {}); return { cancelled: true }; }
     }
     const f0 = Math.round(opts.from * fps), f1 = Math.round(opts.to * fps);
     const n = f1 - f0 + 1;
@@ -159,10 +159,10 @@ OX.VideoExport = (function () {
         const el = (performance.now() - t0) / 1000;
         const rest = el / i * (n - i);
         opts.onStatus(`Gravando ${i} / ${n} quadros · faltam ~${rest < 90 ? Math.ceil(rest) + ' s' : Math.ceil(rest / 60) + ' min'} · ${desc}`, i / n);
-        await wait(0); // deixa a interface atualizar a barra
+        await wait(0); // lets the interface update the bar
       }
       if (cancelled) {
-        try { enc.close(); } catch (e) { /* já fechado */ }
+        try { enc.close(); } catch (e) { /* already closed */ }
         if (fileStream) await fileStream.abort().catch(() => {});
         return { cancelled: true };
       }
@@ -180,7 +180,7 @@ OX.VideoExport = (function () {
       const secs = (performance.now() - t0) / 1000;
       return { cancelled: false, desc, frames: n, secs, choice };
     } catch (e) {
-      try { enc.close(); } catch (e2) { /* já fechado */ }
+      try { enc.close(); } catch (e2) { /* already closed */ }
       if (fileStream) await fileStream.abort().catch(() => {});
       throw e;
     }
