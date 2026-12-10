@@ -24,3 +24,6 @@ paper/en/*.out
 
 # Intermediate page of the ABNT PDF (paper/pt/make_pdf_abnt.py)
 paper/pt/_abnt.html
+
+# arXiv package built by paper/en/make_arxiv.py
+paper/en/dist/

@@ -18,7 +18,7 @@ Order: first the data, then the preprint, then peer review.
 | Step | Where | What goes | Status |
 |---|---|---|---|
 | 1 | [Zenodo](https://zenodo.org), through the GitHub integration | The whole repository (simulation, analyses, results and manuscript), with a DOI | Done on 10 December 2026: release 1.0.0 archived, DOI 10.5281/zenodo.25068211 (all versions). The DOI is in the data availability section of both versions of the paper. |
-| 2 | [arXiv](https://arxiv.org), category `astro-ph.IM`, cross-listed to `astro-ph.EP` | English version (`en/`: `.tex`, `.bbl`, `.cls` and figures) | Compiles with **pdfLaTeX**, the arXiv engine (see "pdfLaTeX and arXiv" below). Still needed: an **endorsement** from someone who already publishes in the category, required for a first submission without a research-institution e-mail address, and a check of the PDF that arXiv itself generates before the announcement. |
+| 2 | [arXiv](https://arxiv.org), category `astro-ph.IM` | English version (`en/`: `.tex`, `.bbl`, `.cls` and figures) | Compiles with **pdfLaTeX**, the arXiv engine (see "pdfLaTeX and arXiv" below); the package and the form fields are in "arXiv package" below. Still needed: an **endorsement** from someone who already publishes in the category, required for a first submission without a research-institution e-mail address, and a check of the PDF that arXiv itself generates before the announcement. |
 | 3 | [Open Journal of Astrophysics](https://astro.theoj.org) (optional, for peer review) | The same paper as on arXiv | Open access and no fee. Submission is made from the paper already posted on arXiv, and the manuscript already uses the journal's class. |
 
 If the arXiv endorsement gets stuck:
@@ -27,7 +27,7 @@ If the arXiv endorsement gets stuck:
 - **ESS Open Archive (AGU) or OSF Preprints:** preprints in English, without endorsement.
 - **RNAAS (Research Notes of the AAS):** only for a short note (about 1,000 words) with the main result, not for the whole paper.
 
-The README and the Zenodo metadata already declare the use of AI under the responsibility of the author. At submission time, check the current policy of arXiv and of the journal on this.
+The README, the Zenodo metadata and the Acknowledgements of the paper declare the use of AI under the responsibility of the author, as arXiv asks (checked on 10 December 2026). Check the policy of the journal before submitting to it.
 
 ## Portuguese version (`pt/`)
 
@@ -101,6 +101,31 @@ python check_numbers.py    cada número do texto em inglês tem de existir na ve
 ```
 
 `check.py` checks braces, environments, table columns, labels, citations and figures; `check_numbers.py` requires every number in the English text to exist in the Portuguese version.
+
+### arXiv package
+
+```
+python make_arxiv.py
+```
+
+Writes `dist/starmind-arxiv.tar.gz` (not versioned), which is the file to upload to arXiv. It contains `starmind.tex`, the section and appendix files, `starmind.bbl` (arXiv does not run BibTeX; the name must match the `.tex`), `openjournal.cls` (not in TeX Live, so it has to go in) and the 11 figures in `figures/`. Scripts, `refs.bib` and the PDF stay out. The script then unpacks the package in an empty folder and compiles it as arXiv does: pdfLaTeX three times, without BibTeX. It fails on any error, undefined reference or missing figure, and keeps the result in `dist/starmind-arxiv-test.pdf` for comparison with the PDF that arXiv generates. MiKTeX has no `revtex4-1`: for the test, set `REVTEX41_DIR` to a folder with `revtex4-1.cls`, `aps4-1.rtx`, `aps10pt4-1.rtx` and `revsymb4-1.sty` (Tectonic has them in its cache). These files do not go into the package, because arXiv's TeX Live has them. `\pdfoutput=1` in the first line of `starmind.tex` makes arXiv use pdfLaTeX.
+
+Submission form (rules checked on 10 December 2026 at info.arxiv.org):
+
+| Field | Value |
+|---|---|
+| Category | `astro-ph.IM` (Instrumentation and Methods for Astrophysics). No cross-list: `astro-ph.EP` covers planetary science and the Solar System, not artificial satellites or sky brightness, and moderators remove cross-lists they consider inappropriate |
+| Licence | CC BY 4.0, the same as the manuscript in this repository. The choice cannot be changed later |
+| Title | One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation |
+| Author | Pedro Pallotta (Space Orbit, Brazil) |
+| Abstract | the text of `\begin{abstract}` in `starmind.tex`, as is (1,670 characters, no LaTeX; the limit is 1,920) |
+| Comments | 21 pages, 8 figures, 12 tables. Simulation, code and data: https://doi.org/10.5281/zenodo.25068211 |
+| DOI, journal reference | empty: the Zenodo DOI is the data's, not the paper's |
+
+- **Endorsement:** the first submission to a category requires one. Start the submission and choose `astro-ph.IM`; arXiv sends an e-mail with an endorsement request link. Send it to someone who has submitted papers to the category between three months and five years ago (the "Which authors of this paper are endorsers?" link on related abstract pages shows who can endorse). Write to one person at a time, not to many at once.
+- **AI:** arXiv asks authors to report significant use of generative AI tools, does not accept them as authors, and holds the author fully responsible for the content. The Acknowledgements section of the paper does this. arXiv may also decline submissions "in need of significant review and revision": the English version has not yet been read by the author, which should happen before submitting.
+- **Limits:** up to two new submissions per month.
+- Before the announcement, read the PDF that arXiv generates (it should be equal to `dist/starmind-arxiv-test.pdf`).
 
 ### Remaking the figures
 

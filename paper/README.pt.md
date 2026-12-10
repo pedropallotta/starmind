@@ -18,7 +18,7 @@ Ordem: primeiro os dados, depois o preprint, depois a revisão por pares.
 | Passo | Onde | O que vai | Situação |
 |---|---|---|---|
 | 1 | [Zenodo](https://zenodo.org), pela integração com o GitHub | O repositório inteiro (simulação, análises, resultados e manuscrito), com DOI | Feito em 10/12/2026: versão 1.0.0 arquivada, DOI 10.5281/zenodo.25068211 (todas as versões). O DOI está na seção de disponibilidade dos dados das duas versões do artigo. |
-| 2 | [arXiv](https://arxiv.org), categoria `astro-ph.IM`, com cruzamento em `astro-ph.EP` | Versão em inglês (`en/`: `.tex`, `.bbl`, `.cls` e figuras) | Compila com **pdfLaTeX**, o motor do arXiv (ver "pdfLaTeX e o arXiv" abaixo). Falta o **endosso** de alguém que já publica na categoria, exigido no primeiro envio sem e-mail de instituição de pesquisa, e conferir o PDF que o próprio arXiv gerar antes de anunciar. |
+| 2 | [arXiv](https://arxiv.org), categoria `astro-ph.IM` | Versão em inglês (`en/`: `.tex`, `.bbl`, `.cls` e figuras) | Compila com **pdfLaTeX**, o motor do arXiv (ver "pdfLaTeX e o arXiv" abaixo); o pacote e os campos do formulário estão em "Pacote do arXiv" abaixo. Falta o **endosso** de alguém que já publica na categoria, exigido no primeiro envio sem e-mail de instituição de pesquisa, e conferir o PDF que o próprio arXiv gerar antes de anunciar. |
 | 3 | [Open Journal of Astrophysics](https://astro.theoj.org) (opcional, para revisão por pares) | O mesmo artigo do arXiv | Acesso aberto e sem taxa. A submissão é feita a partir do artigo já postado no arXiv, e o manuscrito já usa a classe do periódico. |
 
 Se o endosso do arXiv travar:
@@ -27,7 +27,7 @@ Se o endosso do arXiv travar:
 - **ESS Open Archive (AGU) ou OSF Preprints:** preprints em inglês, sem endosso.
 - **RNAAS (Research Notes of the AAS):** só para uma nota curta (cerca de 1.000 palavras) com o resultado principal, não para o artigo inteiro.
 
-O README e os metadados do Zenodo já declaram o uso de IA sob a responsabilidade do autor. Na hora de enviar, conferir a política atual do arXiv e do periódico sobre isso.
+O README, os metadados do Zenodo e os agradecimentos do artigo declaram o uso de IA sob a responsabilidade do autor, como o arXiv pede (conferido em 10/12/2026). Conferir a política do periódico antes de enviar a ele.
 
 ## Versão em português (`pt/`)
 
@@ -99,6 +99,31 @@ A classe do periódico puxa o bloco do autor para cima do título quando o títu
 python check.py            chaves, ambientes, colunas das tabelas, rótulos, citações e figuras
 python check_numbers.py    cada número do texto em inglês tem de existir na versão em português
 ```
+
+### Pacote do arXiv
+
+```
+python make_arxiv.py
+```
+
+Grava `dist/starmind-arxiv.tar.gz` (fora do controle de versão), o arquivo a enviar ao arXiv. Ele contém `starmind.tex`, os arquivos das seções e dos apêndices, `starmind.bbl` (o arXiv não roda o BibTeX; o nome tem de ser o mesmo do `.tex`), `openjournal.cls` (não está no TeX Live, por isso vai junto) e as 11 figuras em `figures/`. Roteiros, `refs.bib` e o PDF ficam de fora. Depois o roteiro abre o pacote numa pasta vazia e compila como o arXiv: pdfLaTeX três vezes, sem BibTeX. Ele para em qualquer erro, referência indefinida ou figura ausente, e guarda o resultado em `dist/starmind-arxiv-test.pdf`, para comparar com o PDF que o arXiv gerar. O MiKTeX não tem o `revtex4-1`: para o teste, aponte `REVTEX41_DIR` para uma pasta com `revtex4-1.cls`, `aps4-1.rtx`, `aps10pt4-1.rtx` e `revsymb4-1.sty` (o Tectonic os tem no cache). Esses arquivos não entram no pacote, porque o TeX Live do arXiv já os tem. `\pdfoutput=1` na primeira linha do `starmind.tex` faz o arXiv usar o pdfLaTeX.
+
+Formulário de envio (regras conferidas em 10/12/2026 em info.arxiv.org):
+
+| Campo | Valor |
+|---|---|
+| Categoria | `astro-ph.IM` (Instrumentation and Methods for Astrophysics). Sem cruzamento: `astro-ph.EP` trata de ciência planetária e do Sistema Solar, não de satélites artificiais nem do brilho do céu, e os moderadores retiram cruzamentos que julgam inadequados |
+| Licença | CC BY 4.0, a mesma do manuscrito neste repositório. A escolha não pode ser mudada depois |
+| Título | One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation |
+| Autor | Pedro Pallotta (Space Orbit, Brazil) |
+| Resumo | o texto de `\begin{abstract}` do `starmind.tex`, como está (1.670 caracteres, sem LaTeX; o limite é 1.920) |
+| Comentários | 21 pages, 8 figures, 12 tables. Simulation, code and data: https://doi.org/10.5281/zenodo.25068211 |
+| DOI, referência de periódico | vazios: o DOI do Zenodo é dos dados, não do artigo |
+
+- **Endosso:** o primeiro envio a uma categoria exige um. Comece o envio e escolha `astro-ph.IM`; o arXiv manda um e-mail com o link do pedido de endosso. Envie esse link a alguém que tenha publicado na categoria entre três meses e cinco anos atrás (o link "Which authors of this paper are endorsers?" nas páginas de resumo de artigos próximos mostra quem pode endossar). Escreva a uma pessoa por vez, não a várias ao mesmo tempo.
+- **IA:** o arXiv pede que o autor informe o uso significativo de ferramentas de IA generativa, não as aceita como autoras e põe o autor como responsável por todo o conteúdo. A seção de agradecimentos do artigo faz isso. O arXiv também pode recusar envios "que precisem de revisão significativa": a versão em inglês ainda não foi lida pelo autor, o que deve acontecer antes do envio.
+- **Limites:** até dois envios novos por mês.
+- Antes do anúncio, ler o PDF que o arXiv gerar (deve ser igual a `dist/starmind-arxiv-test.pdf`).
 
 ### Refazer as figuras
 
