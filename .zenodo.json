@@ -1,12 +1,21 @@
 {
   "title": "Starmind: simulation of the naked-eye visibility of a one-million-satellite constellation",
   "upload_type": "software",
-  "description": "Simulation (WebGL2), analysis scripts, results and manuscript of <i>One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation</i>. The manuscript has not been submitted to a journal and has not been peer reviewed. The code, the analyses, the figures and the text were produced with artificial intelligence models from Anthropic (Claude Opus 5.5 and Claude Fable 5.2, through Claude Code), under the direction and review of the author, who is fully responsible for the content.",
+  "description": "Simulation (WebGL2), analysis scripts, results and manuscript of <i>One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation</i>. The manuscript has not been submitted to a journal and has not been peer reviewed. The code, the analyses, the figures and the text were produced with artificial intelligence models from Anthropic (Claude Opus 5.5 and Claude Fable 5.2, through Claude Code), under the direction and review of the author, who is fully responsible for the content. Licences: the code is under the MIT licence; the manuscript, the figures produced by the simulation and the result files are under Creative Commons Attribution 4.0 International (CC BY 4.0); third-party data keep their own licences (see README.md).",
   "creators": [
-    { "name": "Pallotta, Pedro", "affiliation": "Space Orbit, Brazil" }
+    {
+      "name": "Pallotta, Pedro",
+      "affiliation": "Space Orbit, Brazil"
+    }
   ],
   "license": "MIT",
   "access_right": "open",
   "language": "eng",
-  "keywords": ["satellite megaconstellations", "night sky brightness", "naked-eye visibility", "light pollution", "numerical simulation"]
+  "keywords": [
+    "satellite megaconstellations",
+    "night sky brightness",
+    "naked-eye visibility",
+    "light pollution",
+    "numerical simulation"
+  ]
 }
