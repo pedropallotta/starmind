@@ -2,6 +2,8 @@
 
 Portuguese version: [README.pt.md](README.pt.md).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068211.svg)](https://doi.org/10.5281/zenodo.25068211)
+
 Simulation, analysis scripts, results and manuscript of
 
 > Pedro Pallotta, *One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation* (2026, manuscript, not yet submitted or peer reviewed). Portuguese title: *Um milhão de satélites no céu noturno*.
@@ -590,4 +592,4 @@ Corrections and independent checks are welcome: please open an issue.
 
 ## How to cite
 
-See [`CITATION.cff`](CITATION.cff).
+Archived on Zenodo: [doi:10.5281/zenodo.25068211](https://doi.org/10.5281/zenodo.25068211) (all versions; each release also has its own DOI on that page). Citation metadata in [`CITATION.cff`](CITATION.cff).

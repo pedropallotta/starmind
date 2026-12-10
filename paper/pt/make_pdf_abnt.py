@@ -36,6 +36,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 
 AQUI = pathlib.Path(__file__).resolve().parent
 ENTRADA = AQUI / "starmind-paper-pt.html"
@@ -417,9 +418,19 @@ def main():
     edge = next((e for e in EDGE if pathlib.Path(e).exists()), None)
     if not edge:
         sys.exit("Microsoft Edge não encontrado; abra _abnt.html num navegador Chromium e imprima em PDF, sem cabeçalho e rodapé")
-    with tempfile.TemporaryDirectory() as perfil:
+    SAIDA_PDF.unlink(missing_ok=True)
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as perfil:
         subprocess.run([edge, "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={perfil}",
                         f"--print-to-pdf={SAIDA_PDF}", SAIDA_HTML.as_uri()], check=True, capture_output=True, timeout=300)
+        # msedge.exe can return before the print finishes: wait for the PDF to appear and stop growing
+        tamanho, fim = -1, time.time() + 300
+        while time.time() < fim:
+            time.sleep(1)
+            if SAIDA_PDF.exists() and SAIDA_PDF.stat().st_size == tamanho > 0:
+                break
+            tamanho = SAIDA_PDF.stat().st_size if SAIDA_PDF.exists() else -1
+        else:
+            sys.exit("Edge did not write the PDF within 5 minutes")
     SAIDA_HTML.unlink()
     print("gravado", SAIDA_PDF, f"({SAIDA_PDF.stat().st_size} bytes)")
 

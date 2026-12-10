@@ -17,7 +17,7 @@ Order: first the data, then the preprint, then peer review.
 
 | Step | Where | What goes | Status |
 |---|---|---|---|
-| 1 | [Zenodo](https://zenodo.org), through the GitHub integration | The whole repository (simulation, analyses, results and manuscript), with a DOI | `.zenodo.json` and `CITATION.cff` ready. Still to do: link the repository in Zenodo and create a release on GitHub. The DOI then goes into the data availability section of the paper. |
+| 1 | [Zenodo](https://zenodo.org), through the GitHub integration | The whole repository (simulation, analyses, results and manuscript), with a DOI | Done on 10 December 2026: release 1.0.0 archived, DOI 10.5281/zenodo.25068211 (all versions). The DOI is in the data availability section of both versions of the paper. |
 | 2 | [arXiv](https://arxiv.org), category `astro-ph.IM`, cross-listed to `astro-ph.EP` | English version (`en/`: `.tex`, `.bbl`, `.cls` and figures) | Compiles with **pdfLaTeX**, the arXiv engine (see "pdfLaTeX and arXiv" below). Still needed: an **endorsement** from someone who already publishes in the category, required for a first submission without a research-institution e-mail address, and a check of the PDF that arXiv itself generates before the announcement. |
 | 3 | [Open Journal of Astrophysics](https://astro.theoj.org) (optional, for peer review) | The same paper as on arXiv | Open access and no fee. Submission is made from the paper already posted on arXiv, and the manuscript already uses the journal's class. |
 

@@ -9,8 +9,9 @@ authors:
     affiliation: "Space Orbit, Brazil"
 repository-code: "https://github.com/pedropallotta/starmind"
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-10"
+doi: "10.5281/zenodo.25068211"
 keywords:
   - satellite megaconstellations
   - night sky brightness

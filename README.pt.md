@@ -2,6 +2,10 @@
 
 Versão em inglês: [README.md](README.md).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068211.svg)](https://doi.org/10.5281/zenodo.25068211)
+
+Arquivado no Zenodo: [doi:10.5281/zenodo.25068211](https://doi.org/10.5281/zenodo.25068211) (todas as versões; cada release também tem o próprio DOI nessa página). Dados para citação em [`CITATION.cff`](CITATION.cff).
+
 Simulação física, em WebGL, da constelação Starmind da SpaceX: a Terra vista do satélite **AI1** e o céu visto do solo, a olho nu, de 2026 a 2040, conforme as metas da FCC (até 1.000.000 de satélites). Saída em vídeo 4K ou Full HD a 60 fps, com legendas no estilo dos cards do Gerador de Lowers.
 
 ![Céu em 2040, Chapada dos Veadeiros, a olho nu](images/sky-2040.jpg)

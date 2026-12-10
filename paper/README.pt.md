@@ -17,7 +17,7 @@ Ordem: primeiro os dados, depois o preprint, depois a revisão por pares.
 
 | Passo | Onde | O que vai | Situação |
 |---|---|---|---|
-| 1 | [Zenodo](https://zenodo.org), pela integração com o GitHub | O repositório inteiro (simulação, análises, resultados e manuscrito), com DOI | `.zenodo.json` e `CITATION.cff` prontos. Falta ligar o repositório no Zenodo e criar uma versão (release) no GitHub. O DOI entra depois na seção de disponibilidade dos dados do artigo. |
+| 1 | [Zenodo](https://zenodo.org), pela integração com o GitHub | O repositório inteiro (simulação, análises, resultados e manuscrito), com DOI | Feito em 10/12/2026: versão 1.0.0 arquivada, DOI 10.5281/zenodo.25068211 (todas as versões). O DOI está na seção de disponibilidade dos dados das duas versões do artigo. |
 | 2 | [arXiv](https://arxiv.org), categoria `astro-ph.IM`, com cruzamento em `astro-ph.EP` | Versão em inglês (`en/`: `.tex`, `.bbl`, `.cls` e figuras) | Compila com **pdfLaTeX**, o motor do arXiv (ver "pdfLaTeX e o arXiv" abaixo). Falta o **endosso** de alguém que já publica na categoria, exigido no primeiro envio sem e-mail de instituição de pesquisa, e conferir o PDF que o próprio arXiv gerar antes de anunciar. |
 | 3 | [Open Journal of Astrophysics](https://astro.theoj.org) (opcional, para revisão por pares) | O mesmo artigo do arXiv | Acesso aberto e sem taxa. A submissão é feita a partir do artigo já postado no arXiv, e o manuscrito já usa a classe do periódico. |
 
