@@ -123,7 +123,7 @@ The numbers are for the middle instant of each scene and depend on the assumptio
 
 ## Shells authorised by the FCC
 
-![Orbital shells of order DA 26-1273](images/fcc-shells.svg)
+![Orbital shells of order DA 26-1273](images/fcc-shells-en.svg)
 
 | Shell | Altitude (km) | Width (km) | Inclination | Sub-shells × planes | Maximum in the letter | Satellites in the model | Status | Plane relative to the Sun |
 |---|---|---|---|---|---|---|---|---|

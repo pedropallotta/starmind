@@ -27,3 +27,9 @@ paper/pt/_abnt.html
 
 # arXiv package built by paper/en/make_arxiv.py
 paper/en/dist/
+
+# Press kit: images and videos are large files, sent to journalists directly
+press/images/
+press/video/
+# Scripts, logo access and master video that build the press kit (kept out of the repository)
+press-tools/
