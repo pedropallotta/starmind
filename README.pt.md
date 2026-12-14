@@ -3,6 +3,9 @@
 Versão em inglês: [README.md](README.md).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068211.svg)](https://doi.org/10.5281/zenodo.25068211)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.18584-b31b1b.svg)](https://arxiv.org/abs/2612.18584)
+
+Artigo (preprint, ainda sem revisão por pares): [arXiv:2612.18584](https://arxiv.org/abs/2612.18584).
 
 Arquivado no Zenodo: [doi:10.5281/zenodo.25068211](https://doi.org/10.5281/zenodo.25068211) (todas as versões; cada release também tem o próprio DOI nessa página). Dados para citação em [`CITATION.cff`](CITATION.cff).
 

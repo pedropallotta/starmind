@@ -18,7 +18,7 @@ Ordem: primeiro os dados, depois o preprint, depois a revisão por pares.
 | Passo | Onde | O que vai | Situação |
 |---|---|---|---|
 | 1 | [Zenodo](https://zenodo.org), pela integração com o GitHub | O repositório inteiro (simulação, análises, resultados e manuscrito), com DOI | Feito em 10/12/2026: versão 1.0.0 arquivada, DOI 10.5281/zenodo.25068211 (todas as versões). O DOI está na seção de disponibilidade dos dados das duas versões do artigo. |
-| 2 | [arXiv](https://arxiv.org), categoria `astro-ph.IM` | Versão em inglês (`en/`: `.tex`, `.bbl`, `.cls` e figuras) | Compila com **pdfLaTeX**, o motor do arXiv (ver "pdfLaTeX e o arXiv" abaixo); o pacote e os campos do formulário estão em "Pacote do arXiv" abaixo. Falta o **endosso** de alguém que já publica na categoria, exigido no primeiro envio sem e-mail de instituição de pesquisa, e conferir o PDF que o próprio arXiv gerar antes de anunciar. |
+| 2 | [arXiv](https://arxiv.org), categoria `astro-ph.IM` | Versão em inglês (`en/`: `.tex`, `.bbl`, `.cls` e figuras) | Compila com **pdfLaTeX**, o motor do arXiv (ver "pdfLaTeX e o arXiv" abaixo); o pacote e os campos do formulário estão em "Pacote do arXiv" abaixo. Feito: endossado por Olivier Hainaut (ESO), enviado em 11/12/2026 e anunciado em 14/12/2026 como [arXiv:2612.18584](https://arxiv.org/abs/2612.18584), categoria principal `astro-ph.IM`, com listagem cruzada em `physics.soc-ph` acrescentada pelos moderadores; licença CC BY 4.0. |
 | 3 | [Open Journal of Astrophysics](https://astro.theoj.org) (opcional, para revisão por pares) | O mesmo artigo do arXiv | Acesso aberto e sem taxa. A submissão é feita a partir do artigo já postado no arXiv, e o manuscrito já usa a classe do periódico. |
 
 Se o endosso do arXiv travar:

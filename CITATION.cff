@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this simulation, its results or the manuscript, please cite it as below."
 type: software
 title: "Starmind: simulation of the naked-eye visibility of a one-million-satellite constellation"
-abstract: "Simulation (WebGL2), analysis scripts, results and manuscript of 'One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation'. The manuscript has not been peer reviewed."
+abstract: "Simulation (WebGL2), analysis scripts, results and manuscript of 'One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation'. The paper is available as the preprint arXiv:2612.18584 and has not been peer reviewed."
 authors:
   - family-names: Pallotta
     given-names: Pedro
@@ -12,6 +12,26 @@ license: MIT
 version: "1.0.1"
 date-released: "2026-12-10"
 doi: "10.5281/zenodo.25068211"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25068211"
+    description: "Zenodo archive of the repository (all versions)"
+  - type: url
+    value: "https://arxiv.org/abs/2612.18584"
+    description: "Preprint on arXiv"
+preferred-citation:
+  type: article
+  title: "One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation"
+  authors:
+    - family-names: Pallotta
+      given-names: Pedro
+      affiliation: "Space Orbit, Brazil"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.18584"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.18584"
+      description: "arXiv identifier"
 keywords:
   - satellite megaconstellations
   - night sky brightness

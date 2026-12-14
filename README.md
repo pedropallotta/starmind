@@ -3,10 +3,11 @@
 Portuguese version: [README.pt.md](README.pt.md).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068211.svg)](https://doi.org/10.5281/zenodo.25068211)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.18584-b31b1b.svg)](https://arxiv.org/abs/2612.18584)
 
 Simulation, analysis scripts, results and manuscript of
 
-> Pedro Pallotta, *One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation* (2026, manuscript, not yet submitted or peer reviewed). Portuguese title: *Um milhão de satélites no céu noturno*.
+> Pedro Pallotta, *One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation* (2026), preprint [arXiv:2612.18584](https://arxiv.org/abs/2612.18584), not yet peer reviewed. Portuguese title: *Um milhão de satélites no céu noturno*.
 
 Physical simulation, in WebGL, of SpaceX's Starmind constellation: the Earth seen from the **AI1** satellite and the sky seen from the ground, with the naked eye, from 2026 to 2040, following the FCC milestones (up to 1,000,000 satellites). Video output in 4K or Full HD at 60 fps, with captions in the style of the cards of Gerador de Lowers (a lower-third caption generator).
 
@@ -592,4 +593,6 @@ Corrections and independent checks are welcome: please open an issue.
 
 ## How to cite
 
-Archived on Zenodo: [doi:10.5281/zenodo.25068211](https://doi.org/10.5281/zenodo.25068211) (all versions; each release also has its own DOI on that page). Citation metadata in [`CITATION.cff`](CITATION.cff).
+Paper: Pallotta P., 2026, *One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation*, arXiv:2612.18584, [https://arxiv.org/abs/2612.18584](https://arxiv.org/abs/2612.18584).
+
+Simulation, code and data archived on Zenodo: [doi:10.5281/zenodo.25068211](https://doi.org/10.5281/zenodo.25068211) (all versions; each release also has its own DOI on that page). Citation metadata in [`CITATION.cff`](CITATION.cff).
