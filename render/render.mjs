@@ -28,7 +28,7 @@
 //   --render gpu             WebGL on the graphics card (default; ANGLE d3d11 on Windows, Metal on macOS)
 //   --render cpu             software WebGL (SwiftShader): works without a GPU, much slower
 //
-// Others: --res 4k|fullhd (only these, always 60 fps)  --de s  --ate s (start, end)  --sem-textos (no captions)  --a-cada N (every Nth frame)
+// Others: --res 4k|fullhd (only these, always 60 fps)  --de s  --ate s (start, end)  --sem-textos (no captions)  --legendas pt|en (caption language; default pt)  --a-cada N (every Nth frame)
 //         --mitig (satellites with Starlink-style brightness mitigation)  --ar tipico|limpo (aerosol, typical|clean; default: tipico)
 // Before the first frame the page measures the exposure of the whole video and computes the caption counts;
 // the counts of each scene are written to <video>_contagens.json.
@@ -200,6 +200,9 @@ if (videoOut) {
 // ----- browser --------------------------------------------------------------
 const q = new URLSearchParams({ ui: '0', res });
 if (has('sem-textos')) q.set('legendas', '0');
+const capLang = opt('legendas', 'pt');
+if (!['pt', 'en'].includes(capLang)) fail('--legendas deve ser pt ou en');
+if (capLang === 'en' && !has('sem-textos')) q.set('legendas', 'en');
 if (has('mitig')) q.set('mitig', '1');
 const ar = opt('ar', 'tipico');
 if (!['tipico', 'limpo'].includes(ar)) fail('--ar deve ser tipico ou limpo');

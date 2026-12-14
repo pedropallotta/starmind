@@ -2537,7 +2537,10 @@ window.addEventListener("resize", () => { if (!fixedOut) resize(); });
 // Loop
 // =====================================================================================
 const hud = $("hud");
-function fmt(x, d) { return x.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+// Caption language of the video sequence: Portuguese (default) or English with ?legendas=en
+const CAP_EN = new URLSearchParams(location.search).get("legendas") === "en";
+const L = (pt, en) => CAP_EN ? en : pt;
+function fmt(x, d) { return x.toLocaleString(CAP_EN ? "en-US" : "pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }); }
 function hudRows(rows) { hud.innerHTML = rows.map(([k, v]) => `<span class="k">${k}</span><span class="v">${v}</span>`).join(""); }
 
 const eyeLive = { m: null, at: -1e9 };
@@ -3066,7 +3069,7 @@ function newMoonDay(year) {
   const day = new Date(best);
   return Date.UTC(day.getUTCFullYear(), day.getUTCMonth(), day.getUTCDate(), 18, 0, 0);
 }
-const fmtN = x => Math.round(x).toLocaleString("pt-BR");
+const fmtN = x => Math.round(x).toLocaleString(CAP_EN ? "en-US" : "pt-BR");
 const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
 // Solar midnight: minimum of the Sun's elevation in the following 12 h
 function findMidnight(lat, lon, fromMs) {
@@ -3075,11 +3078,11 @@ function findMidnight(lat, lon, fromMs) {
   return best;
 }
 const YEARS = [
-  { y: 2026, n: 0, t: "2026. Nenhum satélite Starmind em órbita" },
-  { y: 2027, n: 2, t: "2027. Dois protótipos AI1 em órbita" },
-  { y: 2035, n: 100000, t: "2035. 100.000 satélites, meta FCC de 10%" },
-  { y: 2038, n: 500000, t: "2038. 500.000 satélites, meta FCC de 50%" },
-  { y: 2040, n: 1000000, t: "2040. 1.000.000 de satélites, constelação completa" },
+  { y: 2026, n: 0, t: L("2026. Nenhum satélite Starmind em órbita", "2026. No Starmind satellites in orbit") },
+  { y: 2027, n: 2, t: L("2027. Dois protótipos AI1 em órbita", "2027. Two AI1 prototypes in orbit") },
+  { y: 2035, n: 100000, t: L("2035. 100.000 satélites, meta FCC de 10%", "2035. 100,000 satellites, 10% FCC milestone") },
+  { y: 2038, n: 500000, t: L("2038. 500.000 satélites, meta FCC de 50%", "2038. 500,000 satellites, 50% FCC milestone") },
+  { y: 2040, n: 1000000, t: L("2040. 1.000.000 de satélites, constelação completa", "2040. 1,000,000 satellites, full constellation") },
 ].map(Y => {
   const day = newMoonDay(Y.y);
   const t0 = findSunset(SITE.lat, SITE.lon, day, SUN_DEP);
@@ -3107,10 +3110,10 @@ function yearShot(Y, dur) {
     at: u => { gAz = VIEW.az * D2R; gEl = VIEW.el * D2R; fov = VIEW.fov * D2R; return Y.t0 + u * dur * 1000; },   // real time
     caption: (st, dur, first) => {
       const c = [];
-      if (first) c.push([0.8, dur - 0.8, "top", `Chapada dos Veadeiros (GO), noite de lua nova, ${Y.minAfter} min após o pôr do sol, a olho nu`]);
-      if (satMitig < 1 && Y.n > 0) c.push([0.8, dur - 0.8, "top", "Satélites com redução de brilho no padrão Starlink"]);
+      if (first) c.push([0.8, dur - 0.8, "top", L(`Chapada dos Veadeiros (GO), noite de lua nova, ${Y.minAfter} min após o pôr do sol, a olho nu`, `Chapada dos Veadeiros, Brazil, new-moon night, ${Y.minAfter} min after sunset, naked eye`)]);
+      if (satMitig < 1 && Y.n > 0) c.push([0.8, dur - 0.8, "top", L("Satélites com redução de brilho no padrão Starlink", "Satellites with Starlink-standard brightness mitigation")]);
       c.push([0.8, dur - 0.8, "bot1", Y.t]);
-      if (Y.n > 0) c.push([0.8, dur - 0.8, "bot2", `Visíveis a olho nu neste momento: ${fmtN(st.naked)}`]);
+      if (Y.n > 0) c.push([0.8, dur - 0.8, "bot2", L(`Visíveis a olho nu neste momento: ${fmtN(st.naked)}`, `Visible to the naked eye now: ${fmtN(st.naked)}`)]);
       return c;
     },
   };
@@ -3123,11 +3126,11 @@ function midnightShot(Y, dur) {
     at: u => { gAz = VIEW.az * D2R; gEl = VIEW.el * D2R; fov = VIEW.fov * D2R; return Y.tMid + u * dur * 1000; },
     caption: (st, dur) => {
       const c = [];
-      c.push([0.8, dur - 0.8, "top", `A mesma noite, à meia-noite: Sol ${fmtN(-sunElevAt(Y.tMid, SITE.lat, SITE.lon))}° abaixo do horizonte`]);
-      c.push([0.8, dur - 0.8, "bot1", `${Y.y}, meia-noite. ${fmtN(Y.n)} satélites em órbita`]);
+      c.push([0.8, dur - 0.8, "top", L(`A mesma noite, à meia-noite: Sol ${fmtN(-sunElevAt(Y.tMid, SITE.lat, SITE.lon))}° abaixo do horizonte`, `The same night at midnight: Sun ${fmtN(-sunElevAt(Y.tMid, SITE.lat, SITE.lon))}° below the horizon`)]);
+      c.push([0.8, dur - 0.8, "bot1", L(`${Y.y}, meia-noite. ${fmtN(Y.n)} satélites em órbita`, `${Y.y}, midnight. ${fmtN(Y.n)} satellites in orbit`)]);
       c.push([0.8, dur - 0.8, "bot2", st.above === 0
-        ? `Os ${fmtN(st.inSky)} satélites acima do horizonte estão na sombra da Terra. Visíveis a olho nu: ${fmtN(st.naked)}`
-        : `Acima do horizonte: ${fmtN(st.inSky)}. Iluminados pelo Sol: ${fmtN(st.above)}. Visíveis a olho nu: ${fmtN(st.naked)}`]);
+        ? L(`Os ${fmtN(st.inSky)} satélites acima do horizonte estão na sombra da Terra. Visíveis a olho nu: ${fmtN(st.naked)}`, `All ${fmtN(st.inSky)} satellites above the horizon are in the Earth's shadow. Visible to the naked eye: ${fmtN(st.naked)}`)
+        : L(`Acima do horizonte: ${fmtN(st.inSky)}. Iluminados pelo Sol: ${fmtN(st.above)}. Visíveis a olho nu: ${fmtN(st.naked)}`, `Above the horizon: ${fmtN(st.inSky)}. Sunlit: ${fmtN(st.above)}. Visible to the naked eye: ${fmtN(st.naked)}`)]);
       return c;
     },
   };
@@ -3152,10 +3155,10 @@ function orbitNightShot(dur) {
     setup: () => videoOrbitSats(ORBIT_EPOCH_2040),
     at: u => { const side = orbitSunSide(); yaw = (90 * side) * (0.88 + 0.08 * u) * D2R; pitch = (-orbitDepr() + 16) * D2R; fov = 58 * D2R; return t0 + u * dur * 1000; },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", "2040, a 600 km de altitude, vista do AI1 em tempo real"],
-      [0.8, dur - 0.8, "bot1", "Satélites vizinhos iluminados pelo Sol acima do lado noturno da Terra"],
+      [0.8, dur - 0.8, "top", L("2040, a 600 km de altitude, vista do AI1 em tempo real", "2040, at 600 km altitude, view from an AI1 in real time")],
+      [0.8, dur - 0.8, "bot1", L("Satélites vizinhos iluminados pelo Sol acima do lado noturno da Terra", "Neighbouring satellites lit by the Sun above the night side of the Earth")],
       // the camera looks away from the Sun: the bright group at the centre is the glint from the arrays' glass
-      [0.8, dur - 0.8, "bot2", "Brilho no centro: reflexo do Sol nos painéis, na direção oposta ao Sol"],
+      [0.8, dur - 0.8, "bot2", L("Brilho no centro: reflexo do Sol nos painéis, na direção oposta ao Sol", "Glow in the centre: sunlight reflected by the solar arrays, opposite the Sun")],
     ],
   };
 }
@@ -3188,8 +3191,8 @@ function orbitTeleShot(dur) {
       return ms;
     },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", `Teleobjetiva: campo de ${fmt(tgt.fov / D2R, 2)}°, ampliação de ${fmtN(NORMAL_FOV / (tgt.fov / D2R))}× em relação à vista anterior`],
-      [0.8, dur - 0.8, "bot1", `Satélite vizinho a ${fmtN(tgt.d0)} km, em escala real (75 m de envergadura)`],
+      [0.8, dur - 0.8, "top", L(`Teleobjetiva: campo de ${fmt(tgt.fov / D2R, 2)}°, ampliação de ${fmtN(NORMAL_FOV / (tgt.fov / D2R))}× em relação à vista anterior`, `Telephoto: ${fmt(tgt.fov / D2R, 2)}° field, ${fmtN(NORMAL_FOV / (tgt.fov / D2R))}× magnification relative to the previous view`)],
+      [0.8, dur - 0.8, "bot1", L(`Satélite vizinho a ${fmtN(tgt.d0)} km, em escala real (75 m de envergadura)`, `Neighbouring satellite ${fmtN(tgt.d0)} km away, to scale (75 m span)`)],
     ],
   };
 }
@@ -3201,9 +3204,9 @@ function orbitFastShot(dur, minutes) {
     setup: () => videoOrbitSats(ORBIT_EPOCH_2040),
     at: u => { const side = orbitSunSide(); yaw = (90 * side) * 0.85 * D2R; pitch = (-orbitDepr() + (isVert() ? 24 : 14)) * D2R; fov = 70 * D2R; return t0 + u * minutes * 60000; },   // portrait: limb only in the bottom strip
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", `Tempo acelerado ${fmtN(k)}×: ${minutes} minutos de órbita em ${dur} segundos`],
-      [0.8, dur - 0.8, "bot1", "Constelação completa de 2040 vista do AI1"],
-      [0.8, dur - 0.8, "bot2", "Brilho no centro: reflexo do Sol nos painéis, na direção oposta ao Sol"],
+      [0.8, dur - 0.8, "top", L(`Tempo acelerado ${fmtN(k)}×: ${minutes} minutos de órbita em ${dur} segundos`, `Time sped up ${fmtN(k)}×: ${minutes} minutes of orbit in ${dur} seconds`)],
+      [0.8, dur - 0.8, "bot1", L("Constelação completa de 2040 vista do AI1", "The full 2040 constellation seen from an AI1")],
+      [0.8, dur - 0.8, "bot2", L("Brilho no centro: reflexo do Sol nos painéis, na direção oposta ao Sol", "Glow in the centre: sunlight reflected by the solar arrays, opposite the Sun")],
     ],
   };
 }
@@ -3219,9 +3222,9 @@ function skyShot(Y, dur) {
       return Y.t0 + u * dur * 1000;
     },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", "Céu inteiro: horizonte na borda do círculo, norte no alto"],
-      [0.8, dur - 0.8, "bot1", `${Y.y}, ${Y.minAfter} min após o pôr do sol`],
-      [0.8, dur - 0.8, "bot2", `Visíveis a olho nu neste momento: ${fmtN(st.naked)}`],
+      [0.8, dur - 0.8, "top", L("Céu inteiro: horizonte na borda do círculo, norte no alto", "Whole sky: horizon at the edge of the circle, north at the top")],
+      [0.8, dur - 0.8, "bot1", L(`${Y.y}, ${Y.minAfter} min após o pôr do sol`, `${Y.y}, ${Y.minAfter} min after sunset`)],
+      [0.8, dur - 0.8, "bot2", L(`Visíveis a olho nu neste momento: ${fmtN(st.naked)}`, `Visible to the naked eye now: ${fmtN(st.naked)}`)],
     ],
   };
 }
@@ -3233,10 +3236,10 @@ function fastNightShot(Y, dur) {
     setup: () => { videoGround(Y, Y.tFastA); if (QV.has("fsky")) ui.proj.value = "sky"; },   // fsky: framing test
     at: u => { if (!QV.has("fsky")) { gAz = VIEW.az * D2R; gEl = VIEW.el * D2R; fov = VIEW.fov * D2R; } else gAz = 0; return Y.tFastA + u * (Y.tFastB - Y.tFastA); },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", `Tempo acelerado ${fmtN(k)}×: Sol de 8° a 32° abaixo do horizonte`],
-      [0.8, dur - 0.8, "bot1", `${Y.y}. Os satélites entram na sombra da Terra, primeiro os mais baixos`],
+      [0.8, dur - 0.8, "top", L(`Tempo acelerado ${fmtN(k)}×: Sol de 8° a 32° abaixo do horizonte`, `Time sped up ${fmtN(k)}×: Sun from 8° to 32° below the horizon`)],
+      [0.8, dur - 0.8, "bot1", L(`${Y.y}. Os satélites entram na sombra da Terra, primeiro os mais baixos`, `${Y.y}. The satellites enter the Earth's shadow, the lowest first`)],
       // with the ~1.4° spread the glint is a small patch, visible only at the start (up to ~20% of the scene)
-      [0.8, Math.max(3.4, dur * 0.25), "bot2", "Mancha clara a leste: reflexo do Sol nos painéis, na direção oposta ao Sol"],
+      [0.8, Math.max(3.4, dur * 0.25), "bot2", L("Mancha clara a leste: reflexo do Sol nos painéis, na direção oposta ao Sol", "Bright patch to the east: sunlight reflected by the solar arrays, opposite the Sun")],
     ],
   };
 }
@@ -3254,9 +3257,9 @@ function bandShot(Y, dur) {
       return Y.tBand + u * dur * 1000;
     },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", `${Y.y}, Sol 26° abaixo do horizonte, olhando para o sul, a olho nu`],
-      [0.8, dur - 0.8, "bot1", "Camadas de 30° já na sombra da Terra; resta a faixa heliossíncrona"],
-      [0.8, dur - 0.8, "bot2", `Visíveis a olho nu neste momento: ${fmtN(st.naked)}`],
+      [0.8, dur - 0.8, "top", L(`${Y.y}, Sol 26° abaixo do horizonte, olhando para o sul, a olho nu`, `${Y.y}, Sun 26° below the horizon, looking south, naked eye`)],
+      [0.8, dur - 0.8, "bot1", L("Camadas de 30° já na sombra da Terra; resta a faixa heliossíncrona", "The 30° shells are already in the Earth's shadow; the Sun-synchronous band remains")],
+      [0.8, dur - 0.8, "bot2", L(`Visíveis a olho nu neste momento: ${fmtN(st.naked)}`, `Visible to the naked eye now: ${fmtN(st.naked)}`)],
     ],
   };
 }
@@ -3273,8 +3276,8 @@ function nightLapseShot(Y, dur) {
       return Y.tNightA + u * (Y.tNightB - Y.tNightA);
     },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", `Tempo acelerado ${fmtN(k)}×: a noite inteira, do anoitecer ao amanhecer, olhando para o sul`],
-      [0.8, dur - 0.8, "bot1", `${Y.y}. Os satélites somem na sombra da Terra e voltam antes do nascer do sol`],
+      [0.8, dur - 0.8, "top", L(`Tempo acelerado ${fmtN(k)}×: a noite inteira, do anoitecer ao amanhecer, olhando para o sul`, `Time sped up ${fmtN(k)}×: the whole night, from dusk to dawn, looking south`)],
+      [0.8, dur - 0.8, "bot1", L(`${Y.y}. Os satélites somem na sombra da Terra e voltam antes do nascer do sol`, `${Y.y}. The satellites vanish into the Earth's shadow and return before sunrise`)],
     ],
   };
 }
@@ -3290,10 +3293,10 @@ function dawnShot(Y, dur, pan, first) {
     },
     caption: (st, dur) => {
       const c = [];
-      if (first) c.push([0.8, dur - 0.8, "top", `Amanhecer: ${Y.minBefore} min antes do nascer do sol, a olho nu`]);
-      if (pan) c.push([0.8, dur - 0.8, "top", "Do leste, na claridade do amanhecer, para o oeste"]);
-      c.push([0.8, dur - 0.8, "bot1", Y.n > 0 ? `${Y.y}, amanhecer. ${fmtN(Y.n)} satélites em órbita` : `${Y.y}, amanhecer. Nenhum satélite Starmind em órbita`]);
-      if (Y.n > 0) c.push([0.8, dur - 0.8, "bot2", `Visíveis a olho nu neste momento: ${fmtN(st.naked)}`]);
+      if (first) c.push([0.8, dur - 0.8, "top", L(`Amanhecer: ${Y.minBefore} min antes do nascer do sol, a olho nu`, `Dawn: ${Y.minBefore} min before sunrise, naked eye`)]);
+      if (pan) c.push([0.8, dur - 0.8, "top", L("Do leste, na claridade do amanhecer, para o oeste", "From the east, in the dawn twilight, to the west")]);
+      c.push([0.8, dur - 0.8, "bot1", Y.n > 0 ? L(`${Y.y}, amanhecer. ${fmtN(Y.n)} satélites em órbita`, `${Y.y}, dawn. ${fmtN(Y.n)} satellites in orbit`) : L(`${Y.y}, amanhecer. Nenhum satélite Starmind em órbita`, `${Y.y}, dawn. No Starmind satellites in orbit`)]);
+      if (Y.n > 0) c.push([0.8, dur - 0.8, "bot2", L(`Visíveis a olho nu neste momento: ${fmtN(st.naked)}`, `Visible to the naked eye now: ${fmtN(st.naked)}`)]);
       return c;
     },
   };
@@ -3327,8 +3330,8 @@ function ringShot(dur) {
       return ms;
     },
     caption: (st, dur) => [
-      [0.8, dur - 0.8, "top", `Terra escurecida ${fmtN(Math.pow(2, RING_DIM_EV))} de vezes: sem isso, a 40.000 km, os satélites não aparecem ao lado dela`],
-      [0.8, dur - 0.8, "bot1", "2040: 1.000.000 de satélites em 6 camadas, entre 550 e 1.002 km"],
+      [0.8, dur - 0.8, "top", L(`Terra escurecida ${fmtN(Math.pow(2, RING_DIM_EV))} de vezes: sem isso, a 40.000 km, os satélites não aparecem ao lado dela`, `Earth darkened ${fmtN(Math.pow(2, RING_DIM_EV))} times: without this, from 40,000 km, the satellites would not show next to it`)],
+      [0.8, dur - 0.8, "bot1", L("2040: 1.000.000 de satélites em 6 camadas, entre 550 e 1.002 km", "2040: 1,000,000 satellites in 6 shells, between 550 and 1,002 km")],
     ],
   };
 }
@@ -3341,7 +3344,7 @@ const VIDEO = {
     { dur: 0, title: "Órbita do AI1", setup: () => videoOrbit(), at: u => {
         const side = orbitSunSide(); yaw = (-90 * side) * (0.30 + 0.15 * u) * D2R; pitch = (-orbitDepr() + 4) * D2R; fov = 70 * D2R;
         return ORBIT_EPOCH + (-13 + 6 * u) * 60000; },
-      caption: (st, dur) => [[0.8, dur - 0.8, "top", "Starmind AI1, satélite de computação da SpaceX, órbita heliossíncrona a 600 km"]] },
+      caption: (st, dur) => [[0.8, dur - 0.8, "top", L("Starmind AI1, satélite de computação da SpaceX, órbita heliossíncrona a 600 km", "Starmind AI1, SpaceX computing satellite, Sun-synchronous orbit at 600 km")]] },
     orbitNightShot(14),
     orbitTeleShot(12),
     orbitFastShot(10, 10),
@@ -3509,7 +3512,7 @@ function computeCaptions() {
     // credits in the last 4.5 s of the last scene of the sequence (the top caption ends before them)
     if (k === VIDEO.shots.length - 1 && sh.dur >= 6) {
       c = c.map(([a, b, pos, text]) => [a, pos === "top" ? Math.min(b, sh.dur - 5.3) : b, pos, text]).filter(([a, b]) => b > a + 0.5);
-      c.push([sh.dur - 4.5, sh.dur - 0.8, "top", "Texturas: Solar System Scope, CC BY 4.0, base NASA. Relevo: NASA SRTM. Estrelas: Yale BSC"]);
+      c.push([sh.dur - 4.5, sh.dur - 0.8, "top", L("Texturas: Solar System Scope, CC BY 4.0, base NASA. Relevo: NASA SRTM. Estrelas: Yale BSC", "Textures: Solar System Scope, CC BY 4.0, based on NASA. Terrain: NASA SRTM. Stars: Yale BSC")]);
     }
     c.forEach(([a, b, pos, text]) => out.push({ a: +(t0 + a).toFixed(2), b: +(t0 + b).toFixed(2), pos, text }));
     t0 += sh.dur;
